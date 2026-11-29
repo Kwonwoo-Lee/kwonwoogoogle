@@ -5,7 +5,7 @@ description: "How securitization slices a single pool of loans into senior, mezz
 order: 119
 updated: 2026-10-03
 keywords: ["what is a tranche", "senior vs subordinate tranche", "how securitization works", "what is a CLO", "mortgage-backed securities explained", "securitization waterfall structure", "overcollateralization credit enhancement"]
-seo_audited: 2026-10-03
+seo_audited: 2026-11-29
 ---
 
 ## Same Pool of Loans, Yet Ratings Ranging From AAA to Unrated

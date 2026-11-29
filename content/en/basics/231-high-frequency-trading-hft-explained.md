@@ -5,6 +5,7 @@ description: "How high-frequency trading uses colocation and latency to see and 
 order: 231
 updated: 2026-11-28
 keywords: ["what is high frequency trading", "HFT explained", "colocation trading meaning", "latency arbitrage explained", "2010 flash crash explained", "how does high frequency trading work", "algorithmic trading vs HFT"]
+seo_audited: 2026-11-29
 ---
 
 ## By the Time Your Order Fills, Someone Already Saw It Coming

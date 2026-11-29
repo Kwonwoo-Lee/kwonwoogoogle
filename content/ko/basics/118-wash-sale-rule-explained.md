@@ -5,7 +5,7 @@ description: "미국 해외주식 투자자가 절세매도(tax-loss harvesting)
 order: 118
 updated: 2026-10-03
 keywords: ["워시세일 규정이란", "워시세일 30일 규칙", "미국주식 손실매도 재매수", "tax loss harvesting 워시세일", "해외주식 절세매도", "워시세일 실질적으로 동일한 증권", "미국주식 양도소득세 절세"]
-seo_audited: 2026-10-03
+seo_audited: 2026-11-29
 ---
 
 ## 12월에 손실을 확정했는데, 다음 해 5월에 공제가 막혀 있었다

@@ -5,7 +5,7 @@ description: "How the IRS wash sale rule blocks a tax deduction when you rebuy a
 order: 118
 updated: 2026-10-03
 keywords: ["wash sale rule explained", "wash sale 30 day rule", "tax loss harvesting wash sale", "substantially identical securities wash sale", "wash sale rule IRA", "does wash sale rule apply to crypto", "wash sale rule cost basis adjustment"]
-seo_audited: 2026-10-03
+seo_audited: 2026-11-29
 ---
 
 ## You Harvested a Loss in December. In May, the Deduction Was Gone.

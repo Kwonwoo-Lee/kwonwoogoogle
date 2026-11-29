@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" font-family="'Segoe UI', Arial, sans-serif">
+<rect x="0" y="0" width="620" height="320" rx="12" fill="#fdfdfb" stroke="#e1e0d9"/>
+<text x="310" y="26" font-size="14" fill="#20201a" text-anchor="middle" font-weight="700">Pre-FOMC Drift: 24-Hour Window vs. the Release Moment</text>
+
+<line x1="40" y1="250" x2="580" y2="250" stroke="#c7c6bc" stroke-width="1.2"/>
+<text x="40" y="266" font-size="10" fill="#5a5950">Prior close</text>
+<text x="300" y="266" font-size="10" fill="#5a5950" text-anchor="middle">Statement, 2:00 PM ET</text>
+<text x="565" y="266" font-size="10" fill="#5a5950" text-anchor="end">After release</text>
+
+<line x1="300" y1="40" x2="300" y2="250" stroke="#e1e0d9" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="300" y="34" font-size="10.5" fill="#20201a" text-anchor="middle" font-weight="700">Release moment</text>
+
+<rect x="40" y="40" width="260" height="210" rx="8" fill="#1a5fb4" opacity="0.06"/>
+<text x="170" y="55" font-size="10.5" fill="#1a5fb4" text-anchor="middle" font-weight="700">24-hour drift window</text>
+
+<path d="M 50,205 L 100,198 L 150,188 L 200,176 L 250,166 L 295,158" fill="none" stroke="#1a5fb4" stroke-width="3"/>
+<circle cx="50" cy="205" r="4" fill="#1a5fb4"/>
+<circle cx="295" cy="158" r="4" fill="#1a5fb4"/>
+<text x="50" y="222" font-size="9" fill="#1a5fb4" text-anchor="middle">Entry</text>
+
+<path d="M 300,158 L 320,120 L 340,185 L 365,100 L 395,205 L 430,130" fill="none" stroke="#d0453b" stroke-width="2.4"/>
+<text x="470" y="150" font-size="9.5" fill="#a03830" text-anchor="middle" font-weight="700">Sharp two-way swing</text>
+
+<rect x="440" y="40" width="140" height="210" rx="8" fill="#d0453b" opacity="0.05"/>
+<text x="510" y="55" font-size="10.5" fill="#a03830" text-anchor="middle" font-weight="700">Release-moment trade</text>
+<text x="510" y="70" font-size="8.5" fill="#5a5950" text-anchor="middle">(see Lesson 69)</text>
+
+<line x1="440" y1="40" x2="440" y2="250" stroke="#e1e0d9" stroke-width="1" stroke-dasharray="3,3"/>
+
+<text x="170" y="275" font-size="9" fill="#5a5950" text-anchor="middle">Gradual upward drift</text>
+<text x="300" y="285" font-size="9" fill="#5a5950" text-anchor="middle">Drift window ends — position flattened</text>
+<text x="510" y="275" font-size="9" fill="#5a5950" text-anchor="middle">Direction unresolved, spreads widen</text>
+</svg>

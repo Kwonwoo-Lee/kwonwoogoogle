@@ -1,0 +1,62 @@
+---
+slug: phillips-curve-explained
+title: "What Is the Phillips Curve? The Inflation-Unemployment Trade-off and Why It Breaks Down"
+description: "The Phillips Curve explains why central banks can't easily hit full employment and low inflation at once, and why 1970s stagflation and today's flattening debate keep testing that trade-off."
+order: 235
+updated: 2026-11-30
+keywords: ["what is the Phillips Curve", "Phillips Curve explained", "unemployment inflation trade-off", "why did the Phillips Curve break down", "stagflation Phillips Curve", "what is NAIRU", "Fed dual mandate inflation unemployment", "flattened Phillips Curve"]
+seo_audited: "2026-11-30"
+---
+
+## Why Can't the Fed Just Hit Both Targets?
+
+By law, the Federal Reserve pursues two goals at once: maximum employment and stable prices — the so-called **dual mandate**. Yet read any FOMC minutes or listen to officials speak, and the framing is rarely "we're achieving both." It's almost always about which risk is bigger right now. When hiring is cooling but inflation is still running hot, you'll often see open disagreement among committee members — some pushing to cut rates, others insisting the fight against inflation isn't finished. The single graph that compresses this tension into one picture is the **Phillips Curve**. [Why Stocks Rally on Bad Jobs Data](/en/basics/economic-data-surprise-fed-reaction-function/) covered how the Fed's reaction function responds to a single data release. This lesson goes one layer deeper: the theoretical scaffolding that explains why the Fed is forced to trade off between unemployment and inflation in the first place.
+
+## A 1958 Discovery in Wage Data
+
+The curve is named after New Zealand-born economist William Phillips, who published a 1958 paper analyzing nearly a century of British data, from 1861 to 1957. He found a clear inverse relationship: when unemployment was low, nominal wage growth was high, and when unemployment was high, wage growth slowed. Phillips's original finding was strictly about wages and unemployment — it said nothing directly about consumer prices. Economists Paul Samuelson and Robert Solow later reframed it, pointing out that rising wages eventually get passed through to the prices businesses charge, and swapped wage growth on the vertical axis for inflation. That gave us the version everyone recognizes today: a trade-off between unemployment and inflation. The message is simple. Push unemployment down toward full employment, and you should expect to tolerate somewhat higher inflation. Push inflation down firmly, and you should expect unemployment to rise. This is exactly why the dual mandate isn't really about "hitting both targets perfectly" — it's about choosing where on this trade-off to sit.
+
+## The Mechanism: Why a Tight Labor Market Pushes Prices Up
+
+The reasoning behind this trade-off comes from labor-market supply and demand. Low unemployment means workers are scarce, which hands them more bargaining power. Firms have to offer higher wages to retain staff or hire new ones, and those higher labor costs eventually get passed through into the prices of goods and services. Low unemployment also tends to coincide with strong consumer and business demand, which makes firms more confident that customers will actually pay those higher prices. The reverse holds when unemployment is high: workers have less leverage, demand is soft, and firms find it harder to raise prices or wages. Compress that into one chain: low unemployment → tight labor market → wage pressure and strong demand → rising prices. That's the story behind the Phillips Curve's downward-sloping shape. It's also exactly why, as covered in [Economic Data Surprises and the Fed's Reaction Function](/en/basics/economic-data-surprise-fed-reaction-function/), markets and the Fed often react more to the average hourly earnings line in a jobs report than to the headline payroll number — wages are the direct transmission channel this curve describes.
+
+## A Hypothetical Walk-Through
+
+A stylized example makes the shape concrete. Suppose an economy sits at 6% unemployment and 1% inflation. If the central bank cuts rates to stimulate hiring and unemployment falls to 4%, the tighter labor market that results could push inflation up toward 3-4%. Conversely, driving inflation down further below 1% might require raising rates enough that unemployment climbs above 6%. These two hypothetical paths are simply different points along the same curve. The crucial caveat: this isn't a precision instrument that tells you exactly how many unemployment points buy exactly one inflation point. The slope and shape shift with supply conditions, inflation expectations, and labor-market structure — which is precisely the opening Milton Friedman and Edmund Phelps exploited in their critique.
+
+## Short Run vs. Long Run: Friedman, Phelps, and NAIRU
+
+When the curve first appeared, it was treated almost like a stable menu policymakers could pick from at will. Friedman and Phelps pushed back hard in the late 1960s, arguing the trade-off only holds in the **short run**, before people's inflation expectations catch up. Here's the logic: if a central bank keeps printing money to push unemployment down, inflation rises and unemployment initially falls. But once workers and firms learn to expect that ongoing inflation and start baking it into wage and price contracts, holding the same unemployment rate requires ever-higher inflation just to keep delivering the same real surprise. Eventually unemployment settles back near the **natural rate**, or more precisely **NAIRU (Non-Accelerating Inflation Rate of Unemployment)** — the rate at which inflation stops accelerating regardless of its level. Graph it, and the short-run curve slopes downward, but the long-run curve becomes close to vertical at the natural rate. The implication matters: a central bank that keeps trying to push unemployment below its natural rate through persistent stimulus risks ending up back at the same unemployment level, just with permanently higher inflation to show for it. This is the theoretical backbone behind why the Fed frames monetary policy today less as "a lever to pump growth" and more as "the discipline of keeping inflation expectations anchored."
+
+## The 1970s Breakdown: Why Stagflation Shattered the Curve
+
+The most famous challenge to the simple Phillips Curve came from the stagflation of the 1970s, covered in [What Is Stagflation](/en/basics/stagflation-stocks-explained/). Through two oil shocks, the U.S. experienced inflation and unemployment both running into double digits at once — a combination the basic curve says shouldn't happen, since high unemployment should come with low inflation. The consensus view today isn't that this disproved the Phillips Curve outright, but that the 1970s shock came from the **supply side**, not demand. Oil supply collapsed and costs spiked for reasons that had nothing to do with a tight labor market. Graphically, the curve didn't move along itself — the whole curve shifted outward, to a worse combination of both variables. Compounding this, the self-reinforcing loop Friedman and Phelps warned about kicked in: as high inflation persisted, people learned to expect it and baked those expectations into wage and price demands, which fed back into even higher realized inflation. What finally broke the cycle, by most financial-history accounts, wasn't a gentle policy adjustment — it was Fed Chair Paul Volcker's decision after taking office in 1979 to push interest rates to extreme levels, deliberately forcing a deep recession to crush demand.
+
+## Today's Debate: A Flatter Curve and the Fed's Dilemma
+
+Since the 2008 financial crisis, and again in the 2020s, debate over the Phillips Curve's shape has resurfaced. A number of empirical studies have pointed to a **flattened Phillips Curve** — unemployment swinging up and down without inflation reacting as sharply as it once did. Whether this flattening reflects a genuine structural shift or just a statistical quirk of a particular period remains unsettled, with research pointing in different directions. During the 2020-2022 period of supply-chain disruption and energy-price spikes, some analyses instead found the curve temporarily steepening again. The fact that the slope itself seems to shift from era to era reinforces the modern view: the Phillips Curve isn't a fixed law but an empirical relationship whose shape depends on supply conditions and inflation expectations at that moment. Institutions like the Bank for International Settlements have increasingly framed the central bank's real job not as fine-tuning this slope to trade off unemployment against inflation with precision, but as defending the credibility of a firmly anchored inflation target. That same tension plays out inside the FOMC: when cooling employment signals and above-target inflation show up simultaneously, officials openly split over which risk is bigger right now — and that very disagreement is itself a sign of how much harder this trade-off has become to read in an era when the curve no longer behaves as predictably as it once did.
+
+## What Investors Should Take Away
+
+Understanding the Phillips Curve widens how you read economic data. First, it explains why markets and the Fed weight the wage-growth line in a jobs report more heavily than the raw payroll count — wages are the core transmission channel this curve describes. Second, it explains why the Fed's messaging shifts between "we'll tolerate a bit more unemployment to finish the inflation fight" and "protecting jobs comes first" — these aren't arbitrary mood swings, they're the dual mandate's structural tension showing through. Third, it's the framework for understanding why a stagflation-style environment, where both unemployment and inflation worsen together, is so much harder to manage than an ordinary downturn. What this lesson does not provide is a forecasting tool. The Phillips Curve's own slope shifts over time — it's a useful lens for understanding the trade-off central banks face, not a formula you can plug numbers into to predict the next rate decision.
+
+## Summary
+
+- The Phillips Curve describes an inverse relationship between unemployment and inflation (originally wage growth), first identified by William Phillips in 1958 using historical British data.
+- The mechanism runs through the labor market: lower unemployment means more worker bargaining power and stronger demand, both of which push prices higher.
+- Friedman and Phelps argued the trade-off only holds in the short run, before inflation expectations adjust; in the long run, unemployment returns to its natural rate (NAIRU) and the curve becomes close to vertical.
+- 1970s stagflation shifted the entire curve outward, driven by oil-supply shocks and a self-reinforcing rise in inflation expectations — showing the curve is an empirical relationship that moves, not a fixed law.
+- Today's debate over a flattened curve, and its re-steepening during the 2020s supply shock, feeds directly into ongoing disagreement among Fed officials over which risk — rising unemployment or sticky inflation — deserves more weight right now.
+
+## FAQ
+
+### Is the Phillips Curve still considered valid?
+Most economists and central banks don't think the relationship has vanished entirely, but the consensus view treats it as an empirical relationship whose shape shifts with supply conditions and inflation expectations, rather than a stable, predictable curve.
+
+### What does a "flattened" Phillips Curve mean?
+It describes periods where inflation responds less sharply to swings in unemployment than it used to. Whether this reflects a lasting structural change or a temporary feature of a particular period is still debated across studies.
+
+### How is NAIRU actually measured?
+NAIRU isn't something you can observe directly — it's estimated using economic models, and those estimates can vary significantly depending on the method and time period used. Central banks typically treat it as a range of plausible estimates rather than a single confirmed number.
+
+> ⚠️ This article is for informational and educational purposes only and is not a recommendation regarding any monetary policy stance or investment strategy. The historical cases and current debates referenced here are simplified summaries based on published research and reporting; the actual statistical relationship and its interpretation vary by period and methodology.

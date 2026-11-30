@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<rect x="0" y="0" width="620" height="400" rx="12" fill="#fdfdfb" stroke="#e1e0d9"/>
+<text x="310" y="24" font-size="14" fill="#20201a" text-anchor="middle" font-weight="700">브레이크이븐 인플레이션: 명목 국채 수익률 vs TIPS 실질금리</text>
+
+<rect x="40" y="52" width="540" height="200" fill="none" stroke="#c7c6bb" stroke-width="1"/>
+<text x="44" y="46" font-size="12" fill="#767568" text-anchor="start" font-weight="700">만기별 수익률 (%)</text>
+
+<line x1="120" y1="52" x2="120" y2="252" stroke="#e5e4da" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="340" y1="52" x2="340" y2="252" stroke="#e5e4da" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="540" y1="52" x2="540" y2="252" stroke="#e5e4da" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="120" y="266" font-size="10" fill="#5a5950" text-anchor="middle">5년</text>
+<text x="340" y="266" font-size="10" fill="#5a5950" text-anchor="middle">10년</text>
+<text x="540" y="266" font-size="10" fill="#5a5950" text-anchor="middle">30년</text>
+
+<!-- nominal yield line (blue, upper) -->
+<path d="M 120,120 L 340,96 L 540,86" fill="none" stroke="#1a5fb4" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="120" cy="120" r="3.2" fill="#1a5fb4"/>
+<circle cx="340" cy="96" r="3.2" fill="#1a5fb4"/>
+<circle cx="540" cy="86" r="3.2" fill="#1a5fb4"/>
+
+<!-- TIPS real yield line (orange, lower) -->
+<path d="M 120,196 L 340,176 L 540,170" fill="none" stroke="#c9532a" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="120" cy="196" r="3.2" fill="#c9532a"/>
+<circle cx="340" cy="176" r="3.2" fill="#c9532a"/>
+<circle cx="540" cy="170" r="3.2" fill="#c9532a"/>
+
+<!-- breakeven gap arrows -->
+<line x1="120" y1="120" x2="120" y2="196" stroke="#8a4fd1" stroke-width="1.4" stroke-dasharray="3,2"/>
+<line x1="340" y1="96" x2="340" y2="176" stroke="#8a4fd1" stroke-width="1.4" stroke-dasharray="3,2"/>
+<line x1="540" y1="86" x2="540" y2="170" stroke="#8a4fd1" stroke-width="1.4" stroke-dasharray="3,2"/>
+<text x="126" y="160" font-size="9.5" fill="#8a4fd1" font-weight="700">2.3%</text>
+<text x="346" y="138" font-size="9.5" fill="#8a4fd1" font-weight="700">2.4%</text>
+<text x="546" y="130" font-size="9.5" fill="#8a4fd1" font-weight="700">2.3%</text>
+
+<rect x="400" y="58" width="12" height="3" fill="#1a5fb4"/>
+<text x="416" y="63" font-size="10" fill="#1a5fb4" text-anchor="start" font-weight="700">명목 국채 수익률</text>
+<rect x="400" y="74" width="12" height="3" fill="#c9532a"/>
+<text x="416" y="79" font-size="10" fill="#c9532a" text-anchor="start" font-weight="700">TIPS 실질금리</text>
+<rect x="400" y="90" width="12" height="3" fill="#8a4fd1"/>
+<text x="416" y="95" font-size="10" fill="#8a4fd1" text-anchor="start" font-weight="700">브레이크이븐(간격)</text>
+
+<text x="44" y="286" font-size="12" fill="#767568" text-anchor="start" font-weight="700">CPI 서프라이즈와 브레이크이븐 폭 변화 (bp, 설명용 가상 수치)</text>
+<line x1="180" y1="300" x2="180" y2="384" stroke="#e5e4da" stroke-width="1"/>
+
+<text x="170" y="314" font-size="10" fill="#5a5950" text-anchor="end">CPI 하회(냉각): 220bp</text>
+<rect x="180" y="306" width="88" height="16" fill="#d0453b"/>
+
+<text x="170" y="342" font-size="10" fill="#5a5950" text-anchor="end">기준선: 240bp</text>
+<rect x="180" y="334" width="96" height="16" fill="#9a998d"/>
+
+<text x="170" y="370" font-size="10" fill="#1a5fb4" text-anchor="end" font-weight="700">CPI 상회(서프라이즈): 250bp</text>
+<rect x="180" y="362" width="100" height="16" fill="#1a5fb4"/>
+
+<text x="310" y="396" font-size="9.5" fill="#9a998d" text-anchor="middle">* 설명을 위한 가상 수치이며 실제 시장 데이터가 아님</text>
+</svg>

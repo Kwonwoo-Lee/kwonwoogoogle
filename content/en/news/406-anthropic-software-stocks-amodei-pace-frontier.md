@@ -4,6 +4,7 @@ title: "Anthropic Jumps 15.9% Past $100 as Chips Rally and Software Stocks Lose 
 description: "Dario Amodei's 'Pace the Frontier, Part 2' essay and a 6-week model delay sent Anthropic up 15.9% and lifted chip stocks, but erased $12B from Salesforce, Adobe and peers."
 published: 2026-12-01
 keywords: ["Anthropic stock today", "why is Anthropic stock up", "Dario Amodei AI regulation essay", "Anthropic delays model training", "software stocks fall Anthropic", "Salesforce Adobe stock drop", "Pace the Frontier Part 2", "AI stocks December 2026"]
+seo_audited: 2026-12-01
 ---
 
 ## What Happened

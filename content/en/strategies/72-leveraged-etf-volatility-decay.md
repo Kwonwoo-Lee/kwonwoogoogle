@@ -5,7 +5,7 @@ description: "Why daily rebalancing in leveraged ETFs causes volatility decay, a
 order: 72
 updated: 2026-10-03
 keywords: ["leveraged etf decay", "volatility decay etf", "why do leveraged etfs lose value", "TQQQ long term hold", "3x leveraged etf risk", "leveraged etf daily rebalancing", "SOXL long term", "beta slippage leveraged etf"]
-seo_audited: 2026-10-03
+seo_audited: 2026-12-01
 ---
 
 ## "The Index Was Up — So Why Is My 3x Fund Down?"

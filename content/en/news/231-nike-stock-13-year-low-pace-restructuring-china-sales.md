@@ -4,7 +4,7 @@ title: "Nike Stock Sinks to a 13-Year Low Near $33 as China Sales Plunge 26% and
 description: "Nike shares closed at a 13-year low of $33.03 after Q1 earnings, as Greater China sales fell 26% and the company unveiled a 'Pace' plan to cut $2.5 billion in costs by 2031."
 published: 2026-10-03
 keywords: ["Nike stock 13-year low", "Nike stock price today", "Nike China sales decline 26 percent", "Nike Pace restructuring plan", "Nike 2.5 billion cost savings 2031", "NKE stock earnings reaction", "Nike fiscal 2027 guidance", "Citi Nike price target $32"]
-seo_audited: 2026-10-03
+seo_audited: 2026-12-01
 ---
 
 ## What Happened

@@ -4,7 +4,7 @@ title: "Treasury and IRS Move to Shut Down the ETF 'Tax Loophole' That Let the W
 description: "Treasury Secretary Bessent and the IRS issued new guidance targeting Section 351 ETF conversions, a strategy that helped wealthy investors defer billions in capital gains taxes."
 published: 2026-10-03
 keywords: ["Section 351 ETF tax loophole", "Treasury IRS ETF crackdown", "Bessent ETF tax avoidance", "capital gains tax deferral ETF", "crypto ETF in-kind redemption tax", "IBIT ETHA tax rules", "ETF conversion wealthy investors", "IRS Notice 2026-62"]
-seo_audited: 2026-10-03
+seo_audited: 2026-12-01
 ---
 
 ## What Happened

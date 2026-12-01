@@ -4,6 +4,7 @@ title: "Affirm (AFRM) Upgraded to Buy at UBS, $90 Target - Stock Still 32% Below
 description: "UBS upgraded Affirm to Buy with a $90 target as Cyber Monday BNPL spending hit a record $1.09B. Here's why AFRM stock still sits roughly 32% below its 52-week high."
 published: 2026-11-30
 keywords: ["Affirm stock today", "AFRM UBS upgrade Buy", "Affirm price target $90", "Cyber Monday BNPL spending 2026", "buy now pay later stocks", "Affirm delinquency credit losses", "Affirm vs Klarna vs PayPal", "AFRM 52-week high"]
+seo_audited: 2026-12-01
 ---
 
 ## What Happened

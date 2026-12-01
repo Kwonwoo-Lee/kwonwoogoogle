@@ -5,7 +5,7 @@ description: "일일 재조정 구조가 만드는 변동성 끌림(Volatility D
 order: 72
 updated: 2026-10-03
 keywords: ["레버리지 ETF 변동성 끌림", "변동성 끌림이란", "레버리지 ETF 디케이", "TQQQ 장기보유", "3배 레버리지 ETF 위험", "레버리지 ETF 장기투자 위험", "음의 복리효과", "SOXL 장기보유"]
-seo_audited: 2026-10-03
+seo_audited: 2026-12-01
 ---
 
 ## "2배 ETF인데 왜 2배가 안 됐지?"라는 질문의 답

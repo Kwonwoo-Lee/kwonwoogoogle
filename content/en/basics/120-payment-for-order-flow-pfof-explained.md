@@ -5,7 +5,7 @@ description: "How zero-commission brokers like Robinhood really get paid: the pa
 order: 120
 updated: 2026-10-04
 keywords: ["what is payment for order flow", "PFOF explained", "how does Robinhood make money with no commission", "what is NBBO", "best execution rule explained", "why did the EU ban PFOF", "price improvement trading", "payment for order flow controversy"]
-seo_audited: 2026-10-04
+seo_audited: 2026-12-02
 ---
 
 ## If the Commission Is Zero, Where Does the Broker's Money Come From

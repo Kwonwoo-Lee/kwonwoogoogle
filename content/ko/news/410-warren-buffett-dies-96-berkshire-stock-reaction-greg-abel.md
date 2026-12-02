@@ -52,9 +52,9 @@ seo_audited: 2026-12-02
 
 이 글은 아래 실제 보도를 바탕으로 종합·재구성한 자체 분석이며, 원문을 그대로 옮긴 것이 아닙니다. 정확한 최신 수치와 세부 사실은 원문을 직접 확인하시기 바랍니다.
 
-- [Warren Buffett, the billionaire sage of investing, dies at age 96 - CNBC](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)
-- [Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus - Business Wire](https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus)
-- [Warren Buffett dies at 96 - Axios](https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary)
-- [Warren Buffett Dead at 96: Will the Berkshire Hathaway Premium Now Fade? - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dead-96-berkshire-005509928.html)
+- [Legendary investor Warren Buffett dies - NPR](https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway)
+- [Warren Buffett, homespun investor who built a vast fortune, dies at 96 - The Washington Post](https://www.washingtonpost.com/obituaries/2026/12/01/warren-buffett-homespun-investor-who-built-vast-fortune-dies-96/)
+- [Warren Buffett dies at 96 as Berkshire Hathaway announces his death - Fox Business](https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96)
+- [Warren Buffett dies at age 96 - Yahoo Finance](https://finance.yahoo.com/markets/article/warren-buffett-dies-at-age-96-235037199.html)
 
 > 이 글은 투자 권유가 아니며, 특정 종목의 매수·매도 추천이 아닙니다. 모든 투자 판단과 그 결과에 대한 책임은 투자자 본인에게 있습니다.

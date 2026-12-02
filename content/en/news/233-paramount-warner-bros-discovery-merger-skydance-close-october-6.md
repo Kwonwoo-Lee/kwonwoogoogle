@@ -4,7 +4,7 @@ title: "Paramount-Warner Bros. Discovery's $111 Billion Merger Set to Close Octo
 description: "Paramount Skydance and Warner Bros. Discovery confirmed their $111 billion merger closes Oct. 6, 2026, with WBD shareholders paid $31.02 a share and the new giant renamed Skydance."
 published: 2026-10-04
 keywords: ["Warner Bros Discovery merger close date", "WBD stock buyout price", "Paramount Skydance Warner Bros", "Skydance company name", "WBD $31 per share cash", "Paramount Warner Bros merger October 6", "HBO Max CNN CBS merger", "WBD merger arbitrage"]
-seo_audited: 2026-10-04
+seo_audited: 2026-12-02
 ---
 
 ## What Happened

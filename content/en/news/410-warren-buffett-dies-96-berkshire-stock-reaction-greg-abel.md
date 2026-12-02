@@ -52,9 +52,9 @@ Related reading: [S&P 500 Closes at 7,344.73, Right Back at the 200-Day Line](/e
 
 This article is an independent synthesis and analysis based on the reporting below, not a reproduction of the original articles. Please consult the original sources directly for the most accurate and current figures.
 
-- [Warren Buffett, the billionaire sage of investing, dies at age 96 - CNBC](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)
-- [Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus - Business Wire](https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus)
-- [Warren Buffett dies at 96 - Axios](https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary)
-- [Warren Buffett Dead at 96: Will the Berkshire Hathaway Premium Now Fade? - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dead-96-berkshire-005509928.html)
+- [Legendary investor Warren Buffett dies - NPR](https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway)
+- [Warren Buffett, homespun investor who built a vast fortune, dies at 96 - The Washington Post](https://www.washingtonpost.com/obituaries/2026/12/01/warren-buffett-homespun-investor-who-built-vast-fortune-dies-96/)
+- [Warren Buffett dies at 96 as Berkshire Hathaway announces his death - Fox Business](https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96)
+- [Warren Buffett dies at age 96 - Yahoo Finance](https://finance.yahoo.com/markets/article/warren-buffett-dies-at-age-96-235037199.html)
 
 > This article is not investment advice and does not constitute a recommendation to buy or sell any security. All investment decisions and their outcomes are the sole responsibility of the investor.

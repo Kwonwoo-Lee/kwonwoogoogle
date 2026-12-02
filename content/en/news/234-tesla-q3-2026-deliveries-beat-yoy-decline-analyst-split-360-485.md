@@ -4,7 +4,7 @@ title: "Tesla Q3 2026 Deliveries Beat Estimates at 486,532, But Still Fell Year-
 description: "Tesla delivered 486,532 vehicles in Q3, topping estimates by roughly 25,000 and sending shares up 5%, yet deliveries still fell 2.1% year-over-year. Here's why Wall Street targets range from $360 to $485."
 published: 2026-10-04
 keywords: ["Tesla Q3 2026 deliveries", "why did Tesla stock jump 5 percent", "TSLA analyst price target", "Tesla deliveries fall year over year", "Tesla Q3 earnings October 21", "Tesla Semi truck production", "EV tax credit expiration Tesla", "Tesla robotaxi FSD"]
-seo_audited: 2026-10-04
+seo_audited: 2026-12-02
 ---
 
 ## What Happened

@@ -5,7 +5,7 @@ description: "How a direct listing skips underwriters and a fixed offer price to
 order: 121
 updated: 2026-10-04
 keywords: ["what is a direct listing", "direct listing vs IPO", "how does a direct listing work", "Spotify direct listing", "Coinbase direct listing", "what is a reference price IPO", "direct listing lockup", "going public without an IPO"]
-seo_audited: 2026-10-04
+seo_audited: 2026-12-02
 ---
 
 ## Does Going Public Always Require an IPO

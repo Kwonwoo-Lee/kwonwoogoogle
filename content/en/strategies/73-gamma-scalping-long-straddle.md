@@ -5,7 +5,7 @@ description: "How gamma scalping — buying a straddle and rebalancing it back t
 order: 73
 updated: 2026-10-04
 keywords: ["gamma scalping", "gamma scalping explained", "delta hedging strategy", "long straddle strategy", "realized vs implied volatility", "volatility trading strategy", "delta neutral trading", "gamma scalping example"]
-seo_audited: 2026-10-04
+seo_audited: 2026-12-02
 ---
 
 ## Betting on "It Will Move a Lot," Not on Which Way

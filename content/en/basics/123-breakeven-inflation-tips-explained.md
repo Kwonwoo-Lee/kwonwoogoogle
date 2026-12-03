@@ -5,7 +5,7 @@ description: "How the yield gap between TIPS and regular Treasuries produces the
 order: 123
 updated: 2026-10-05
 keywords: ["what is breakeven inflation", "breakeven inflation rate explained", "TIPS meaning investing", "inflation expectations bond market", "how to calculate breakeven inflation", "TIPS vs treasury bonds", "market based inflation expectations"]
-seo_audited: 2026-10-05
+seo_audited: 2026-12-03
 ---
 
 ## Why a Stock Investor Should Care About "Inflation Expectations Just Rose"

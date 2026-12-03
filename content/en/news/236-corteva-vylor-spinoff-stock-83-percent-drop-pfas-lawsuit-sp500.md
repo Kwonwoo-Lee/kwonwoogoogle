@@ -4,7 +4,7 @@ title: "Corteva Stock 'Crashed' 83% in a Day - But Shareholders Didn't Lose a Ce
 description: "Corteva shares fell 83.8% to $12.56 when it spun off Vylor, erasing $42B of market cap on paper. Here's why that's misleading, plus the PFAS asset-shielding suit and S&P 500 index swap behind it."
 published: 2026-10-05
 keywords: ["Corteva stock crash explained", "CTVA stock 83 percent drop", "Vylor stock VYLR", "Corteva Vylor spinoff", "Corteva PFAS lawsuit", "why did spinoff stock drop", "Vylor S&P 500 index", "Corteva market cap $42 billion"]
-seo_audited: 2026-10-05
+seo_audited: 2026-12-03
 ---
 
 ## What Happened

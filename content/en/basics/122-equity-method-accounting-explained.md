@@ -5,7 +5,7 @@ description: "How a 20-50% stake in an associate flows into equity-pickup income
 order: 122
 updated: 2026-10-05
 keywords: ["what is the equity method", "equity method accounting explained", "equity method vs consolidation", "associate company accounting", "equity pickup income", "equity method impairment", "equity method example", "holding company equity method earnings"]
-seo_audited: 2026-10-05
+seo_audited: 2026-12-03
 ---
 
 ## Why Does a Non-Subsidiary's Income Show Up Anyway

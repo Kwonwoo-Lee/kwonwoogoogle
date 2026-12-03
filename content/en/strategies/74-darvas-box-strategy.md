@@ -5,7 +5,7 @@ description: "Learn Nicolas Darvas's box theory: define a Darvas box with the 3-
 order: 74
 updated: 2026-10-05
 keywords: ["darvas box strategy", "darvas box theory", "nicolas darvas trading", "box breakout strategy", "how to trade darvas box", "stock box theory", "pyramiding stock trades", "darvas box stop loss"]
-seo_audited: 2026-10-05
+seo_audited: 2026-12-03
 ---
 
 ## What Is a Darvas Box: A Dancer's Breakout System

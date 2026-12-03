@@ -4,7 +4,7 @@ title: "Onsemi (ON) Stock Fell in June, Jumped 8% in October - Same Synaptics De
 description: "Onsemi swapped its $7B all-stock bid for Synaptics for a $5.7B all-cash deal, and both stocks rallied. In June, the original stock deal sent Onsemi's own shares lower - here's why."
 published: 2026-10-05
 keywords: ["onsemi stock news today", "ON Synaptics acquisition", "onsemi Synaptics $5.7 billion deal", "SYNA stock up 14 percent", "onsemi $123 per share cash", "Synaptics competing bid", "edge AI chip M&A", "why did onsemi stock react differently"]
-seo_audited: 2026-10-05
+seo_audited: 2026-12-03
 ---
 
 ## What Happened

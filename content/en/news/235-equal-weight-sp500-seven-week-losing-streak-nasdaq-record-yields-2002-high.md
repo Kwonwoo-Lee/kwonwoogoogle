@@ -4,7 +4,7 @@ title: "Equal-Weight S&P 500 Just Hit a Third-Ever 7-Week Losing Streak - While 
 description: "The equal-weight S&P 500 (RSP) fell for a 7th straight week, only the third time ever, even as the Nasdaq 100 hit a record and the 10-year yield hit 5.34%, a 24-year high."
 published: 2026-10-04
 keywords: ["equal-weight S&P 500 losing streak", "why is RSP ETF falling", "Nasdaq 100 record high October 2026", "10-year Treasury yield highest since 2002", "S&P 500 market breadth 2026", "KBW bank index correction", "AI megacap concentration risk", "September jobs report market reaction"]
-seo_audited: 2026-10-04
+seo_audited: 2026-12-03
 ---
 
 ## What Happened

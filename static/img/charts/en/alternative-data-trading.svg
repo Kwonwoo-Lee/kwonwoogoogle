@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" font-family="'Segoe UI', Arial, sans-serif">
+<rect x="0" y="0" width="640" height="500" rx="12" fill="#fdfdfb" stroke="#e1e0d9"/>
+<text x="320" y="24" font-size="14" fill="#20201a" text-anchor="middle" font-weight="700">Alternative Data Trading: Nowcasting Revenue Before Earnings</text>
+
+<defs>
+  <marker id="altArrowEn" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+    <path d="M0,0 L6,3 L0,6 Z" fill="#767568"/>
+  </marker>
+  <marker id="altArrowGreenEn" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+    <path d="M0,0 L6,3 L0,6 Z" fill="#1f9d55"/>
+  </marker>
+  <marker id="altArrowRedEn" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+    <path d="M0,0 L6,3 L0,6 Z" fill="#d0453b"/>
+  </marker>
+</defs>
+
+<!-- three parallel sources -->
+<rect x="20" y="46" width="180" height="64" rx="8" fill="#1a5fb4" opacity="0.1" stroke="#1a5fb4" stroke-width="1.3"/>
+<text x="110" y="66" font-size="10.5" fill="#1a5fb4" text-anchor="middle" font-weight="700">Credit Card Panels</text>
+<text x="110" y="85" font-size="9.3" fill="#5a5950" text-anchor="middle">Weekly transaction count</text>
+<text x="110" y="98" font-size="9.3" fill="#5a5950" text-anchor="middle">and dollar volume</text>
+
+<rect x="230" y="46" width="180" height="64" rx="8" fill="#8a4fd1" opacity="0.1" stroke="#8a4fd1" stroke-width="1.3"/>
+<text x="320" y="66" font-size="10.5" fill="#6a3aa8" text-anchor="middle" font-weight="700">Satellite Imagery</text>
+<text x="320" y="85" font-size="9.3" fill="#5a5950" text-anchor="middle">Store parking-lot car counts,</text>
+<text x="320" y="98" font-size="9.3" fill="#5a5950" text-anchor="middle">inventory and logistics</text>
+
+<rect x="440" y="46" width="180" height="64" rx="8" fill="#1f9d55" opacity="0.09" stroke="#1f9d55" stroke-width="1.3"/>
+<text x="530" y="66" font-size="10.5" fill="#188a48" text-anchor="middle" font-weight="700">Customs Export Data</text>
+<text x="530" y="85" font-size="9.3" fill="#5a5950" text-anchor="middle">Volume and value by</text>
+<text x="530" y="98" font-size="9.3" fill="#5a5950" text-anchor="middle">product and country</text>
+
+<!-- converging arrows -->
+<path d="M 130,110 L 280,150" fill="none" stroke="#767568" stroke-width="1.4" marker-end="url(#altArrowEn)"/>
+<path d="M 320,110 L 320,150" fill="none" stroke="#767568" stroke-width="1.4" marker-end="url(#altArrowEn)"/>
+<path d="M 510,110 L 360,150" fill="none" stroke="#767568" stroke-width="1.4" marker-end="url(#altArrowEn)"/>
+
+<!-- nowcast model box -->
+<rect x="190" y="152" width="260" height="62" rx="8" fill="#20201a" opacity="0.06" stroke="#767568" stroke-width="1.3"/>
+<text x="320" y="173" font-size="11" fill="#20201a" text-anchor="middle" font-weight="700">Nowcast Estimation Model</text>
+<text x="320" y="190" font-size="9.3" fill="#5a5950" text-anchor="middle">Bias-corrected signals combined into</text>
+<text x="320" y="203" font-size="9.3" fill="#5a5950" text-anchor="middle">a pre-earnings revenue growth estimate</text>
+
+<path d="M 320,214 L 320,240" fill="none" stroke="#767568" stroke-width="1.4" marker-end="url(#altArrowEn)"/>
+
+<!-- compare box -->
+<rect x="200" y="242" width="240" height="56" rx="8" fill="#c98a1f" opacity="0.1" stroke="#c98a1f" stroke-width="1.3"/>
+<text x="320" y="263" font-size="10.5" fill="#a9710f" text-anchor="middle" font-weight="700">Compare vs. Analyst Consensus</text>
+<text x="320" y="279" font-size="9.3" fill="#5a5950" text-anchor="middle">Check the gap against sell-side forecasts</text>
+
+<path d="M 260,298 L 190,334" fill="none" stroke="#1f9d55" stroke-width="1.6" marker-end="url(#altArrowGreenEn)"/>
+<text x="195" y="320" font-size="9.5" fill="#1f9d55" text-anchor="middle" font-weight="700">Clear gap</text>
+
+<path d="M 380,298 L 455,334" fill="none" stroke="#d0453b" stroke-width="1.6" marker-end="url(#altArrowRedEn)"/>
+<text x="460" y="320" font-size="9.5" fill="#d0453b" text-anchor="middle" font-weight="700">No gap</text>
+
+<!-- outcome boxes -->
+<rect x="65" y="336" width="230" height="62" rx="8" fill="#1f9d55" opacity="0.09" stroke="#1f9d55" stroke-width="1.4"/>
+<text x="180" y="357" font-size="10.5" fill="#188a48" text-anchor="middle" font-weight="700">Consider a Position</text>
+<text x="180" y="374" font-size="9.3" fill="#5a5950" text-anchor="middle">Weeks ahead of earnings, watching</text>
+<text x="180" y="387" font-size="9.3" fill="#5a5950" text-anchor="middle">for a consensus revision</text>
+
+<rect x="345" y="336" width="230" height="62" rx="8" fill="#d0453b" opacity="0.08" stroke="#d0453b" stroke-width="1.4"/>
+<text x="460" y="357" font-size="10.5" fill="#b03a30" text-anchor="middle" font-weight="700">No Signal, Hold</text>
+<text x="460" y="374" font-size="9.3" fill="#5a5950" text-anchor="middle">Sampling bias or noise can't be</text>
+<text x="460" y="387" font-size="9.3" fill="#5a5950" text-anchor="middle">ruled out, so stay flat</text>
+
+<rect x="40" y="408" width="560" height="72" rx="8" fill="#20201a" opacity="0.05" stroke="#767568" stroke-width="1.2"/>
+<text x="320" y="428" font-size="10.3" fill="#20201a" text-anchor="middle" font-weight="700">Core idea: estimate revenue weekly, ahead of the official earnings report (D-day)</text>
+<text x="320" y="446" font-size="9.3" fill="#5a5950" text-anchor="middle">Card panels are only a sample of total spending, and satellite car counts can mistake</text>
+<text x="320" y="461" font-size="9.3" fill="#5a5950" text-anchor="middle">delivery trucks for customers; licensing cost limits this mostly to institutional players</text>
+
+<text x="320" y="492" font-size="9.3" fill="#767568" text-anchor="middle">Actual data weighting varies by model; this is a simplified diagram of the mechanism</text>
+</svg>

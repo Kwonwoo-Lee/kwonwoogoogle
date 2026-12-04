@@ -5,7 +5,7 @@ description: "Why implied volatility differs by strike for options on the same s
 order: 125
 updated: 2026-10-06
 keywords: ["what is volatility smile", "volatility skew explained", "put skew meaning", "why does implied volatility differ by strike", "volatility smile vs skew", "out of the money put volatility", "options volatility surface"]
-seo_audited: 2026-10-06
+seo_audited: 2026-12-04
 ---
 
 ## Black-Scholes Assumes One Volatility. Markets Don't Deliver One.

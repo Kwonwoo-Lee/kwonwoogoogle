@@ -5,7 +5,7 @@ description: "CFD가 주식 소유 없이 가격 차이만 정산하는 장외�
 order: 124
 updated: 2026-10-06
 keywords: ["CFD란 무엇인가", "차액결제거래 뜻", "CFD 거래 원리", "CFD 레버리지 마진콜", "CFD 전문투자자 요건", "CFD 세금 양도소득세", "SG증권 CFD 사태"]
-seo_audited: 2026-10-06
+seo_audited: 2026-12-04
 ---
 
 ## 주식을 "소유"하지 않고도 주가로 돈을 번다는 거래

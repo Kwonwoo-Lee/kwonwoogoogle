@@ -5,7 +5,7 @@ description: "Why a CFD is a swap-like OTC derivative that settles only the pric
 order: 124
 updated: 2026-10-06
 keywords: ["what is a CFD", "contract for difference explained", "CFD leverage margin call", "CFD vs margin trading", "CFD vs short selling", "SG Securities CFD scandal", "why CFD banned in US"]
-seo_audited: 2026-10-06
+seo_audited: 2026-12-04
 ---
 
 ## Making Money Off a Stock You Never Owned

@@ -4,7 +4,7 @@ title: "PTC Jumps 34% While C.H. Robinson Falls 11% - Two M&A Deals, Same Day, O
 description: "Schneider Electric's $22.6B all-cash bid for PTC sent it up 34%, while C.H. Robinson fell 11% on its own $5.8B RXO deal - the same day, opposite directions."
 published: 2026-10-06
 keywords: ["PTC stock surge reason", "Schneider Electric PTC acquisition", "CH Robinson stock drop", "CH Robinson RXO acquisition", "PTC $205 per share deal", "M&A announcement stock reaction", "acquirer stock dilution", "RXO stock surge"]
-seo_audited: 2026-10-06
+seo_audited: 2026-12-05
 ---
 
 ## What Happened

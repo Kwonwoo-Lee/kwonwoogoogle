@@ -4,7 +4,7 @@ title: "Option Care Health (OPCH) Stock Jumps 34% as McKesson and CD&R Agree to 
 description: "McKesson and private equity firm CD&R struck a definitive deal to take Option Care Health private at $32.05 a share, a 37% premium. The stock had already jumped 22% a day earlier on the first report."
 published: 2026-10-06
 keywords: ["Option Care Health stock", "OPCH acquisition", "McKesson CD&R buyout", "home infusion M&A", "McKesson stock news", "OPCH $32.05 per share", "home infusion market 2026", "private equity healthcare buyout"]
-seo_audited: 2026-10-06
+seo_audited: 2026-12-05
 ---
 
 ## What Happened

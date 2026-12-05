@@ -5,7 +5,7 @@ description: "Why foreign investors sell Korean stocks when the won weakens, how
 order: 126
 updated: 2026-10-07
 keywords: ["won dollar exchange rate foreign investors", "why do foreigners sell korean stocks", "exchange rate kospi relationship", "currency exposure vs hedging stocks", "foreign investor outflow korea reason", "won weakness foreign selling", "exchange rate feedback loop stocks"]
-seo_audited: 2026-10-07
+seo_audited: 2026-12-05
 ---
 
 ## What Does "Foreigners Dumped Stocks as the Won Fell" Actually Mean?

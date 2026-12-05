@@ -4,7 +4,7 @@ title: "Nvidia Hits $237 Record High, $5.7 Trillion Market Cap - Options Traders
 description: "Nvidia hit a record $237.87 and $5.7 trillion market cap on October 5 as options traders price 50% odds of $6 trillion by month-end."
 published: 2026-10-06
 keywords: ["Nvidia stock record high", "Nvidia market cap 6 trillion", "NVDA stock price today", "Nvidia $150 billion buyback", "Nvidia options traders odds", "30 year treasury yield 2002 high", "why is Nvidia stock up", "Nvidia all time high October 2026"]
-seo_audited: 2026-10-06
+seo_audited: 2026-12-05
 ---
 
 ## What Happened

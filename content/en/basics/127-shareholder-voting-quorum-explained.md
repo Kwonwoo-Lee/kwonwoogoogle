@@ -5,7 +5,7 @@ description: "How ordinary and special resolutions set different quorum threshol
 order: 127
 updated: 2026-10-07
 keywords: ["ordinary vs special resolution explained", "shareholder meeting quorum korea", "what is cumulative voting", "electronic voting shareholders korea", "shadow voting abolished korea", "proxy voting agm korea", "korea commercial act cumulative voting 2025", "how agm voting works"]
-seo_audited: 2026-10-07
+seo_audited: 2026-12-05
 ---
 
 ## Why Does a Proposal Fail Even When Almost Everyone Who Voted Said Yes?

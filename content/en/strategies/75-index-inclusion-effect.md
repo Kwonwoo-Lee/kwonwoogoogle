@@ -5,7 +5,7 @@ description: "Learn how forced passive buying drives the S&P 500 and KOSPI 200 i
 order: 75
 updated: 2026-10-06
 keywords: ["index inclusion effect", "S&P 500 index addition", "KOSPI 200 rebalancing", "MSCI rebalancing trade", "passive fund flows", "buy the rumor sell the news stocks", "index effect trading strategy", "how to trade index additions"]
-seo_audited: 2026-10-06
+seo_audited: 2026-12-05
 ---
 
 ## What Is the Index Inclusion Effect: Trading Mechanical Flow, Not a Judgment Call

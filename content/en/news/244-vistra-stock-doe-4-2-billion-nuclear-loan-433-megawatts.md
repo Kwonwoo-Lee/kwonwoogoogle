@@ -4,7 +4,7 @@ title: "Vistra Stock Jumps 11% to $160 on $4.2 Billion DOE Nuclear Loan - A Diff
 description: "Vistra shares rose 11% to $160.58 after the DOE committed up to $4.2 billion to upgrade three nuclear plants, adding 433 MW - a loan, not a PPA like Google's deal."
 published: 2026-10-07
 keywords: ["Vistra stock DOE loan", "VST stock jump reason", "Vistra nuclear plant upgrade", "DOE $4.2 billion loan Vistra", "Beaver Valley Davis-Besse Perry nuclear", "nuclear uprate loan vs PPA", "Vistra stock price today", "quadruple nuclear power 2050"]
-seo_audited: 2026-10-07
+seo_audited: 2026-12-06
 ---
 
 ## What Happened

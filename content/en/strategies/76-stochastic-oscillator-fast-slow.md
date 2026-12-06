@@ -5,7 +5,7 @@ description: "How the Stochastic Oscillator's %K and %D lines are calculated, ho
 order: 76
 updated: 2026-10-07
 keywords: ["stochastic oscillator", "stochastic indicator trading", "fast vs slow stochastic", "stochastic oscillator strategy", "stochastic divergence", "stochastic 14 3 3 settings", "overbought oversold stochastic", "stochastic RSI"]
-seo_audited: 2026-10-07
+seo_audited: 2026-12-06
 ---
 
 ## What the Stochastic Oscillator Measures: Where the Close Sits Inside the Recent Range

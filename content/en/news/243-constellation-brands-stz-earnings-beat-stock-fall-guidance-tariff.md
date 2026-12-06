@@ -4,7 +4,7 @@ title: "Constellation Brands (STZ) Beats on EPS and Revenue - Stock Drops 4.5% o
 description: "Constellation Brands topped Q2 EPS and revenue estimates, yet shares fell 4.5% after hours. Here's how tariffs and shifting drinking habits dragged down its FY2027 guidance."
 published: 2026-10-07
 keywords: ["Constellation Brands stock", "STZ earnings today", "Modelo Corona stock price", "Constellation Brands guidance 2027", "beer tariff impact stock", "STZ price target cut", "sober curious trend stocks", "why did STZ stock drop"]
-seo_audited: 2026-10-07
+seo_audited: 2026-12-06
 ---
 
 ## What Happened

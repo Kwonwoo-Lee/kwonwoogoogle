@@ -4,7 +4,7 @@ title: "Google Signs 20-Year Nuclear Deal With Constellation Energy - $4.3 Billi
 description: "Google struck a 20-year power deal with Constellation Energy, driving $4.3 billion in investment to uprate 11 reactors for 890 MW. CEG stock surged over 12%."
 published: 2026-10-07
 keywords: ["Constellation Energy stock", "Google nuclear deal", "CEG stock surge reason", "Alphabet nuclear investment", "AI data center power demand", "PJM grid nuclear uprate", "nuclear uprate explained", "nuclear power stocks 2026"]
-seo_audited: 2026-10-07
+seo_audited: 2026-12-06
 ---
 
 ## What Happened

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" font-family="'Segoe UI', Arial, sans-serif">
+<rect x="0" y="0" width="620" height="320" rx="12" fill="#fdfdfb" stroke="#e1e0d9"/>
+<text x="310" y="26" font-size="14" fill="#20201a" text-anchor="middle" font-weight="700">Window Dressing Into the January Effect</text>
+
+<line x1="40" y1="250" x2="580" y2="250" stroke="#c7c6bc" stroke-width="1.2"/>
+<text x="40" y="266" font-size="10" fill="#5a5950">Mid-quarter</text>
+<text x="255" y="266" font-size="10" fill="#5a5950" text-anchor="middle">Quarter-end cutoff</text>
+<text x="420" y="266" font-size="10" fill="#5a5950" text-anchor="middle">New quarter begins</text>
+<text x="565" y="266" font-size="10" fill="#5a5950" text-anchor="end">Mid-January</text>
+
+<rect x="200" y="40" width="110" height="210" rx="8" fill="#5a5950" opacity="0.05"/>
+<text x="255" y="55" font-size="10" fill="#5a5950" text-anchor="middle" font-weight="700">Window-dressing window</text>
+<text x="255" y="68" font-size="8.5" fill="#5a5950" text-anchor="middle">(final 3-5 trading days)</text>
+
+<line x1="310" y1="40" x2="310" y2="250" stroke="#e1e0d9" stroke-width="1" stroke-dasharray="3,3"/>
+
+<!-- winner line: up into quarter end, then flat/small pullback -->
+<path d="M 60,180 L 120,168 L 180,158 L 220,142 L 260,122 L 310,108 L 370,112 L 430,116 L 480,118 L 540,120" fill="none" stroke="#1a5fb4" stroke-width="3"/>
+<circle cx="310" cy="108" r="4" fill="#1a5fb4"/>
+<text x="60" y="196" font-size="9" fill="#1a5fb4">Recent winner (bought more)</text>
+
+<!-- loser line: down into quarter end, then rebound in january -->
+<path d="M 60,170 L 120,178 L 180,190 L 220,205 L 260,218 L 310,228 L 370,224 L 430,210 L 480,188 L 540,170" fill="none" stroke="#d0453b" stroke-width="3"/>
+<circle cx="310" cy="228" r="4" fill="#d0453b"/>
+<circle cx="540" cy="170" r="4" fill="#d0453b"/>
+<text x="60" y="246" font-size="9" fill="#a03830">Recent loser (sold off)</text>
+
+<text x="480" y="160" font-size="9.5" fill="#a03830" text-anchor="middle" font-weight="700">January effect rebound</text>
+<text x="255" y="285" font-size="9" fill="#5a5950" text-anchor="middle">Winners and losers diverge before the report date</text>
+<text x="480" y="285" font-size="9" fill="#5a5950" text-anchor="middle">Sold-off losers partly recover in the new year</text>
+</svg>

@@ -1,0 +1,62 @@
+---
+slug: anchoring-bias-investing-explained
+title: "Anchoring Bias in Investing — Why Your Purchase Price and the 52-Week High Hijack Your Judgment"
+description: "Why a single arbitrary number can hijack a judgment, and how your purchase price and a stock's 52-week high distort what 'fair value' feels like, backed by the classic experiments and real trading data."
+order: 247
+updated: 2026-12-06
+keywords: ["anchoring bias investing", "anchoring effect stock market", "purchase price anchoring", "52-week high bias", "anchoring and adjustment heuristic", "anchoring bias meaning", "why do I compare stock price to what I paid", "behavioral finance anchoring"]
+seo_audited: 2026-12-06
+---
+
+## Why Your Purchase Price Feels Like "Fair Value"
+
+Say you bought a stock at $50. The company's situation could have changed completely since then — its fair value might now be $30, or it might be $80. Either way, the number $50 tends to stick in your head, and your judgment keeps orbiting around it: at $45 the stock feels "not down enough yet," at $55 it suddenly feels "in profit territory." A number with no real connection to current value — often one that's simply old — can work like an anchor dropped from a ship, holding every judgment that follows within reach of it. Behavioral economics calls this the **anchoring effect** (or anchoring bias). This lesson covers the experiment that first demonstrated it, the specific numbers that function as anchors in stock investing, and how to notice and loosen that anchor's grip.
+
+## Where It Comes From: A Random Number That Moved Estimates by 20 Points
+
+The anchoring effect was formally established by psychologists Amos Tversky and Daniel Kahneman in a landmark 1974 paper in *Science*. Their best-known demonstration is the "wheel of fortune" experiment. They rigged a wheel numbered 0 to 100 so it would stop only on 10 or 65. Participants spun the wheel, noted the number, then answered whether the percentage of African countries in the United Nations was higher or lower than that number — and gave their own best estimate. The wheel's number had nothing to do with the actual answer; it was pure noise. Yet the median estimate from people who saw 10 was 25%, while people who saw 65 landed on a median of 45% — a completely irrelevant number pulled the final estimate by nearly 20 percentage points. In another experiment from the same paper, participants had five seconds to estimate the product of either "1×2×3×4×5×6×7×8" or "8×7×6×5×4×3×2×1." The two expressions are mathematically identical, but the group that saw the ascending sequence guessed a median of 512, while the descending-sequence group guessed 2,250. Tversky and Kahneman explained both results with a single judgment heuristic: **anchoring and adjustment**. People facing an uncertain estimate start from some initial value and adjust away from it, but that adjustment is almost always insufficient — so the final answer stays biased toward wherever it started.
+
+## Anchor #1: Your Purchase Price and "Breakeven" Thinking
+
+In stock investing, the most powerful anchor by far is the price you personally paid. That number has nothing to do with the company's actual fair value. If two people buy the same stock on the same day, one 10% cheaper than the other, the company's "true" worth is identical for both of them — but their mental reference points are now permanently different. The person who paid more sees today's price as "still not back to breakeven"; the person who paid less sees the exact same price as "already a solid profit." This breakeven mindset often shows up as an anchor that moves with the stock: dropping to the purchase price itself on the way down, or climbing to the last peak on the way up. Once the price climbs back above the purchase price, tension tends to ease — "at least I'm not underwater anymore" — and once it falls below, a new informal target often appears: "I'll sell once I'm back to even." Both reactions start from a number the investor paid, not from anything about the company's fundamentals. This is, in fact, the exact line that the [disposition effect](/en/basics/disposition-effect-explained/) runs on: that effect sorts a position into "gain" or "loss" relative to the purchase price, and the purchase price doing that sorting is itself the anchor — the two biases are really two different uses of the same number.
+
+## Anchor #2: The 52-Week High and the Illusion of "Cheap"
+
+A second anchor that works nearly as strongly is a stock's highest price over the past year — its 52-week high. Finance professors Thomas George and Chuan-Yang Hwang, in their 2004 *Journal of Finance* paper "The 52-Week High and Momentum Investing," showed that a single ratio — how close the current price sits to the 52-week high — explains subsequent returns better than past returns themselves do, the usual basis for momentum investing. Their explanation is that investors unconsciously anchor on the 52-week high as something like "the ceiling this stock has shown it can reach," and become overly cautious, or slow to react, as the price approaches that ceiling — worried it will act as resistance. The result is a paradox: good news near the 52-week high gets priced in gradually rather than all at once, which means approaching that high can itself act as a short-term signal of further gains to come. The same anchor works in reverse, too. If a stock has fallen to half of what it hit a year ago, investors often feel it's "cheap" simply because of that old number — regardless of what's actually happened to the business since. That past high has no logical connection to the company's value today; it's just a number people remember seeing. The fact that news articles and analyst notes routinely describe prices as "down 30% from the 52-week high" can itself reinforce that anchor in a reader's mind.
+
+## What the Data Shows: Your First Trade Size Can Shape Years of Investing
+
+Evidence that anchoring carries a real cost shows up outside the lab, too. A 2023 study by finance professors at Seton Hall University's Stillman School of Business, using data from app-based brokerage accounts, found that the size of an investor's very first purchase strongly predicted the size of every subsequent investment. Investors who started small tended to keep investing small amounts even years later, even as their income and available capital grew — meaning a number that had nothing to do with their actual investing capacity anchored an entire pattern of behavior. A 2023 study published in the journal *MDPI* on individual investors in India found anchoring bias to be especially pronounced during calm, stable markets, consistent with the idea that when volatility is low and genuinely new information is scarce, investors lean more heavily on whatever reference points they already have — a purchase price, a past high. That said, the effect isn't universal across every investor population: a 2015 survey-based study of individual investors in Tunisia found no clear evidence of anchoring in that particular sample, a reminder that the strength of this bias can vary with market conditions and the investor group being studied.
+
+## A Concrete Example
+
+Suppose an investor bought a stock at $80, not far below its 52-week high of $100. The business then weakens, and the price falls to $50. If this investor reasons, "it was at $100 a year ago, so $50 is half off," that judgment is anchored to last year's peak. If instead the reasoning is "I paid $80, so $50 is still a loss," the anchor has simply shifted to the purchase price. Neither judgment has passed through anything resembling real valuation work — current earnings outlook, competitive position, balance sheet health. Someone encountering this company for the first time today, with no memory of either number, evaluating the business purely on its current fundamentals, might land on a completely different conclusion. That gap — between someone who knows the old prices and someone who doesn't — is precisely where anchoring is doing its work.
+
+## Distinct From, and Earlier Than, Confirmation Bias and Overconfidence
+
+Anchoring operates a step earlier than both [confirmation bias](/en/basics/confirmation-bias-investing-explained/) and [overconfidence bias](/en/basics/overconfidence-bias-explained/). Confirmation bias is about selectively gathering evidence after a judgment has already formed; overconfidence is about overestimating how likely that judgment is to be right. Anchoring distorts something that comes before either of those — the reference point used to estimate value in the first place. Once a purchase price or a 52-week high settles in as that reference point, the information-gathering (confirmation bias) and the confidence level (overconfidence) that follow are both built on top of an already-skewed starting point. The three biases operate at different stages, but in practice they tend to show up together, each one reinforcing the others.
+
+## A Question of Checking Your Reference Point, Not a Trading Rule
+
+None of this means purchase prices or past highs should be ignored entirely. You need your purchase price for tax and P&L purposes, and past price levels can be a genuinely useful read on how other investors as a group are likely to react. The problem is when that number quietly substitutes for the separate question of what the company is actually worth right now. This lesson isn't offering a specific rule for when to buy or sell based on price levels. One practical check worth trying: deliberately set aside the purchase price and the past high, and ask "would I buy this today, at this price, seeing the company for the first time?" If the answer differs from your usual instinct, that gap is worth treating as a sign of how much anchoring may have been baked into the original judgment. Specific entry, exit, and stop-loss rules belong in the strategies course; what matters here is checking, before setting those rules, where the number you're currently anchoring on actually came from.
+
+## Takeaway
+
+- Anchoring bias is the tendency for an arbitrary or outdated number to pull every subsequent judgment toward it — first formally demonstrated in Tversky and Kahneman's 1974 wheel-of-fortune and multiplication experiments.
+- In stock investing, your own purchase price and a stock's 52-week high are the two strongest anchors, and neither has any logical connection to the company's actual fair value.
+- George and Hwang's 2004 study found that closeness to the 52-week high explains future returns better than past returns do, consistent with investors anchoring on that high and reacting to it gradually rather than immediately.
+- A 2023 Seton Hall study found an investor's first trade size shapes years of subsequent investing behavior, and a study of Indian investors found anchoring most pronounced in calm, stable markets.
+- Anchoring distorts the reference point itself, a stage earlier than confirmation bias or overconfidence, and the three biases tend to reinforce each other in practice.
+
+## FAQ
+
+### Should I try to forget my purchase price entirely?
+No. You need it for tax reporting and P&L tracking. The issue is letting that number answer a different question — what the stock is actually worth today. Keeping the two questions separate is the useful habit, not erasing the number.
+
+### Should I stop paying attention to 52-week highs and lows?
+No, they're a legitimate reference point for understanding how other investors are likely to behave. The key is not letting that number stand in for an actual valuation — re-deriving value separately from earnings and industry conditions, rather than treating "far from the high" as proof of being cheap.
+
+### Is there a practical way to reduce anchoring?
+A commonly recommended approach is to mentally set aside the purchase price and past price levels, then ask whether you'd buy the stock today at its current price seeing it for the first time. Gathering several independent estimates before averaging them, or breaking an analyst's price target down into its underlying assumptions rather than treating the number itself as meaningful, also helps.
+
+> ⚠️ This article is for informational and educational purposes only and is not investment advice. The research findings and figures cited here are estimates specific to the periods and samples each study analyzed, and may not apply equally to all investors or markets.

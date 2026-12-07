@@ -5,7 +5,7 @@ description: "Why two retirees can earn the identical average return yet end up 
 order: 129
 updated: 2026-10-08
 keywords: ["sequence of returns risk", "safe withdrawal rate", "4 percent rule retirement", "retirement withdrawal strategy", "early retirement bear market risk", "running out of money in retirement", "Bengen 4 percent rule", "Morningstar safe withdrawal rate"]
-seo_audited: "2026-10-08"
+seo_audited: 2026-12-07
 ---
 
 ## Does the Same Average Return Always Produce the Same Outcome?

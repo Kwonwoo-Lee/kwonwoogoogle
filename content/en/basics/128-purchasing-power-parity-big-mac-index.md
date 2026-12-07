@@ -5,7 +5,7 @@ description: "When the same burger costs different amounts in different countrie
 order: 128
 updated: 2026-10-08
 keywords: ["purchasing power parity explained", "what is PPP exchange rate", "big mac index explained", "real effective exchange rate meaning", "is the won undervalued", "law of one price", "long run equilibrium exchange rate theory", "big mac index won dollar"]
-seo_audited: "2026-10-08"
+seo_audited: 2026-12-07
 ---
 
 ## Is There a Level Where the Exchange Rate "Should" Be?

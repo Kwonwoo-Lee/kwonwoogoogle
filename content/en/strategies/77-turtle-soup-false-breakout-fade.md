@@ -5,7 +5,7 @@ description: "The Turtle Soup strategy fades failed 20-day breakouts for a rever
 order: 77
 updated: 2026-10-08
 keywords: ["turtle soup trading strategy", "false breakout fade strategy", "20-day high breakout failure", "fade the breakout trading", "Linda Raschke turtle soup", "stop hunt reversal trade", "mean reversion breakout failure", "failed breakout reversal trade"]
-seo_audited: 2026-10-08
+seo_audited: 2026-12-07
 ---
 
 ## An Idea Born From Flipping Turtle Trading On Its Head

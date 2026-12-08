@@ -1,4 +1,5 @@
 ---
+seo_audited: 2026-12-08
 slug: trump-giant-rate-cut-demand-warsh-fomc-hike
 title: "Trump Demands a 'Giant' Fed Rate Cut Days Before Warsh's FOMC Is Set to Hike Rates"
 description: "Trump's all-caps Truth Social post demands a 'giant' Fed rate cut, just as Kevin Warsh's FOMC is priced at over 90% odds to hike to 4.00%-4.25% on December 9."

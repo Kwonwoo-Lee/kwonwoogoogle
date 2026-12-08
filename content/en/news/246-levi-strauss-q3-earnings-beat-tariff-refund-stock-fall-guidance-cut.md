@@ -4,7 +4,7 @@ title: "Levi Strauss (LEVI) Beats Q3 EPS by 33% - But Most of It Was a Tariff Re
 description: "Levi Strauss posted adjusted EPS of $0.48 versus a $0.36 estimate, but roughly $80 million of that came from a one-time tariff refund. Revenue missed and full-year sales guidance was lowered."
 published: 2026-10-08
 keywords: ["Levi Strauss stock", "LEVI earnings Q3 2026", "Levi Strauss tariff refund", "LEVI guidance cut", "Levi Strauss DTC sales", "why did LEVI stock fall", "Levi Strauss dividend increase", "LEVI stock today"]
-seo_audited: 2026-10-08
+seo_audited: 2026-12-08
 ---
 
 ## What Happened

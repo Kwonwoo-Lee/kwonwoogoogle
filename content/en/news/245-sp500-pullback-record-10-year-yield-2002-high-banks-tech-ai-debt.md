@@ -4,7 +4,7 @@ title: "S&P 500 Retreats a Day After First Close Above 7,800 as 10-Year Yield Hi
 description: "The S&P 500 pulled back a day after its first-ever close above 7,800 as the 10-year yield hit a 24-year high of 5.365%, dragging down bank and AI stocks alike."
 published: 2026-10-08
 keywords: ["S&P 500 closes above 7800", "10-year Treasury yield highest since 2002", "30-year yield 5.732%", "why bank stocks fall rising rates", "Webull stock plunge China ties", "AI data center bond issuance", "tech stocks fall October 2026", "Oracle CDS highest since 2009"]
-seo_audited: 2026-10-08
+seo_audited: 2026-12-08
 ---
 
 ## What Happened

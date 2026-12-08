@@ -4,7 +4,7 @@ title: "Viatris Buys Pacira BioSciences for $1.65 Billion - EXPAREL and ZILRETTA
 description: "Viatris agreed to acquire Pacira BioSciences, maker of non-opioid pain treatments EXPAREL and ZILRETTA, for $36.50 a share in a $1.65 billion cash deal designed to pair with its in-house fast-acting meloxicam program."
 published: 2026-10-08
 keywords: ["Viatris Pacira acquisition", "VTRS PCRX deal", "EXPAREL ZILRETTA", "non-opioid pain M&A", "Pacira BioSciences stock", "Viatris meloxicam", "Pacira $36.50 per share", "pharma M&A 2026"]
-seo_audited: 2026-10-08
+seo_audited: 2026-12-08
 ---
 
 ## What Happened

@@ -4,7 +4,7 @@ title: "Crescent Energy Buys Devon Energy's Eagle Ford Assets for $4.2 Billion -
 description: "Crescent Energy agreed to buy Devon Energy's Eagle Ford shale assets for $4.2 billion (a net price of roughly $3.85 billion). The deal landed the same day Brent crude spiked toward $105 on Middle East escalation fears - a notably well-timed moment to sell."
 published: 2026-10-08
 keywords: ["Crescent Energy Devon Energy deal", "CRGY DVN acquisition", "Eagle Ford shale acquisition", "Devon Energy asset sale", "Brent crude $105", "Crescent Energy stock", "Eagle Ford second largest oil producer", "shale M&A 2026"]
-seo_audited: 2026-10-08
+seo_audited: 2026-12-08
 ---
 
 ## What Happened

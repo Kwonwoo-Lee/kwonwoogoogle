@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<rect x="0" y="0" width="520" height="440" rx="12" fill="#fdfdfb" stroke="#e1e0d9"/>
+<text x="260" y="34" font-size="17" fill="#20201a" text-anchor="middle" font-weight="700">금리 사이클과 자산 순환</text>
+
+<ellipse cx="260" cy="235" rx="150" ry="165" fill="none" stroke="#767568" stroke-width="2"/>
+<line x1="260" y1="70" x2="260" y2="400" stroke="#1f9d55" stroke-width="2" stroke-dasharray="6,5"/>
+
+<circle cx="260" cy="70" r="6" fill="#1f9d55"/>
+<text x="260" y="52" font-size="14" fill="#20201a" text-anchor="middle" font-weight="700">금리 정점</text>
+
+<circle cx="260" cy="400" r="6" fill="#1f9d55"/>
+<text x="260" y="420" font-size="14" fill="#20201a" text-anchor="middle" font-weight="700">금리 저점</text>
+
+<!-- left half: falling rates -->
+<circle cx="150" cy="135" r="7" fill="#2a6fdb"/>
+<text x="130" y="125" font-size="15" fill="#2a6fdb" text-anchor="end" font-weight="700">① 예금</text>
+
+<circle cx="105" cy="235" r="7" fill="#2a6fdb"/>
+<text x="85" y="240" font-size="15" fill="#2a6fdb" text-anchor="end" font-weight="700">② 채권</text>
+
+<!-- right half: rising rates -->
+<circle cx="150" cy="335" r="7" fill="#d9822b"/>
+<text x="130" y="360" font-size="15" fill="#d9822b" text-anchor="end" font-weight="700">③ 부동산</text>
+
+<circle cx="370" cy="235" r="7" fill="#d9822b"/>
+<text x="390" y="240" font-size="15" fill="#d9822b" text-anchor="start" font-weight="700">④ 주식</text>
+
+<text x="140" y="235" font-size="13" fill="#767568" text-anchor="middle" font-style="italic">금리 하락 국면</text>
+<text x="380" y="135" font-size="13" fill="#767568" text-anchor="middle" font-style="italic">금리 상승 국면</text>
+
+<path d="M 210 100 A 160 160 0 0 0 140 190" fill="none" stroke="#767568" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 130 270 A 160 160 0 0 0 200 360" fill="none" stroke="#767568" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 320 360 A 160 160 0 0 0 390 270" fill="none" stroke="#767568" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 380 190 A 160 160 0 0 0 310 100" fill="none" stroke="#767568" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#767568"/>
+  </marker>
+</defs>
+</svg>

@@ -5,7 +5,7 @@ description: "How controlling shareholders borrow cash by pledging their own sha
 order: 130
 updated: 2026-10-09
 keywords: ["share pledge loan explained", "stock collateral loan forced sale", "controlling shareholder pledged shares", "pledge maintenance ratio", "forced liquidation margin call stock", "major shareholder share pledge disclosure", "stock-backed loan risk", "pledged shares change of control"]
-seo_audited: 2026-10-09
+seo_audited: 2026-12-09
 ---
 
 ## Why a Founder Pledges Shares Instead of Just Selling Them

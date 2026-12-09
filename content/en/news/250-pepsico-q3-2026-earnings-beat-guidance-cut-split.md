@@ -4,7 +4,7 @@ title: "PepsiCo (PEP) Beats Q3 Revenue and EPS Estimates, Raises Sales Outlook -
 description: "PepsiCo topped Q3 2026 revenue and EPS estimates and raised its sales outlook, but cut core profit guidance after margins fell 35 basis points to 16.9%."
 published: 2026-10-09
 keywords: ["PepsiCo stock today", "PEP Q3 2026 earnings", "PepsiCo guidance cut", "PepsiCo core EPS guidance", "PepsiCo organic revenue growth", "PepsiCo margin pressure", "Elliott Management PepsiCo", "why did PepsiCo stock move today"]
-seo_audited: 2026-10-09
+seo_audited: 2026-12-09
 ---
 
 ## What Happened

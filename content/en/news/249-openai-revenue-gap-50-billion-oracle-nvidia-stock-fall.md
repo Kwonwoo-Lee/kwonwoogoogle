@@ -4,7 +4,7 @@ title: "OpenAI's Annualized Revenue Corrected From '$70B' to '$50B' - Oracle Fal
 description: "Oracle fell 5.5% and Intel nearly 6% after the FT reported OpenAI's annualized revenue was about $50 billion, not the widely cited $70 billion. Here's what actually explains the $20 billion gap."
 published: 2026-10-09
 keywords: ["OpenAI revenue $50 billion", "why did Oracle stock fall", "ORCL stock OpenAI", "Nvidia stock decline today", "OpenAI annualized revenue $70 billion", "Nasdaq falls second day", "AI bubble concerns 2026", "Oracle credit default swap"]
-seo_audited: 2026-10-09
+seo_audited: 2026-12-09
 ---
 
 ## What Happened

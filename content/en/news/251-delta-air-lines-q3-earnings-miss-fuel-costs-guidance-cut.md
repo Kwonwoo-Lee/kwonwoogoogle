@@ -4,7 +4,7 @@ title: "Delta Air Lines (DAL) Posts First Earnings Miss in Two Years as Fuel Cos
 description: "Delta's Q3 adjusted EPS of $1.72 missed estimates for the first time in two years. Premium revenue jumped 18%, but $1.6 billion in extra fuel costs drove a sharp cut to full-year guidance."
 published: 2026-10-09
 keywords: ["Delta Air Lines stock", "DAL Q3 2026 earnings", "Delta guidance cut", "Delta fuel costs", "Delta EPS miss", "why did Delta stock fall today", "Ed Bastian Delta", "airline stocks fuel prices"]
-seo_audited: 2026-10-09
+seo_audited: 2026-12-09
 ---
 
 ## What Happened

@@ -5,7 +5,7 @@ description: "Why futures-based commodity ETFs like oil funds lose money on ever
 order: 131
 updated: 2026-10-09
 keywords: ["what is contango", "oil etf losing money", "contango vs backwardation", "futures roll yield explained", "why oil etf tracking error", "WTI futures rollover cost", "commodity etf decay"]
-seo_audited: 2026-10-09
+seo_audited: 2026-12-09
 ---
 
 ## Oil Is Up, So Why Is My Oil ETF Flat?

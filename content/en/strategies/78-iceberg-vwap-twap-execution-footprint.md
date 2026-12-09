@@ -5,7 +5,7 @@ description: "Same-price refills mean an iceberg order; size tracking the volume
 order: 78
 updated: 2026-10-09
 keywords: ["iceberg order trading", "VWAP algorithm trading", "TWAP execution strategy", "institutional order flow footprint", "time and sales analysis", "how to spot hidden large orders", "order slicing algorithm", "reading tape for institutional activity"]
-seo_audited: 2026-10-09
+seo_audited: 2026-12-09
 ---
 
 ## Why a Big Order Never Trades All at Once

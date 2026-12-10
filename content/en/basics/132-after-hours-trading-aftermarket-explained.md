@@ -5,7 +5,7 @@ description: "From the pre-market and post-market at-close sessions to Korea's n
 order: 132
 updated: 2026-10-10
 keywords: ["korea after hours trading", "KRX aftermarket explained", "what is after hours continuous session", "korea stock market extended hours", "KRX after hours price limit", "korea stock trading at night", "after hours session abolished", "korea stock market hours 2026"]
-seo_audited: "2026-10-10"
+seo_audited: 2026-12-10
 ---
 
 ## You Can Trade After Work Now — So What Actually Changed?

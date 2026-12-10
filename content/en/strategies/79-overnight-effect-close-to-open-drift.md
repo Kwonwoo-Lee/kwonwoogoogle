@@ -5,7 +5,7 @@ description: "The overnight effect: why close-to-open returns often beat the tra
 order: 79
 updated: 2026-10-10
 keywords: ["overnight effect stocks", "overnight drift trading strategy", "close to open returns", "buy at close sell at open strategy", "overnight vs intraday stock returns", "night effect stock market", "overnight effect explained", "night moves overnight drift"]
-seo_audited: 2026-10-10
+seo_audited: 2026-12-10
 ---
 
 ## Most of a Stock's Return Happens While the Market Is Closed

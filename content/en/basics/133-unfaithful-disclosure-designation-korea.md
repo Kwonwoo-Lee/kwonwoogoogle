@@ -5,7 +5,7 @@ description: "How Korea Exchange penalizes listed companies for disclosure failu
 order: 133
 updated: 2026-10-10
 keywords: ["Korea unfaithful disclosure designation", "Korea Exchange disclosure violation penalty", "KOSDAQ disclosure penalty points", "Korea disclosure withdrawal delisting", "what is unfaithful disclosure Korea stock", "Korea stock disclosure reversal rule"]
-seo_audited: "2026-10-10"
+seo_audited: 2026-12-10
 ---
 
 ## A Headline You'll Keep Seeing: "Company X Flagged for Unfaithful Disclosure"

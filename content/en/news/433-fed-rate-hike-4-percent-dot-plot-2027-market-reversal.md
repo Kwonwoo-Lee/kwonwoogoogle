@@ -1,0 +1,54 @@
+---
+slug: fed-rate-hike-4-percent-dot-plot-2027-market-reversal
+title: "Fed Hikes to 4.00%-4.25%, Pencils In Two More Hikes for 2027 - S&P 500 Swings From -1.4% to Flat in One Afternoon"
+description: "The Fed raised rates to 4.00%-4.25% on December 9 and signaled two more hikes in 2027. The S&P 500 fell 1.4% intraday before closing flat, while Micron jumped 11%."
+published: 2026-12-10
+keywords: ["Fed rate decision December 2026", "Fed raises rates to 4.00-4.25%", "Fed dot plot 2027", "Warsh press conference Trump", "S&P 500 intraday reversal", "Micron stock jumps 11 percent", "FOMC December 9 2026 result", "Fed rate hike bitcoin reaction"]
+seo_audited: 2026-12-10
+---
+
+## What Happened
+
+The Federal Reserve raised its benchmark interest rate by another quarter point on Wednesday, December 9, lifting the target range to 4.00%-4.25% in its final meeting of the year. The vote was unanimous, 12-0, with no dissents. It was the second hike of this tightening cycle, following a 25-basis-point move in September and a pause in October. As this site covered on December 5 (related: [December 9 FOMC Hike Is Nearly Certain, But CPI Lands the Next Day](/en/news/fomc-december-rate-hike-preview-warsh-waller-cpi-timing/)), futures markets had already priced the hike at better than 94% odds, so the decision itself barely moved anything. What actually rattled markets was the dot plot released alongside it.
+
+In the Fed's updated Summary of Economic Projections, the median forecast for where rates will stand at the end of 2027 jumped to 4.625%, up half a point from the 4.125% median in September's projections. That shift implies FOMC members now expect roughly two more quarter-point hikes sometime next year - a meaningfully more hawkish signal than the "one and done" framing some traders had been hoping for heading into the meeting. The 2 p.m. decision itself drew a muted initial reaction, but once Fed Chair Kevin Warsh's 2:30 p.m. press conference got underway and the specifics of the dot plot became clear, selling accelerated fast.
+
+Around 3:20 p.m. Eastern, the S&P 500 touched an intraday low of 7,157.31, down roughly 1.4% from the prior close, while the Dow briefly fell as much as 0.9%. Then, in the final forty minutes of trading, the entire move unwound. The S&P 500 finished at 7,258.07, up just 0.01% on the day; the Dow closed at 50,735.17, down 0.01%; and the Nasdaq Composite ended at 24,063.38, up 0.16%. Measured from the intraday low to the close, the S&P 500 traveled more than 1.4 percentage points in under an hour - a session that, judging only by the closing print, looked like nothing happened at all.
+
+## Why Markets Took a Round Trip in a Single Afternoon
+
+Understanding the day requires separating the "decision" from the "guidance." The quarter-point hike itself carried almost no new information - futures markets had assigned it better than 94% odds for weeks, so there was nothing left to react to once it was confirmed. The dot plot was different. It aggregates anonymous rate forecasts submitted by each of the 19 FOMC participants, and while it is not a binding commitment, it is the clearest available window into which way the committee's internal thinking is actually shifting. A jump from a 4.125% median to a 4.625% median in just three months means a majority of officials changed their minds toward "more tightening is still needed" - and that shift in thinking, unlike the hike itself, was not something futures markets could have priced in advance. That is why selling intensified not at 2 p.m., but once the specific dot-plot numbers and Warsh's remarks became clear in the back half of the press conference.
+
+Warsh told reporters "we judge that the economy is strong and sustainable," adding that "the labor market is broadly in balance, and inflation is too high, so we are prepared to take the necessary action." He described the hike as removing a "second dose of accommodation" from policy and went further, saying tighter policy "should temper investor risk-taking" - an explicit signal that a wobbly stock market would not pull the Fed off course. Asked about reports that President Trump had pressured Fed officials by email to cut rates, Warsh said flatly, "I did not receive one of those emails," while adding that he has "a good relationship with the president, a very good one." As this site reported on December 8 (related: [Trump Demanded a 'Giant' Rate Cut, But the Fed Signaled Hikes Instead](/en/news/trump-giant-rate-cut-demand-warsh-fomc-hike/)), Trump had posted in all caps on social media three days earlier demanding a "giant" rate cut. The Fed's answer was the opposite: two more hikes penciled in for next year.
+
+Single-stock moves helped drive the late-day reversal as much as any macro factor. Micron Technology (Nasdaq: MU) jumped 11.13% on the day, leading a broad rebound in chip stocks. As this site covered just two days earlier (related: [Micron Falls 9% on Bernstein Downgrade as Wall Street Bets the AI Memory Boom Has Peaked](/en/news/micron-bernstein-downgrade-memory-price-peak-warning/)), the same stock that had been knocked down nearly 9% by a Bernstein downgrade clawed back much of that loss within 48 hours. Microsoft (Nasdaq: MSFT), by contrast, fell 3.98% the same day - a reminder that even inside the same "Big Tech and chips" trade, individual names can move in opposite directions on the same macro news. Cross-asset reactions were just as telling: the 10-year Treasury yield rose on the hawkish guidance, bitcoin rebounded about 5.74% back above $50,000 after cratering to roughly $40,800 days earlier, and gold (via the GLD proxy) gained 2.35% - an unusual combination in which a classic safe-haven asset and a classic risk asset both rallied on the same day.
+
+## What to Take Away From This
+
+- **Separate the "priced-in decision" from the "unpriced guidance."** The 25-basis-point hike was already reflected in futures at better than 94% odds, but the jump in the 2027 dot-plot median from 4.125% to 4.625% was genuinely new information markets couldn't have front-run. When reading a Fed announcement, the headline rate decision is rarely where the real signal is - the projections and press-conference language that follow usually matter more.
+- **A flat closing print can hide the volatility that actually happened.** The S&P 500's +0.01% close makes December 9 look like a quiet, uneventful session. In reality, the index fell as much as 1.4% intraday before fully recovering. Judging a trading day only by its close ignores the real risk and psychological pressure anyone holding a position actually experienced that afternoon.
+- **When a central bank chair explicitly says he's willing to tolerate market pain, take it at face value.** Warsh stated plainly that a shaky stock market would not change the Fed's course, and the committee's response to Trump's public pressure campaign was to signal more tightening, not less. Betting that political pressure or short-term market reactions will bend a central bank's decisions is, at least in this case, a bad bet.
+- **A single-stock plunge doesn't necessarily mark a permanent re-rating.** Micron recovering much of its Bernstein-downgrade loss within 48 hours shows that one analyst's bearish call doesn't automatically become a stock's new reality. The fact that Microsoft fell the same day is an equally important reminder that no single macro event moves every stock in the same direction.
+
+## FAQ
+
+### If the rate hike was already expected, why did the market swing so much intraday?
+The hike itself was priced into futures markets at better than 94% odds, so the 2 p.m. decision drew little reaction on its own. The real market-moving information was the dot plot released with it, specifically the jump in the 2027 median rate forecast from 4.125% to 4.625%, which investors had not priced in advance. Selling accelerated once those specific figures and Chair Warsh's comments became clear during the press conference, and a late-session rebound - helped by a sharp bounce in chip stocks like Micron - erased most of the intraday loss by the close.
+
+### What exactly is the Fed's "dot plot," and why does it sometimes move markets more than the actual rate decision?
+The dot plot aggregates anonymous interest-rate forecasts submitted by each of the Fed's 19 policymakers, visualized as individual dots on a chart for future years. It isn't a binding commitment, but it's the most direct signal available of which way the committee's internal thinking is shifting. Because a known decision like a 25-basis-point hike can be priced in well ahead of time, while a shift in policymakers' forecasts generally can't be predicted in advance, the dot plot's changes often carry more genuine surprise - and therefore more market impact - than the decision itself.
+
+### Why did the Fed hike rates and signal more tightening right after Trump publicly demanded a rate cut?
+Three days before the meeting, President Trump posted in all caps on social media demanding a "giant" rate cut, arguing rates were "far too high." The Fed's response went in the opposite direction: a hike to 4.00%-4.25% plus guidance pointing to roughly two more hikes in 2027. Warsh denied receiving pressure emails from Trump's team while describing his relationship with the president as good. The Fed is structured to set monetary policy independently of short-term political pressure, and this meeting's outcome is a clear real-world example of that independence functioning as designed.
+
+Related reading: [Micron Falls 9% on Bernstein Downgrade as Wall Street Bets the AI Memory Boom Has Peaked](/en/news/micron-bernstein-downgrade-memory-price-peak-warning/), [Trump Demanded a 'Giant' Rate Cut, But the Fed Signaled Hikes Instead](/en/news/trump-giant-rate-cut-demand-warsh-fomc-hike/)
+
+## Sources
+
+This article is an independent synthesis and analysis based on the reporting below, not a reproduction of the original articles. Please consult the original sources directly for the most accurate and current figures.
+
+- [Here are the five key takeaways from the Fed rate decision and Warsh's press conference - CNBC](https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html)
+- [Fed interest rate decision December 2026: Live updates - CNBC](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html)
+- [Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance](https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html)
+
+> This article is for informational purposes only and is not investment advice. Market conditions change constantly - always verify the latest data before making investment decisions.

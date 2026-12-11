@@ -4,7 +4,7 @@ title: "AST SpaceMobile 주가 10.5% 급락 50.97달러 - 스페이스X 80억달
 description: "AST SpaceMobile이 스페이스X의 80억달러 규모 800MHz 전국 스펙트럼 인수 소식에 10.48% 급락했습니다. 위성 다이렉트투셀 경쟁 구도가 흔들리는 이유를 분석합니다."
 published: 2026-10-10
 keywords: ["AST SpaceMobile 주가", "ASTS 주가 급락 이유", "스페이스X 스펙트럼 인수", "스타링크 다이렉트투셀", "그레인매니지먼트 800MHz", "ASTS 숏스퀴즈", "위성 직접통신 경쟁", "AST SpaceMobile 주가 전망"]
-seo_audited: 2026-10-10
+seo_audited: 2026-12-11
 ---
 
 ## 무슨 일이 있었나

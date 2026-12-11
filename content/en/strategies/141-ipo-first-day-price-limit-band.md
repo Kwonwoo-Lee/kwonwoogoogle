@@ -10,7 +10,7 @@ seo_audited: 2026-12-11
 
 ## When the Offering Price Becomes the Opening Price
 
-In Q1 2026 alone, three Korean new listings — S-Team, Axbis, and IM Bio — hit the maximum first-day gain allowed under Korea's IPO rules, a move traders call **"ddattabeul"** (따따블), literally "quadruple." The same reporting that flagged those debuts also noted what came next: S-Team's stock went from a high near KRW 34,000 down to KRW 9,680, a 71.5% round-trip loss, within a short stretch of trading days. A Korean IPO's first session is one of the most volatile, mechanically engineered events in the entire market, and this lesson isn't about whether you should buy into one — it's about **why the price is allowed to move this much in a single day, and what changes once you actually understand the rule instead of trading on IPO-day folklore.**
+In Q1 2026 alone, three Korean new listings — S-Team, Axbis, and IM Bio — hit the maximum first-day gain allowed under Korea's IPO rules, a move traders call **"ddattabeul"** (따따블), literally "quadruple." The same reporting that flagged those debuts also noted what came next: S-Team didn't stop at its day-one ddattabeul close of KRW 34,000 — it kept climbing to a high of KRW 42,350 three sessions later (March 9), then reversed hard, sliding into the KRW 3,000–4,000 range by the second half of the year, a drawdown of more than 90% from the peak. A Korean IPO's first session is one of the most volatile, mechanically engineered events in the entire market, and this lesson isn't about whether you should buy into one — it's about **why the price is allowed to move this much in a single day, and what changes once you actually understand the rule instead of trading on IPO-day folklore.**
 
 The mechanism behind all of this is a rule the Korea Exchange changed on June 26, 2023, governing how a stock's price is allowed to move on its very first day of trading. That change effectively retired the old phenomenon known as **"ddasang"** (따상) and replaced it with "ddattabeul." Trade a Korean IPO today assuming the old "doubles, then hits the daily limit" logic still applies, and you're working from a mechanism that no longer exists — inside a band that's actually wider, and riskier, than the one it replaced.
 
@@ -26,7 +26,7 @@ Under the old system, the exchange ran a 30-minute pre-open auction that set the
 
 The reform removed the pre-open auction entirely. **The offering price itself now becomes the reference price for the first trading day**, and the stock is free to trade anywhere within **60% to 400% of that offering price** during the session. The ceiling jumped from 260% under the old rule to a much higher **400%**, while the separate order-crowding auction that caused the "rapid-click" controversy disappeared.
 
-**"Ddattabeul"** is the name for hitting that new ceiling — a first-day price of **400%, or four times the offering price**. The theoretical upside is dramatically higher than the old 260% ddasang ceiling. LS Materials was reported as the first stock to hit ddattabeul under the new rule in 2023, and Blue-M Tech came close at 299.5% the same year. In 2025, Winners hit it in February, Curiosis closed up 300% in November, and Algernomics followed its own ddattabeul debut with two more consecutive daily-limit days. On an annual basis, Protina and Algernomics were both reported up roughly 600% from their offering prices.
+**"Ddattabeul"** is the name for hitting that new ceiling — a first-day price of **400%, or four times the offering price**. The theoretical upside is dramatically higher than the old 260% ddasang ceiling. K&S (케이엔에스) was reported as the first stock to hit ddattabeul under the new rule in 2023, followed by LS Materials and DS Dansuk as the second and third that same year, and Blue-M Tech came close at 299.5%. In 2025, Winners hit it in February, Curiosis closed up 300% in November, and Algernomics followed its own ddattabeul debut with two more consecutive daily-limit days. On an annual basis, Protina and Algernomics were both reported up roughly 600% from their offering prices.
 
 <figure class="diagram">
   <img src="/static/img/charts/en/ipo-first-day-price-limit-band.svg" alt="Bar chart comparing Korea's old IPO first-day price range (90-200% opening auction extended by plus-or-minus 30% to a 63-260% range, capped by 'ddasang') against the current rule (offering price itself as the 100% reference, trading freely across a 60-400% range, capped by 'ddattabeul'), plotted on the same percent-of-offering-price axis" loading="lazy">
@@ -45,14 +45,14 @@ There's a psychological layer worth naming too. The offering price functions as 
 
 | Stock | Timing | Day-One Outcome | What Followed |
 |---|---|---|---|
-| LS Materials | 2023 | Ddattabeul (+300%) | First reported ddattabeul under the new rule |
+| K&S | 2023 | Ddattabeul (+300%) | First reported ddattabeul under the new rule |
 | Blue-M Tech | 2023 | +299.5% (just short of the cap) | Hit the practical ceiling of available upside |
 | Winners | Feb 2025 | Ddattabeul (+300%) | First ddattabeul of that year, per reporting |
 | Curiosis | Nov 2025 | +300% (closed at KRW 88,000) | Ddattabeul by closing price on debut day |
 | Algernomics | H2 2025 | Ddattabeul on debut | Followed by two more consecutive daily-limit days |
-| S-Team | Q1 2026 | Ddattabeul on debut | KRW 34,000 → KRW 9,680, a 71.5% drawdown |
+| S-Team | Q1 2026 | Ddattabeul on debut (KRW 34,000), peaked at KRW 42,350 three sessions later | Fell to the KRW 3,000-4,000 range by H2, a 90%+ drawdown from the peak |
 
-The last two rows matter most here. Algernomics is the case where momentum kept running after the initial spike. S-Team is the case where a first-day ddattabeul gave back more than 70% of its gain in short order — and "ddattabeul on day one, limit-down the next day" is a pattern Korean financial media has flagged repeatedly since 2024. **The same headline outcome — hitting 400% — can be followed by two completely opposite paths, and the band's mechanics alone don't tell you which one you're looking at.**
+The last two rows matter most here. Algernomics is the case where momentum kept running after the initial spike. S-Team is the case where a first-day ddattabeul gave back more than 90% of its peak gain over the following months — and "ddattabeul on day one, limit-down the next day" is a pattern Korean financial media has flagged repeatedly since 2024. **The same headline outcome — hitting 400% — can be followed by two completely opposite paths, and the band's mechanics alone don't tell you which one you're looking at.**
 
 ## Two Numbers Worth Checking Before You Trade the Open
 
@@ -72,7 +72,7 @@ Facing the same "this one could go to ddattabeul" setup, two traders can take en
 1. Confirm the stock is pushing well past 150-200% of the offering price right out of the gate, with volume expanding alongside the move.
 2. Set your stop at the most recent swing low, or at the offering price itself if that's tighter — and commit in advance to walking away if the stop would have to be set wider than that.
 3. Keep the target close: the next round percentage level (300%, 400%) or the point where the rally visibly loses speed. As covered in Lesson 6's [risk-reward and money management](/en/strategies/risk-reward-money-management/), a same-day exit strategy needs its stop and target fixed in numbers before entry, not decided on the fly.
-4. Scale out mechanically once the target is hit rather than holding into the close — build in the assumption that a reversal like S-Team's can start the very next session.
+4. Scale out mechanically once the target is hit rather than holding into the close — build in the assumption that a stock can keep climbing for several more sessions and still reverse hard later, as S-Team did.
 
 **Technique B — Skip the Euphoria, Wait for the Offering Price to Hold as Support**
 

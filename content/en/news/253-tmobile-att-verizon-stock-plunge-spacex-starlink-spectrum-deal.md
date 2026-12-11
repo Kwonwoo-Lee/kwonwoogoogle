@@ -4,7 +4,7 @@ title: "T-Mobile Falls 13% in Its Worst Day Since 2013 as AT&T and Verizon Tumbl
 description: "T-Mobile plunged 13%, AT&T had its worst day since 2000, and Verizon fell 8% after SpaceX's $8 billion spectrum buy signaled Starlink is becoming an independent mobile carrier."
 published: 2026-10-10
 keywords: ["T-Mobile stock drop", "TMUS stock", "SpaceX Starlink Mobile", "AT&T Verizon stock fall", "SpaceX 800 MHz spectrum deal", "Grain Management acquisition", "Starlink mobile carrier", "T-Satellite partnership risk"]
-seo_audited: 2026-10-10
+seo_audited: 2026-12-11
 ---
 
 ## What Happened

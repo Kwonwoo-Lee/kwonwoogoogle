@@ -4,7 +4,7 @@ title: "Dow Jumps 423 Points, S&P 500 and Nasdaq Rally Friday as Wall Street Sha
 description: "The Dow surged 423 points and the Nasdaq rose 0.64% Friday as stocks recovered from Thursday's AI-driven selloff, even as bond yields stayed near 24-year highs."
 published: 2026-10-10
 keywords: ["stock market rally today", "Dow Jones 423 points", "Nasdaq rebound today", "why did stocks rise today", "S&P 500 close October 9", "AI stocks rebound 2026", "Wall Street today", "stock market today October 2026"]
-seo_audited: 2026-10-10
+seo_audited: 2026-12-11
 ---
 
 ## What Happened

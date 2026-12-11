@@ -5,7 +5,7 @@ description: "How an exchangeable bond differs from a convertible bond by never 
 order: 134
 updated: 2026-10-11
 keywords: ["what is an exchangeable bond", "exchangeable bond vs convertible bond", "exchangeable bond overhang", "EB bond Korea holding company", "exchangeable bond treasury stock", "exchangeable bond exchange right"]
-seo_audited: "2026-10-11"
+seo_audited: "2026-12-11"
 ---
 
 ## "Company A Issued an Exchangeable Bond" — So Why Does Company B's Stock Drop?

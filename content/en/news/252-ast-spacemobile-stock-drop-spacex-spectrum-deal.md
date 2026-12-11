@@ -4,7 +4,7 @@ title: "AST SpaceMobile Stock Drops 10.5% to $50.97 as SpaceX's $8 Billion Spect
 description: "AST SpaceMobile fell 10.48% after SpaceX's $8 billion spectrum deal threatened the direct-to-cell moat AST built on carrier partnerships."
 published: 2026-10-10
 keywords: ["AST SpaceMobile stock", "ASTS stock drop", "SpaceX spectrum deal", "Starlink direct to cell", "Grain Management 800 MHz", "ASTS short interest", "satellite direct to cell competition", "AST SpaceMobile stock forecast"]
-seo_audited: 2026-10-10
+seo_audited: 2026-12-11
 ---
 
 ## What Happened

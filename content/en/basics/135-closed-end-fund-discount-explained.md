@@ -5,7 +5,7 @@ description: "Why closed-end funds, unlike ETFs, lack a creation/redemption arbi
 order: 135
 updated: 2026-10-11
 keywords: ["what is a closed-end fund", "closed-end fund discount to NAV", "CEF discount explained", "closed-end fund vs ETF", "why does a fund trade below NAV", "closed-end fund puzzle", "how closed-end fund discounts narrow"]
-seo_audited: "2026-10-11"
+seo_audited: "2026-12-11"
 ---
 
 ## You Learned ETFs Barely Drift From NAV — So Do All Listed Funds Work That Way?

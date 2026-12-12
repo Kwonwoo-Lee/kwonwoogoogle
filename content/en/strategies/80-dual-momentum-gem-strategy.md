@@ -5,7 +5,7 @@ description: "Learn how Gary Antonacci's Dual Momentum (GEM) strategy blends abs
 order: 80
 updated: 2026-10-11
 keywords: ["dual momentum strategy", "GEM strategy investing", "Gary Antonacci dual momentum", "absolute momentum vs relative momentum", "momentum asset allocation", "global equities momentum", "dual momentum backtest", "SPY EFA momentum strategy"]
-seo_audited: 2026-10-11
+seo_audited: 2026-12-12
 ---
 
 ## An Asset-Allocation Strategy That Asks Only Two Questions a Month

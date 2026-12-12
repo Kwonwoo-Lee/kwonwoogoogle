@@ -16,7 +16,7 @@ During earnings season, some companies file a "cash and stock dividend" disclosu
 
 A stock dividend is exactly what the name says: a dividend — paid in newly issued shares instead of cash. The key word is "dividend." Under Korean commercial law, a company's distributable payout has to come from retained earnings available for distribution, and a stock dividend draws on that same pool — accounting-wise, unappropriated retained earnings — to issue new shares instead of writing a check. A cash dividend sends retained earnings out of the company as cash; a stock dividend keeps that value inside the company, shifting it from the retained-earnings account into the paid-in capital account, and issues shares matching that shifted amount. Total shareholders' equity doesn't change — it's an internal reclassification between retained earnings and capital stock.
 
-Korean commercial law places two constraints on this. First, a stock dividend generally can't exceed half of the total dividend declared for the period. Listed companies get an exception under capital markets law: they can pay up to 100% of the total dividend in stock. Second, a stock dividend is simply barred when the stock's market price has fallen below its par value — a safeguard against companies pushing paper losses onto shareholders through share issuance when the stock is already trading cheap. That rule effectively rules out stock dividends for low-priced, so-called "penny" shares in the Korean market.
+Korean commercial law places two constraints on this. First, a stock dividend generally can't exceed half of the total dividend declared for the period. Listed companies get an exception under capital markets law: they can pay up to 100% of the total dividend in stock. Second, that 100% exception only holds while the stock's market price stays at or above its par value — if the price falls below par, the exception drops away and the company reverts to the same 50% cap that applies to every company. A stock dividend itself isn't barred outright; only the expanded listed-company allowance is.
 
 ## Where a Bonus Issue Draws From a Completely Different Pool
 
@@ -59,7 +59,7 @@ One more practical wrinkle: distributing shares strictly pro rata often leaves f
 ## Key Takeaways
 
 - A stock dividend is a form of profit distribution funded by distributable retained earnings; a bonus issue capitalizes statutory reserves — the two rest on different legal grounds entirely.
-- A stock dividend can't exceed half of the total dividend (100% for listed companies) and is barred outright when the share price is below par; it ordinarily requires shareholder approval.
+- A stock dividend can't exceed half of the total dividend (up to 100% for listed companies, but only while the share price stays at or above par); it ordinarily requires shareholder approval.
 - A bonus issue is ordinarily approved by the board alone — checking which body approved a filing is a quick way to tell the two events apart.
 - Stock dividends are almost always taxed as deemed dividends; bonus issues are tax-exempt when funded by capital reserves but can be taxable when funded by earnings-based reserves.
 - Neither event increases a company's actual value, and stock-dividend shares shouldn't be weighted the same as cash when evaluating total shareholder yield.

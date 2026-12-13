@@ -4,7 +4,7 @@ title: "Bitcoin Fell Below $81K Right Around the 10/10 Crash's First Anniversary
 description: "Bitcoin slid toward $80,300 right around the one-year anniversary of crypto's record $19 billion liquidation event, but this round wiped out only about $1.1 billion. Here's the structural reason why."
 published: 2026-10-11
 keywords: ["bitcoin october 10 anniversary", "why is bitcoin down october 2026", "bitcoin liquidations 2026", "crypto 10/10 crash one year later", "bitcoin open interest halved", "oil prices bitcoin selloff", "trump tariff bitcoin reaction", "bitcoin leverage deleveraging"]
-seo_audited: 2026-10-11
+seo_audited: 2026-12-13
 ---
 
 ## What Happened

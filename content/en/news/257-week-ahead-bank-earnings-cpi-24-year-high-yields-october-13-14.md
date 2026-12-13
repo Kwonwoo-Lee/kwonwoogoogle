@@ -4,7 +4,7 @@ title: "Week Ahead: JPMorgan and Goldman Sachs Kick Off Bank Earnings Tuesday, O
 description: "JPMorgan, Goldman Sachs, Citi, and Wells Fargo report Tuesday, with CPI landing Wednesday as the 10-year yield sits near 5.24%, its highest since 2002."
 published: 2026-10-11
 keywords: ["JPMorgan earnings date October 2026", "bank earnings this week October 13", "September CPI release date 2026", "stock market week ahead October 2026", "10 year treasury yield 24 year high", "Goldman Sachs earnings preview Q3", "when is CPI report October 14", "S&P 500 record high bond yields"]
-seo_audited: 2026-10-11
+seo_audited: 2026-12-13
 ---
 
 ## What Happened

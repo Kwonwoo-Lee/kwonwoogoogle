@@ -9,7 +9,7 @@ seo_audited: 2026-12-13
 
 ## What Happened
 
-After the closing bell on Thursday, December 10, luxury home furnishings retailer RH (NYSE: RH) reported third-quarter fiscal 2026 results that landed well outside what Wall Street was braced for. Adjusted earnings per share came in at a loss of $0.16, against a consensus estimate for a $0.65 profit - a swing large enough to overshadow the fact that revenue actually came in slightly ahead of expectations. Adjusted operating profit (what the company calls "adjusted core profit") totaled $115.2 million, with a 12.7% margin that landed at the very low end of RH's own prior guidance range.
+After the closing bell on Thursday, December 10, luxury home furnishings retailer RH (NYSE: RH) reported third-quarter fiscal 2026 results that landed well outside what Wall Street was braced for. Adjusted earnings per share came in at a loss of $0.16, against a consensus estimate for a $0.65 profit, and revenue also missed, landing around $909 million against a roughly $933 million consensus - about 2.5% light. Adjusted operating profit (what the company calls "adjusted core profit") totaled $115.2 million, with a 12.7% margin that landed at the very low end of RH's own prior guidance range.
 
 The guidance cut that followed was arguably worse news than the quarter itself. RH lowered its full fiscal 2026 outlook to revenue growth of 2.7% to 3.2% and an adjusted core profit margin of 12.7% to 13.2%. For the fourth quarter, management guided to 7% to 9% revenue growth with an adjusted core margin of just 11% to 12%, citing startup costs tied to international expansion as an ongoing drag. Founder, chairman and CEO Gary Friedman told investors it was prudent to plan conservatively given uncertainty around interest rates and inflation, while describing the margin pressure as "somewhat disconnected and unrelated from the demand" itself.
 
@@ -29,7 +29,7 @@ RH's business model adds its own layer of operating leverage to the problem. The
 
 - **Understand where a category sits on the sensitivity scale.** The same rising-mortgage-rate headwind hits everyday consumables (Target), mid-ticket remodeling (Lowe's), and high-ticket discretionary furniture (RH) very differently. The higher the average price point and the more discretionary the purchase, the harder rate shocks tend to hit.
 - **Pre-earnings price action carries information.** RH set three separate 52-week lows in the week before reporting. That's a market signaling genuine concern ahead of the print, and in this case the concern was validated by the actual results.
-- **A revenue beat and an earnings miss can coexist.** RH topped revenue expectations while profitability collapsed - a reminder that top-line growth doesn't automatically translate into margin strength, especially in a high-fixed-cost business.
+- **A revenue miss and an earnings miss can compound each other.** RH fell short on both revenue and profitability at once - a reminder that slowing top-line growth and margin erosion hitting together can hit a stock far harder than either alone.
 - **Connect macro data to individual stocks.** A Fed rate hike, a CPI report, or a move in the 30-year Treasury yield isn't just an abstract headline - it shows up concretely in the earnings of housing-sensitive names like RH.
 - **High-fixed-cost premiumization strategies cut both ways.** Shrinking store counts in favor of flagship-style locations boosts margins in good times but works in reverse during a downturn, amplifying losses rather than absorbing them.
 

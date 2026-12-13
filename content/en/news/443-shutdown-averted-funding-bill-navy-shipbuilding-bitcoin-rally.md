@@ -4,6 +4,7 @@ title: "Senate Passes Funding Bill 82-14, Trump Signs It to Avert a Shutdown - N
 description: "Trump signed a stopgap funding bill on December 12, averting a government shutdown and funding agencies through March 19. The bill adds money for Navy shipbuilding and defense AI. Here's why the timing matters for markets."
 published: 2026-12-13
 keywords: ["government shutdown averted December 2026", "Trump signs funding bill", "continuing resolution March 19 2027", "Navy shipbuilding budget increase", "Huntington Ingalls stock HII", "General Dynamics stock GD", "bitcoin weekend rally", "Fed January rate hike data"]
+seo_audited: 2026-12-13
 ---
 
 ## What Happened

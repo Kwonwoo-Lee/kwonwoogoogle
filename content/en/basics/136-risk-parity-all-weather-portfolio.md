@@ -5,7 +5,7 @@ description: "Why a 60/40 stock-bond portfolio still gets over 90% of its risk f
 order: 136
 updated: 2026-10-12
 keywords: ["what is risk parity", "risk parity strategy explained", "all weather portfolio explained", "Ray Dalio all weather portfolio", "risk parity vs 60/40", "risk contribution asset allocation", "Bridgewater all weather portfolio", "risk parity leverage"]
-seo_audited: "2026-10-12"
+seo_audited: 2026-12-13
 ---
 
 ## You Split Your Money 60/40 — But Does Your Risk Split That Way Too?

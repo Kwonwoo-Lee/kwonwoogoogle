@@ -5,7 +5,7 @@ description: "Repo, CDS, and interest rate swap lessons all mentioned a 'CCP' ab
 order: 137
 updated: 2026-10-12
 keywords: ["what is a central counterparty", "CCP clearinghouse explained", "what is novation in clearing", "default waterfall explained", "initial margin vs variation margin", "OTC derivatives central clearing mandate", "how does a clearinghouse reduce risk"]
-seo_audited: "2026-10-12"
+seo_audited: 2026-12-13
 ---
 
 ## The 'Clearinghouse' That Kept Showing Up in Repo, CDS, and Swap Lessons

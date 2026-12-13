@@ -4,7 +4,7 @@ title: "One Year Ago Today: Trump's 100% China Tariff Threat Wiped Out $2 Trilli
 description: "On October 10, 2025, a Trump tariff threat on China erased roughly $2 trillion in US stock value in a single session. Gold hit record highs, but the dollar stayed weak - here's why, and how the standoff was resolved, one year later."
 published: 2026-10-11
 keywords: ["Trump China 100 percent tariff stock market", "Dow Jones tariff selloff today", "gold record high tariff news", "China rare earth export controls tariff", "why didn't the dollar rally", "S&P 500 Nasdaq worst day since April", "VIX spike tariff threat", "Trump Xi APEC meeting tariff"]
-seo_audited: 2026-10-11
+seo_audited: 2026-12-13
 ---
 
 ## What Happened

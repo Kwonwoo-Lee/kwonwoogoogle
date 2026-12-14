@@ -5,7 +5,7 @@ description: "How pivot point trading uses the prior session's high, low, and cl
 order: 81
 updated: 2026-10-12
 keywords: ["pivot point trading strategy", "how to calculate pivot points", "camarilla pivot points", "woodie pivot points", "pivot points day trading", "R1 S1 support resistance", "floor trader pivots", "intraday pivot levels"]
-seo_audited: 2026-10-12
+seo_audited: 2026-12-14
 ---
 
 ## What Pivot Points Are: Pre-Drawing Today's Levels From Yesterday's Data

@@ -4,7 +4,7 @@ title: "Valero and Marathon Petroleum Slide as Trump Opens the Door to Russian D
 description: "Trump's Russian diesel deal and claimed Russia-Ukraine energy ceasefire hit Valero, Marathon Petroleum, Phillips 66 and PBF Energy, the year's best-performing refiner stocks."
 published: 2026-10-12
 keywords: ["Trump Russia diesel deal stock market", "Valero Marathon Petroleum stock fall", "diesel crack spread 2026", "Russia Ukraine energy ceasefire oil", "Phillips 66 PBF Energy stock drop", "OFAC Russia diesel sanctions relief", "refiner stocks diesel margin 2026", "US gas prices Trump diesel deal"]
-seo_audited: 2026-10-12
+seo_audited: 2026-12-15
 ---
 
 ## What Happened

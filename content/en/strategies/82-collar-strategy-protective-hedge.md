@@ -5,7 +5,7 @@ description: "How pairing a protective put with a covered call locks in a floor 
 order: 82
 updated: 2026-10-13
 keywords: ["collar strategy options", "zero cost collar", "what is an options collar", "collar vs covered call", "protective put and covered call", "how to hedge a stock position", "protect stock gains options", "costless collar explained"]
-seo_audited: 2026-10-13
+seo_audited: 2026-12-15
 ---
 
 ## The Problem That Shows Up After a Big Run

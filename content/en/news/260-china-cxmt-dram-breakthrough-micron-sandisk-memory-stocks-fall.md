@@ -4,7 +4,7 @@ title: "SanDisk Sinks 7%, Micron and Western Digital Slide as China's CXMT Claim
 description: "Micron, SanDisk and Western Digital fell on October 12 after China's CXMT said it made progress on a denser DRAM cell design. Here's why one weekend headline rattled the year's hottest trade."
 published: 2026-10-12
 keywords: ["why is SanDisk stock down today", "Micron stock drop CXMT", "CXMT 4F2 DRAM technology", "memory supercycle trade 2026", "Western Digital Seagate stock today", "SK Hynix stock China DRAM", "Roundhill Memory ETF DRAM", "AI memory chip stocks outlook"]
-seo_audited: 2026-10-12
+seo_audited: 2026-12-15
 ---
 
 ## What Happened

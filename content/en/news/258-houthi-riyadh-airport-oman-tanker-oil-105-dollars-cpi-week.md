@@ -4,7 +4,7 @@ title: "Brent Hits $105 as Houthis Hit Riyadh's Main Airport Twice and a Drone S
 description: "Brent crude climbed to $105.10 after Houthi strikes hit Riyadh's King Khalid Airport again and a drone hit a tanker off Oman, outside the Strait of Hormuz, days before US CPI."
 published: 2026-10-12
 keywords: ["Brent crude $105 Houthi attack", "King Khalid airport attack oil price", "Oman tanker drone strike oil", "airline stocks oil price October 2026", "Houthi Saudi Arabia oil impact US stocks", "CPI report oil prices Fed rate hike", "Delta United jet fuel cost 2026", "oil price Strait of Hormuz bypass"]
-seo_audited: 2026-10-12
+seo_audited: 2026-12-15
 ---
 
 ## What Happened

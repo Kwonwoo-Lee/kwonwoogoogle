@@ -5,7 +5,7 @@ description: "Why the same three asset managers show up as top shareholders of a
 order: 138
 updated: 2026-10-13
 keywords: ["risks of passive investing", "index fund bubble", "Michael Burry passive investing", "common ownership antitrust", "BlackRock Vanguard largest shareholder", "what is price discovery", "passive vs active investing differences"]
-seo_audited: "2026-10-13"
+seo_audited: 2026-12-15
 ---
 
 ## The Same Three Names, Over and Over

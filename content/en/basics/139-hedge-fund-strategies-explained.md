@@ -5,7 +5,7 @@ description: "How hedge funds differ structurally from index and active funds, h
 order: 139
 updated: 2026-10-13
 keywords: ["what is a hedge fund", "hedge fund strategies explained", "long/short equity explained", "event-driven strategy", "merger arbitrage explained", "global macro strategy", "hedge fund 2 and 20 fees", "hedge fund vs mutual fund"]
-seo_audited: "2026-10-13"
+seo_audited: 2026-12-15
 ---
 
 ## What Does 'Hedge Fund' Actually Mean When It Shows Up in the News

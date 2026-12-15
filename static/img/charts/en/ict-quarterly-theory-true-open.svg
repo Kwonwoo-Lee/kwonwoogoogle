@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" font-family="-apple-system, 'Segoe UI', sans-serif">
+<rect x="0" y="0" width="600" height="300" rx="12" fill="#fdfdfb" stroke="#e1e0d9"/>
+<text x="300" y="26" font-size="15" fill="#20201a" text-anchor="middle" font-weight="700">The Daily Quarterly Cycle (AMDX) and the True Open</text>
+<text x="300" y="44" font-size="11" fill="#767568" text-anchor="middle">The same 4-phase split repeats at the weekly, monthly, and yearly scale</text>
+<rect x="40" y="65" width="130" height="150" fill="#767568" opacity="0.14"/>
+<rect x="170" y="65" width="130" height="150" fill="#d0453b" opacity="0.14"/>
+<rect x="300" y="65" width="130" height="150" fill="#1f9d55" opacity="0.14"/>
+<rect x="430" y="65" width="130" height="150" fill="#8a4fd1" opacity="0.14"/>
+<line x1="40" y1="65" x2="560" y2="65" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="170" y1="60" x2="170" y2="225" stroke="#1a5fb4" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="170" y="245" font-size="12" fill="#1a5fb4" text-anchor="middle" font-weight="700">True Open — 00:00 NY</text>
+<text x="170" y="259" font-size="10.5" fill="#1a5fb4" text-anchor="middle">(Q2 open, not the calendar open)</text>
+<text x="105" y="90" font-size="13" fill="#5a5950" text-anchor="middle" font-weight="700">Q1</text>
+<text x="235" y="90" font-size="13" fill="#b03a30" text-anchor="middle" font-weight="700">Q2</text>
+<text x="365" y="90" font-size="13" fill="#177a42" text-anchor="middle" font-weight="700">Q3</text>
+<text x="495" y="90" font-size="13" fill="#6a3aa8" text-anchor="middle" font-weight="700">Q4</text>
+<text x="105" y="112" font-size="12.5" fill="#5a5950" text-anchor="middle" font-weight="700">Accumulation</text>
+<text x="235" y="112" font-size="12.5" fill="#b03a30" text-anchor="middle" font-weight="700">Manipulation</text>
+<text x="365" y="112" font-size="12.5" fill="#177a42" text-anchor="middle" font-weight="700">Distribution</text>
+<text x="495" y="112" font-size="12.5" fill="#6a3aa8" text-anchor="middle" font-weight="700">Continuation / Reversal</text>
+<text x="105" y="132" font-size="11" fill="#767568" text-anchor="middle">range forms, no clear bias</text>
+<text x="235" y="132" font-size="11" fill="#767568" text-anchor="middle">false move / judas swing</text>
+<text x="365" y="132" font-size="11" fill="#767568" text-anchor="middle">real directional move</text>
+<text x="495" y="132" font-size="11" fill="#767568" text-anchor="middle">trend extends, or reverses</text>
+<line x1="40" y1="215" x2="560" y2="215" stroke="#767568" stroke-width="1.5"/>
+<line x1="40" y1="209" x2="40" y2="221" stroke="#767568" stroke-width="1.5"/>
+<text x="40" y="236" font-size="11.5" fill="#5a5950" text-anchor="middle">18:00</text>
+<line x1="170" y1="209" x2="170" y2="221" stroke="#767568" stroke-width="1.5"/>
+<text x="170" y="236" font-size="11.5" fill="#5a5950" text-anchor="middle" font-weight="700">00:00</text>
+<line x1="300" y1="209" x2="300" y2="221" stroke="#767568" stroke-width="1.5"/>
+<text x="300" y="236" font-size="11.5" fill="#5a5950" text-anchor="middle">06:00</text>
+<line x1="430" y1="209" x2="430" y2="221" stroke="#767568" stroke-width="1.5"/>
+<text x="430" y="236" font-size="11.5" fill="#5a5950" text-anchor="middle">12:00</text>
+<line x1="560" y1="209" x2="560" y2="221" stroke="#767568" stroke-width="1.5"/>
+<text x="560" y="236" font-size="11.5" fill="#5a5950" text-anchor="middle">18:00</text>
+<text x="300" y="280" font-size="11" fill="#9a998d" text-anchor="middle">Week: Sun/Mon=Q1, Tue=Q2 (true week open)  ·  Month: wk1=Q1, wk2=Q2  ·  Year: Jan-Mar=Q1, Apr-Jun=Q2 (true year open)</text>
+</svg>

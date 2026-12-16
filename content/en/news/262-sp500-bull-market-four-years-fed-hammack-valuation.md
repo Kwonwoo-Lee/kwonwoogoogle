@@ -4,7 +4,7 @@ title: "S&P 500 Bull Market Turns 4 at +117% as Fed's Hammack Goes Hawkish and t
 description: "The S&P 500's bull market hit its fourth anniversary up roughly 117% from its 2022 low, just as Fed's Hammack turned hawkish and breadth hit a decades-wide gap."
 published: 2026-10-13
 keywords: ["S&P 500 bull market 4 years", "S&P 500 up 117 percent since 2022", "Fed Hammack hawkish comments", "bull market year 5 returns history", "Magnificent 7 valuation 2026", "equal weight S&P 500 underperformance", "S&P 500 record high October 2026", "October 27 FOMC meeting outlook"]
-seo_audited: 2026-10-13
+seo_audited: 2026-12-16
 ---
 
 ## What Happened

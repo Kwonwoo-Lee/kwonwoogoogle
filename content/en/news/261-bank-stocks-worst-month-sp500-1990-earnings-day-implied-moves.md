@@ -4,7 +4,7 @@ title: "Bank Stocks Just Had Their Worst Month vs. the S&P 500 Since 1990 - Now 
 description: "Bank stocks fell up to 14% from August highs into Tuesday's earnings, their worst stretch versus the S&P 500 since 1990. Here's why, and what options are pricing."
 published: 2026-10-13
 keywords: ["bank stocks worst month since 1990", "why are bank stocks down October 2026", "JPMorgan Goldman Sachs earnings October 13", "KBW bank index selloff 2026", "bank stocks implied move earnings", "financials underperform S&P 500", "10 year yield bank stocks 2026", "JPM GS earnings reaction today"]
-seo_audited: 2026-10-13
+seo_audited: 2026-12-16
 ---
 
 ## What Happened

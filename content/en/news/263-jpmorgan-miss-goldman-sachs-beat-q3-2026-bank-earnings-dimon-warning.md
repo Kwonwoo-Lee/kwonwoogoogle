@@ -4,7 +4,7 @@ title: "Goldman Sachs Posts a $17.01 EPS Blowout While JPMorgan's Trading Revenu
 description: "JPMorgan missed Q3 EPS estimates while Goldman Sachs beat big on trading revenue - October 13 earnings day split the big banks in two directions."
 published: 2026-10-13
 keywords: ["JPMorgan Q3 2026 earnings miss", "Goldman Sachs EPS 17.01", "JPMorgan Goldman Sachs earnings comparison", "Jamie Dimon warning October 2026", "Wells Fargo Citigroup earnings today", "bank earnings reaction October 13", "Goldman Sachs equities trading revenue", "JPMorgan fixed income trading decline"]
-seo_audited: 2026-10-13
+seo_audited: 2026-12-17
 ---
 
 ## What Happened

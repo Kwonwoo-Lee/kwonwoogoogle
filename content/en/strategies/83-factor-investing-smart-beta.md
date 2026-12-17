@@ -5,7 +5,7 @@ description: "Learn how factor investing picks stocks by academically documented
 order: 83
 updated: 2026-10-14
 keywords: ["factor investing explained", "value factor investing", "momentum factor stocks", "smart beta ETF", "quality factor investing", "low volatility factor", "multi-factor portfolio", "factor investing strategy"]
-seo_audited: 2026-10-14
+seo_audited: 2026-12-17
 ---
 
 ## Picking Traits Instead of Picking Stocks

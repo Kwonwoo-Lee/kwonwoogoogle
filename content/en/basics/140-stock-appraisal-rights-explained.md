@@ -5,7 +5,7 @@ description: "How appraisal rights let shareholders who oppose a merger, split, 
 order: 140
 updated: 2026-10-14
 keywords: ["what are appraisal rights", "dissenting shareholder appraisal rights", "appraisal rights merger explained", "appraisal arbitrage", "stock buyback demand right Korea", "appraisal rights cap merger collapse"]
-seo_audited: "2026-10-14"
+seo_audited: 2026-12-17
 ---
 
 ## The Number That Shows Up in Every Merger Headline

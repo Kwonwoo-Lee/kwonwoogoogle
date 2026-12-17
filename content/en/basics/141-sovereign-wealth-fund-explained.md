@@ -5,7 +5,7 @@ description: "How sovereign wealth funds differ from pension funds and central b
 order: 141
 updated: 2026-10-14
 keywords: ["what is a sovereign wealth fund", "sovereign wealth fund examples", "sovereign wealth fund vs pension fund", "largest sovereign wealth funds", "Korea Investment Corporation KIC", "Norway oil fund GPFG", "Temasek vs GIC"]
-seo_audited: "2026-10-14"
+seo_audited: 2026-12-17
 ---
 
 ## What Kind of Money Is Actually Behind These "Sovereign Wealth Fund" Headlines

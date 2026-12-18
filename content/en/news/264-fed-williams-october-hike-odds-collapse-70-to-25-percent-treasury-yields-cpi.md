@@ -4,7 +4,7 @@ title: "Fed's Williams Says 'No Need for Urgency' on Rate Hikes - October Odds C
 description: "NY Fed President John Williams said there's no urgency to hike again this month, and October rate-hike odds sank from 70% to 25%. Here's why Wednesday's CPI report now matters more than ever."
 published: 2026-10-14
 keywords: ["Fed Williams rate hike odds", "October FOMC meeting 2026", "Treasury yield today October 2026", "Fed hike odds 25 percent", "September CPI report October 14", "John Williams no urgency rate hike", "Fed Hammack vs Williams", "10 year Treasury yield 5.22 percent"]
-seo_audited: 2026-10-14
+seo_audited: 2026-12-18
 ---
 
 ## What Happened

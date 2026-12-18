@@ -4,7 +4,7 @@ title: "Micron, SanDisk Fall for a Second Day as Samsung and SK Hynix Shares Cra
 description: "Micron and SanDisk extended losses into a second session as Samsung and SK Hynix shares crashed 7-10% overnight, confirming Wall Street's CXMT fear wasn't a one-day overreaction."
 published: 2026-10-14
 keywords: ["Micron stock today", "SanDisk stock falling again", "Samsung SK Hynix stock crash", "CXMT memory chip threat 2026", "Elon Musk China chips warning", "memory chip stocks outlook", "why did KOSPI crash October 2026", "Western Digital Seagate stock decline"]
-seo_audited: 2026-10-14
+seo_audited: 2026-12-18
 ---
 
 ## What Happened

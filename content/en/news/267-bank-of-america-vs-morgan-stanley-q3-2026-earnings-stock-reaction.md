@@ -4,7 +4,7 @@ title: "Bank of America Drops 8% on $1.2B Treasury Fine vs. Morgan Stanley's Rec
 description: "Bank of America slumped 8% on a revenue miss and a $1.2 billion Treasury penalty, while Morgan Stanley posted a record Wealth Management quarter and an EPS beat. Here's what split the two on the same earnings day."
 published: 2026-10-14
 keywords: ["Bank of America stock drop reason", "BAC Q3 earnings miss", "Morgan Stanley earnings beat", "Bank of America Treasury penalty", "Morgan Stanley wealth management revenue record", "BAC vs MS stock comparison", "October 14 bank earnings 2026", "FinCEN fine Bank of America"]
-seo_audited: 2026-10-14
+seo_audited: 2026-12-18
 ---
 
 ## What Happened

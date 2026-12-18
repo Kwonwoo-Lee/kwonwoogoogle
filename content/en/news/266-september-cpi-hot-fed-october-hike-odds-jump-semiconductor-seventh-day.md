@@ -4,7 +4,7 @@ title: "September CPI Comes In Hot at 3.7%, Fed October Hike Odds Snap Back From
 description: "September CPI rose 3.7% (vs. 3.6% expected), and Fed odds of an October rate hike jumped from 25% back to 45-51%. Here's why Nasdaq and chip stocks sold off while the 10-year yield climbed."
 published: 2026-10-14
 keywords: ["September CPI report results", "CPI 3.7 percent Fed rate hike", "October FOMC hike odds surge", "semiconductor stocks seventh day decline", "SOXX falling today reason", "US stock market today CPI", "10 year Treasury yield CPI", "Nasdaq falling October 14 reason"]
-seo_audited: 2026-10-14
+seo_audited: 2026-12-18
 ---
 
 ## What Happened

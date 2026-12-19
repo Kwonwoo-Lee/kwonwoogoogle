@@ -4,7 +4,7 @@ title: "Aramco HQ Severely Damaged, Container Ship Sinks in Strait of Hormuz - H
 description: "A Houthi missile attack badly damaged Saudi Aramco's Dhahran headquarters, and a container ship sank in the Strait of Hormuz after being hit by an unidentified projectile. Here's how Brent crude's climb to $106 traces back to both events - and fed directly into this week's CPI surprise."
 published: 2026-10-14
 keywords: ["Aramco headquarters attacked", "Dhahran HQ damage", "container ship sinks Strait of Hormuz", "Brent crude $106", "why is WTI oil at $95", "Iran war oil prices 2026", "gasoline prices CPI impact", "Strait of Hormuz tanker attack"]
-seo_audited: 2026-10-14
+seo_audited: 2026-12-19
 ---
 
 ## What Happened

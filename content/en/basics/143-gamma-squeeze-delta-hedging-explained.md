@@ -5,7 +5,7 @@ description: "Why market makers must buy stock to hedge the calls they sold, how
 order: 143
 updated: 2026-10-15
 keywords: ["what is a gamma squeeze", "delta hedging explained", "gamma exposure GEX meaning", "short gamma vs long gamma", "gamma flip explained", "option pinning explained", "GameStop gamma squeeze mechanism", "max pain theory explained"]
-seo_audited: "2026-10-15"
+seo_audited: "2026-12-19"
 ---
 
 ## When Call Buying Seems to Push a Stock Up on Its Own

@@ -5,7 +5,7 @@ description: "Learn to calculate order book imbalance from Level 2 bid/ask depth
 order: 84
 updated: 2026-10-15
 keywords: ["level 2 order book trading", "order book imbalance", "bid ask imbalance strategy", "DOM trading strategy", "how to read level 2 data", "spoofing vs iceberg orders", "order flow trading", "depth of market scalping"]
-seo_audited: 2026-10-15
+seo_audited: 2026-12-19
 ---
 
 ## What the Candle Chart Never Shows You

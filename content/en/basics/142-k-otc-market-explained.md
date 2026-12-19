@@ -5,7 +5,7 @@ description: "How Korea's KOFIA-run K-OTC market differs from the stock exchange
 order: 142
 updated: 2026-10-15
 keywords: ["what is K-OTC", "how to invest in K-OTC", "Korea unlisted stock market", "K-OTC vs KOSDAQ", "unlisted stock trading Korea", "K-OTC capital gains tax", "Korea OTC market registered designated company"]
-seo_audited: "2026-10-15"
+seo_audited: "2026-12-19"
 ---
 
 ## What Does "Traded Over the Counter" Actually Mean Here?

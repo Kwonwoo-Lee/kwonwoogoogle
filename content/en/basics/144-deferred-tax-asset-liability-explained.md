@@ -5,7 +5,7 @@ description: "Why timing differences between accounting income and taxable incom
 order: 144
 updated: 2026-10-16
 keywords: ["what is deferred tax", "deferred tax asset explained", "deferred tax liability explained", "effective tax rate vs statutory rate", "temporary difference accounting", "income tax expense calculation", "net operating loss deferred tax asset"]
-seo_audited: 2026-10-16
+seo_audited: 2026-12-20
 ---
 
 ## Why Income Tax Expense Rarely Matches Pretax Income Times the Statutory Rate

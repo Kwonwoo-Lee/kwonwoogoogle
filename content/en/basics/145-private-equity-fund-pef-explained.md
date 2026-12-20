@@ -5,7 +5,7 @@ description: "How private equity funds pool capital from LPs like pension funds 
 order: 145
 updated: 2026-10-16
 keywords: ["what is a private equity fund", "PEF explained", "LP GP structure private equity", "private equity carried interest", "blind fund vs project fund", "control-oriented private equity", "private equity buyout of public company", "private equity vs hedge fund"]
-seo_audited: 2026-10-16
+seo_audited: 2026-12-20
 ---
 
 ## What Exactly Is "Private Equity" Doing When It Shows Up in M&A Headlines?

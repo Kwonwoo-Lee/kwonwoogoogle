@@ -4,7 +4,7 @@ title: "TSMC Posts Record Profit for a Sixth Straight Quarter, Beats on Revenue 
 description: "TSMC's Q3 2026 revenue hit $46.7 billion and profit jumped 69%, a sixth straight record quarter. Here's why the stock still slipped - and what the 2nm margin squeeze means for Nvidia and AMD's supply chain."
 published: 2026-10-15
 keywords: ["TSMC Q3 2026 earnings", "TSM stock price today", "why did TSMC stock fall", "TSMC earnings beat", "2nm margin dilution", "Nvidia AMD supply chain", "TSMC Q4 guidance", "AI chip demand 2026"]
-seo_audited: 2026-10-15
+seo_audited: 2026-12-20
 ---
 
 ## What Happened

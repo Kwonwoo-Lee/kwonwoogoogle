@@ -4,7 +4,7 @@ title: "Rocket Lab (RKLB) Stock Sinks Nearly 20% in Two Days as Neutron Rocket's
 description: "Rocket Lab shares fell roughly 19% over two sessions after the company pushed Neutron's debut launch to 2027. Here's why repeated hardware delays are hitting investor confidence harder than ever."
 published: 2026-10-15
 keywords: ["Rocket Lab stock crash", "RKLB stock today", "Neutron rocket launch delay", "Rocket Lab Neutron 2027", "Peter Beck Rocket Lab", "RKLB stock forecast", "Rocket Lab vs SpaceX", "why did Rocket Lab stock fall"]
-seo_audited: 2026-10-15
+seo_audited: 2026-12-20
 ---
 
 ## What Happened

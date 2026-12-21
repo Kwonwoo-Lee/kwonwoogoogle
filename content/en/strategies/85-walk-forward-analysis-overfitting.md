@@ -5,7 +5,7 @@ description: "Learn why over-tuned backtests fail live, and how walk-forward ana
 order: 85
 updated: 2026-10-16
 keywords: ["walk-forward analysis", "backtest overfitting", "curve fitting trading strategy", "in-sample out-of-sample testing", "how to validate a trading strategy", "overfit trading strategy signs", "walk-forward optimization", "backtesting pitfalls"]
-seo_audited: 2026-10-16
+seo_audited: 2026-12-21
 ---
 
 ## Why Backtests Lie: What Curve-Fitting Actually Is

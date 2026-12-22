@@ -45,7 +45,7 @@ Both revenue and earnings per share topped Wall Street's consensus, but next qua
 
 This article is an independent synthesis and analysis based on the reporting below, not a reproduction of the original articles. For the most accurate and current details, please consult the original sources directly.
 
-- [Elon Musk Denies the SpaceX and Broadcom Chip Report but Broadcom Stock Is Rising Anyway - 24/7 Wall St.](https://247wallst.com/investing/2026/12/17/elon-musk-denies-the-spacex-and-broadcom-chip-report-but-broadcom-stock-is-rising-anyway/)
+- [SpaceX Wants Its Own AI Chip, and Broadcom Stock Could Be the Winner - 24/7 Wall St.](https://247wallst.com/investing/2026/12/17/spacex-wants-its-own-ai-chip-and-broadcom-stock-could-be-the-winner/)
 - [Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html)
 - [SpaceX IPO makes history as largest ever. Stock gains 19% on first day - NPR](https://www.npr.org/2026/06/12/nx-s1-5855004/nx-s1-9808791)
 

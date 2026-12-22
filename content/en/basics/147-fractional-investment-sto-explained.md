@@ -5,7 +5,7 @@ description: "Korea's fractional-investment platforms sell royalty, real-estate,
 order: 147
 updated: 2026-10-17
 keywords: ["what is fractional investment", "investment contract securities", "Musicow case", "fractional investment risk", "security token offering STO", "music royalty investing platform", "piece investment Korea"]
-seo_audited: 2026-10-17
+seo_audited: 2026-12-22
 ---
 
 ## "Own a Piece of a Building for $10" — What Are You Actually Buying?

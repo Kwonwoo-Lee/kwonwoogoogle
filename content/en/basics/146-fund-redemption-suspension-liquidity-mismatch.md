@@ -5,7 +5,7 @@ description: "Why an open-end fund that promises daily redemptions can suddenly 
 order: 146
 updated: 2026-10-17
 keywords: ["fund redemption suspension explained", "why funds freeze redemptions", "liquidity mismatch mutual fund", "open-end fund gate side pocket", "Woodford fund suspension explained", "what is a side pocket fund", "mutual fund gating redemptions"]
-seo_audited: 2026-10-17
+seo_audited: 2026-12-22
 ---
 
 ## "Redemptions Have Been Suspended" — Wasn't I Supposed to Be Able to Pull My Money Out Anytime?

@@ -4,7 +4,7 @@ title: "Alcoa (AA) Jumps 7% vs. Interactive Brokers (IBKR) Falls 1% - Same Earni
 description: "Alcoa stock jumped more than 7% on a Q3 beat, while Interactive Brokers fell 1% despite record growth in accounts and trading volume. Here's what split two earnings reports on the same day."
 published: 2026-10-16
 keywords: ["Alcoa stock jump reason", "AA Q3 2026 earnings", "Interactive Brokers stock drop reason", "IBKR Q3 earnings miss", "Alcoa alumina production guidance", "Interactive Brokers dividend increase", "October 16 2026 stock market earnings", "AA vs IBKR stock reaction"]
-seo_audited: 2026-10-16
+seo_audited: 2026-12-22
 ---
 
 ## What Happened

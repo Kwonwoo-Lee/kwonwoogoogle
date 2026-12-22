@@ -4,7 +4,7 @@ title: "CoreWeave Stock Crashes 16% as Bond Yields Hit 15%, CDS Signals 'Distres
 description: "CoreWeave shares plunged as much as 16% after its bonds' yield spiked past 15% and credit-default swaps flashed distress signals. Here's why equity and credit markets disagreed, and why Oracle and Nebius got dragged in too."
 published: 2026-10-16
 keywords: ["CoreWeave stock drop today", "CoreWeave CDS credit default swap", "CoreWeave bond yield 15 percent", "AI data center debt concerns", "CRWV stock crash reason", "Nebius stock fall AI debt", "Oracle stock AI capex debt", "AI bubble credit market warning"]
-seo_audited: 2026-10-16
+seo_audited: 2026-12-22
 ---
 
 ## What Happened

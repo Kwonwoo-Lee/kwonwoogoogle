@@ -4,7 +4,7 @@ title: "September PPI Triples Forecasts, Yet Dow Jumps 556 Points as Money Rotat
 description: "September producer prices rose 1.3%, more than double forecasts and the biggest monthly jump since March 2022, yet the Dow surged 1.08%. Here's the rotation mechanics behind the paradox, and why Treasury yields fell instead of rising."
 published: 2026-10-16
 keywords: ["September PPI report 2026", "producer price index surprise", "Dow Jones rally reason today", "AI stocks rotation October 2026", "semiconductor correction SOX index", "10-year Treasury yield fall", "Micron stock rebound", "Fed October rate hike odds"]
-seo_audited: 2026-10-16
+seo_audited: 2026-12-22
 ---
 
 ## What Happened

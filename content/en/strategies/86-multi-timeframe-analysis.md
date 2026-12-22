@@ -5,7 +5,7 @@ description: "How multi-timeframe analysis (MTFA) uses weekly/daily charts to se
 order: 86
 updated: 2026-10-17
 keywords: ["multi-timeframe analysis", "MTFA trading", "higher timeframe lower timeframe", "HTF LTF trading strategy", "top down analysis trading", "timeframe combination strategy", "Dow theory trend", "multiple timeframe trading"]
-seo_audited: 2026-10-17
+seo_audited: 2026-12-22
 ---
 
 ## Why a Single Chart Keeps Fooling You

@@ -45,7 +45,7 @@ seo_audited: 2026-12-19
 
 이 글은 아래 보도 내용을 바탕으로 독자적으로 종합·분석한 것이며, 원문 기사를 그대로 재구성한 것이 아닙니다. 가장 정확하고 최신 내용은 원문 출처를 직접 확인하시기 바랍니다.
 
-- [Elon Musk Denies the SpaceX and Broadcom Chip Report but Broadcom Stock Is Rising Anyway - 24/7 Wall St.](https://247wallst.com/investing/2026/12/17/elon-musk-denies-the-spacex-and-broadcom-chip-report-but-broadcom-stock-is-rising-anyway/)
+- [SpaceX Wants Its Own AI Chip, and Broadcom Stock Could Be the Winner - 24/7 Wall St.](https://247wallst.com/investing/2026/12/17/spacex-wants-its-own-ai-chip-and-broadcom-stock-could-be-the-winner/)
 - [Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html)
 - [SpaceX IPO makes history as largest ever. Stock gains 19% on first day - NPR](https://www.npr.org/2026/06/12/nx-s1-5855004/nx-s1-9808791)
 

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 380" font-family="'Segoe UI', Arial, sans-serif">
+<rect x="0" y="0" width="620" height="380" rx="12" fill="#fdfdfb" stroke="#e1e0d9"/>
+<text x="310" y="26" font-size="13" fill="#20201a" text-anchor="middle" font-weight="700">Quasimodo (QM) Pattern: Liquidity Sweep (Over) → Structure Break (Under) → QM Level Retest</text>
+
+<path d="M 40,300 L 110,150 L 180,230 L 260,90 L 340,290 L 410,220 L 490,320 L 560,345" fill="none" stroke="#1a5fb4" stroke-width="3"/>
+
+<!-- P1 left shoulder -->
+<circle cx="110" cy="150" r="5" fill="#1a5fb4"/>
+<text x="110" y="137" font-size="10.5" fill="#1a5fb4" text-anchor="middle" font-weight="700">P1 left shoulder</text>
+
+<!-- P2 support -->
+<circle cx="180" cy="230" r="4.5" fill="#5a5950"/>
+<text x="180" y="248" font-size="10" fill="#5a5950" text-anchor="middle" font-weight="700">P2 support</text>
+
+<!-- Over label -->
+<text x="200" y="110" font-size="10.5" fill="#c98a1f" font-weight="700">Over</text>
+<path d="M 125,140 Q 190,70 245,95" fill="none" stroke="#c98a1f" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#arrow)"/>
+
+<!-- P3 head: liquidity sweep -->
+<circle cx="260" cy="90" r="6" fill="#d0453b"/>
+<text x="260" y="76" font-size="10.5" fill="#d0453b" text-anchor="middle" font-weight="700">P3 head (liquidity sweep)</text>
+
+<!-- Under label -->
+<text x="260" y="268" font-size="10.5" fill="#c98a1f" font-weight="700">Under</text>
+<path d="M 200,238 Q 280,290 325,282" fill="none" stroke="#c98a1f" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#arrow)"/>
+
+<!-- P4 structure break -->
+<circle cx="340" cy="290" r="5.5" fill="#d0453b"/>
+<text x="340" y="308" font-size="10" fill="#d0453b" text-anchor="middle" font-weight="700">P4 structure break (CHoCH)</text>
+
+<!-- QM level line connecting P2 and P5 -->
+<line x1="180" y1="230" x2="410" y2="230" stroke="#767568" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="420" y="234" font-size="10" fill="#5a5950" font-weight="700">QM level</text>
+
+<!-- P5 right shoulder (lopsided, lower than P1) -->
+<circle cx="410" cy="220" r="5.5" fill="#8a4fd1"/>
+<text x="410" y="206" font-size="10.5" fill="#6a3aa8" text-anchor="middle" font-weight="700">P5 right shoulder (lopsided)</text>
+
+<!-- entry marker -->
+<circle cx="412" cy="222" r="8" fill="none" stroke="#d0453b" stroke-width="1.5"/>
+<text x="470" y="250" font-size="10.5" fill="#d0453b" text-anchor="middle" font-weight="700">short entry</text>
+
+<!-- stop loss line above head -->
+<line x1="220" y1="68" x2="580" y2="68" stroke="#d0453b" stroke-width="1.3" stroke-dasharray="5,4"/>
+<text x="585" y="63" font-size="10" fill="#d0453b" text-anchor="end" font-weight="700">stop (above head)</text>
+
+<!-- target line -->
+<line x1="400" y1="345" x2="580" y2="345" stroke="#1f9d55" stroke-width="1.3" stroke-dasharray="5,4"/>
+<text x="585" y="340" font-size="10" fill="#1f9d55" text-anchor="end" font-weight="700">target (next structural low)</text>
+
+<defs>
+  <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+    <path d="M0,0 L6,3 L0,6 Z" fill="#c98a1f"/>
+  </marker>
+</defs>
+
+<!-- legend -->
+<line x1="40" y1="365" x2="65" y2="365" stroke="#1a5fb4" stroke-width="3"/>
+<text x="72" y="369" font-size="9.5" fill="#20201a">price</text>
+<line x1="110" y1="365" x2="135" y2="365" stroke="#767568" stroke-width="2.5" stroke-dasharray="5,4"/>
+<text x="142" y="369" font-size="9.5" fill="#20201a">QM level (P2 retest)</text>
+<circle cx="300" cy="365" r="4.5" fill="#d0453b"/>
+<text x="310" y="369" font-size="9.5" fill="#20201a">liquidity sweep / structure break</text>
+<circle cx="500" cy="365" r="4.5" fill="#8a4fd1"/>
+<text x="510" y="369" font-size="9.5" fill="#20201a">right shoulder</text>
+</svg>

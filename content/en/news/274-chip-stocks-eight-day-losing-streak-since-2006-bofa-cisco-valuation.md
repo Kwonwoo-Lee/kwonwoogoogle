@@ -4,7 +4,7 @@ title: "Chip Stocks' 8-Day Losing Streak Is the Longest Since 2006 - Short Selle
 description: "The Philadelphia Semiconductor Index just logged its longest losing streak since 2006. Bank of America says Nvidia, Broadcom and Micron now trade at Cisco's post-crash multiples - even though earnings haven't crashed."
 published: 2026-10-17
 keywords: ["chip stocks losing streak 2026", "semiconductor index eight day decline", "Micron stock price forecast", "Nvidia Broadcom valuation", "short sellers chip stocks $32 billion", "BofA Cisco dot-com comparison", "AI bubble semiconductor valuation", "Nasdaq Russell 2000 October 16"]
-seo_audited: 2026-10-17
+seo_audited: 2026-12-23
 ---
 
 ## What Happened

@@ -48,7 +48,7 @@ There's no way to say for certain. The bitcoin-Nasdaq correlation swung from a r
 This article is an independent synthesis and analysis based on the reporting below, not a reproduction of the original articles. For the most accurate and current details, please consult the original sources directly.
 
 - [Nvidia's 11.75% Breakout vs Bitcoin's $44K Retreat: Decoding the Great Divergence - FXStreet](https://www.fxstreet.com/analysis/nvidias-1175-breakout-vs-bitcoins-44k-retreat-decoding-the-great-divergence-202612181013)
-- [Crypto market December 18, 2026: Bitcoin slips to $44,700 after Nvidia rally - CoinStats](https://coinstats.app/news/f917058a0c1453077c17a344f516d58e85658268b3085223bc7c162d45c469b6_Crypto-market-December-18-2026-Bitcoin-slips-to-44700-after-Nvidia-rally/)
+- [Crypto news: Nvidia jumps 12%, so why is Bitcoin slipping tonight? - CoinStats](https://coinstats.app/news/65384a00369d6860dcaf4ee1fadfffd52fda0003b2c8bcf7e4db3e986cb1db91_Crypto-news-Nvidia-jumps-12-so-why-is-Bitcoin-slipping-tonight/)
 - [Why Bitcoin Is Up Today - The Motley Fool](https://www.fool.com/investing/2026/12/17/why-bitcoin-is-up-today/)
 - [Bitcoin ETFs Begin December With $314 Million in Outflows After Record $6.2 Billion Investor Exodus - CryptoSlate](https://cryptoslate.com/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-6-2-billion-investor-exodus/)
 

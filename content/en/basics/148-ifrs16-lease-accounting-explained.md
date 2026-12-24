@@ -5,7 +5,7 @@ description: "Why the 2019 overhaul of lease accounting put operating leases on 
 order: 148
 updated: 2026-10-18
 keywords: ["what is IFRS 16", "right-of-use asset explained", "lease liability explained", "operating lease vs finance lease balance sheet", "what is EBITDAR", "IFRS 16 impact on debt ratio", "lease accounting ASC 842 vs IFRS 16"]
-seo_audited: "2026-10-18"
+seo_audited: 2026-12-24
 ---
 
 ## Why an Airline's or Retailer's Debt Ratio Jumped Around 2019

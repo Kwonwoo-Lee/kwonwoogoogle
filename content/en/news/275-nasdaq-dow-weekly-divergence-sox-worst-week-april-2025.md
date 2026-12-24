@@ -4,7 +4,7 @@ title: "Nasdaq's Worst Week Since June (-4.5%) Collides With a Dow That Rose 0.7
 description: "The Nasdaq fell 4.5% this week, its worst since June, while the Dow actually gained 0.7%. The Philadelphia Semiconductor Index dropped 11.4% - its worst week since April 2025. Here's why the indexes split so sharply."
 published: 2026-10-17
 keywords: ["Nasdaq worst week since June", "Dow weekly gain October 2026", "SOX semiconductor index weekly drop", "AI debt concerns stock market", "CoreWeave Oracle weekly decline", "oil prices weigh on stocks", "Nasdaq Dow decoupling", "chip stocks worst week since 2025"]
-seo_audited: 2026-10-17
+seo_audited: 2026-12-24
 ---
 
 ## What Happened

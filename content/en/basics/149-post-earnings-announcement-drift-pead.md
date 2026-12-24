@@ -5,7 +5,7 @@ description: "Why earnings-surprise reactions don't end on announcement day but 
 order: 149
 updated: 2026-10-18
 keywords: ["what is PEAD", "post earnings announcement drift explained", "why do stocks keep rising after earnings beat", "SUE standardized unexpected earnings", "stock price after earnings surprise", "market anomaly PEAD", "efficient market hypothesis anomaly"]
-seo_audited: "2026-10-18"
+seo_audited: 2026-12-24
 ---
 
 ## If the Reaction Doesn't End on Announcement Day

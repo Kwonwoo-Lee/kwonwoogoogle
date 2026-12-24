@@ -4,7 +4,7 @@ title: "Netflix Reports Q3 Earnings October 20 - Stock Near 52-Week Low While Wa
 description: "Netflix reports Q3 earnings Oct. 20 near a 52-week low, down 25% in 2026, as Wall Street's average price target still sits near $90."
 published: 2026-10-17
 keywords: ["Netflix Q3 2026 earnings", "NFLX earnings October 20", "Netflix stock 52-week low", "Netflix price target $90", "Netflix advertising revenue $3 billion", "GE Aerospace Verizon Coca-Cola earnings this week", "Netflix Warner Bros termination fee", "earnings calendar week October 19 2026"]
-seo_audited: 2026-10-17
+seo_audited: 2026-12-24
 ---
 
 ## What Happened

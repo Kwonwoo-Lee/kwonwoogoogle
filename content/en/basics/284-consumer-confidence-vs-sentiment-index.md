@@ -1,0 +1,62 @@
+---
+slug: consumer-confidence-vs-sentiment-index
+title: "Consumer Confidence vs. Consumer Sentiment — Why Conference Board and Michigan Diverge in the Same Month"
+description: "The Conference Board's Consumer Confidence Index and the University of Michigan's Consumer Sentiment Index can move in opposite directions in the same month. Here's why."
+order: 284
+updated: 2026-12-25
+keywords: ["consumer confidence vs consumer sentiment", "Conference Board consumer confidence index explained", "University of Michigan consumer sentiment index", "consumer confidence recession signal", "expectations index 80 threshold", "why consumer confidence and sentiment diverge"]
+seo_audited: 2026-12-25
+---
+
+## Two Surveys, Same Month, Opposite Directions
+
+Scan a US economic calendar and you'll find two similarly named reports landing on different days: the Conference Board's "Consumer Confidence Index" and the University of Michigan's "Consumer Sentiment Index." It's not rare for them to move in opposite directions in the very same month. December 2026 was a vivid case. The Conference Board's index plunged from a revised 102.4 to 92.2 — a 10.2-point drop, its steepest since August 2021 — while the University of Michigan's gauge actually rose over the same stretch. Both indexes claim to measure how consumers feel about the economy, so why would they tell opposite stories in the same month? As the [leading, coincident, and lagging indicators](/en/basics/leading-coincident-lagging-indicators/) lesson covers, survey-based sentiment gauges share a lot in common with other "soft data" indicators, but what these two surveys actually ask — and how they weight the answers — differs in ways that produce exactly this kind of split. This lesson breaks down where that difference comes from and how investors should read these numbers.
+
+## The Conference Board Index — Tilted Toward the Job Market
+
+The Conference Board, a private research group, surveys US households each month and builds its Consumer Confidence Index (CCI) from five questions. Two ask about **current** business conditions and employment conditions; three ask about business conditions, employment conditions, and income **six months from now**. Averaging the first two gives the **Present Situation Index**; averaging the last three gives the **Expectations Index**; and the headline CCI is the average of all five question-level indexes. Because expectations draw on three questions against the present situation's two, expectations end up carrying roughly 60% of the headline number versus 40% for the present situation. The index is benchmarked to 1985=100. That weighting is exactly why the **CCI tends to react strongly to shifts in how people feel about finding or keeping a job** — two of its five questions are directly about employment, and three of five look six months ahead.
+
+## The Michigan Index — Tilted Toward Prices
+
+The University of Michigan's Index of Consumer Sentiment (ICS) also runs on five questions, but weights and groups them differently. Two ask about a household's own finances, past and expected; two ask about the business outlook over the next year and the next five years; and one — distinctively — asks whether **now is a good time to buy a big-ticket item** like a car or appliance. All five get **equal weight**. The personal-finances question and the big-ticket-purchase question combine into the **Index of Current Economic Conditions**; the remaining three form the **Index of Consumer Expectations**. The base period is the first quarter of 1966. The buying-conditions question is the key to why this index behaves the way it does: when people decide whether it's a good time to buy a car, they weigh the sticker price alongside everyday costs they notice immediately — gas prices above all. That's why the **Michigan index tends to track inflation, and gasoline prices in particular, unusually closely**. In May 2026, it fell to 44.8, its lowest reading since the survey began in 1952, a drop widely attributed to a spike in gas prices tied to a Middle East conflict at the time.
+
+## Why They Split — Same Framework, Different Weights
+
+Both surveys split questions into "how things are now" and "how things will be," but the Conference Board leans toward employment while Michigan leans toward prices and purchasing power. So in a month when hiring stays solid but prices jump, the CCI can hold up while Michigan's index drops sharply — and in a month when inflation cools but layoff headlines pile up, the pattern can flip. December 2026 fits that pattern reasonably well. The Conference Board's Expectations Index fell to 73.8, below the 80 level it commonly cites as a recession warning threshold, while 12-month inflation expectations in the same survey stayed elevated at 5.4%. Michigan's index, by contrast, improved — which is consistent with its heavier weighting toward the finance and purchasing questions picking up a different signal that month than the Conference Board's employment-heavy questions did. One more factor muddies direct comparison: in 2024, Michigan shifted its data collection from phone interviews to a web-based survey, and some analysts have flagged that the switch may affect comparability with earlier readings — worth keeping in mind whenever the two indexes appear to tell different stories. The two surveys also pull from different kinds of samples: the Conference Board draws from a mail-based household panel of several thousand, while Michigan re-contacts a fresh group of at least 500 households by phone or online every month. With different sample sizes and sampling methods, a single month's reading in either survey can be nudged by whichever households happened to respond that cycle — which argues for watching whether a gap narrows over the following months rather than treating one month's divergence as a verdict on which index is "right."
+
+## The Expectations Index and Its "80" Line — Widely Cited, Often Wrong
+
+The Conference Board describes an Expectations Index reading below 80 as a level that has historically preceded a recession. That line isn't an official recession call, though — it's a pattern drawn from historical data, and an imperfect one. The Conference Board's own research has pointed to well over a dozen instances where the index fell sharply without a recession ever following. As the [Sahm Rule](/en/basics/sahm-rule-recession-indicator/) lesson covers, single-indicator recession triggers tend to be rules of thumb that work often but not always, and the Expectations Index threshold is no exception. Treating 80 as a hard line is less useful than watching whether a sub-80 reading persists for months and lines up with weakness in other indicators like employment and spending data.
+
+## Why Investors Track These Numbers at All
+
+Personal consumption makes up roughly 70% of US GDP, which is the real reason bond and stock markets move on release day for either survey. A sharp drop in the Expectations Index in particular gets read as an early warning for softer retail sales and corporate earnings down the line, often rotating money toward defensive sectors; a stronger-than-expected reading can shift the market's read on the Fed's policy path, as covered in the [economic data surprises and the Fed's reaction function](/en/basics/economic-data-surprise-fed-reaction-function/) lesson. For Korean investors, the connection is indirect but real: a pullback in US consumer willingness to spend eventually feeds through to earnings expectations for export sectors like semiconductors and batteries that depend on US demand, and it can move the won-dollar exchange rate and foreign investor flows as well. Release timing matters practically, too — Michigan publishes a preliminary reading first and a final figure later in the month, and the two can differ meaningfully, so it's worth checking which one a headline is actually quoting. The more useful habit isn't reacting to either index's single-month print, but checking whether the two move together (which raises confidence in the signal) or apart (which usually means the gap itself — one survey's employment read against the other's price read — is the real story that month).
+
+## The Limits of Survey-Based Data
+
+Both indexes measure subjective impressions of what people expect to do, not actual spending. Sample sizes are comparatively small — Michigan's monthly survey runs on at least 500 households — and answers are easily colored by that week's news cycle or a respondent's recent personal experience. Research has also repeatedly found a partisan gap in both surveys: respondents tend to rate the same economic conditions more favorably when their preferred party holds the White House, and less favorably when it doesn't. That makes both indexes better read as gauges of how people feel right now than as hard data on what's actually happening in the economy — useful because feelings often do translate into spending behavior, but also prone to distortion that can make a reading look worse or better than the underlying economy warrants.
+
+## Korea Has a Version of This, Too
+
+The Bank of Korea runs its own monthly Consumer Survey and publishes a Composite Consumer Sentiment Index (CCSI), built from sub-indexes covering current living standards, the outlook for living standards, expected household income, and expected spending. It's benchmarked to the long-run average starting from January 2003, with readings above 100 signaling more optimism than that historical average and readings below 100 signaling more pessimism — and that benchmark period itself gets periodically rolled forward, so it's worth checking which base period a given release is using before comparing it to older data. Sub-indexes specific to Korea, like outlook for home prices and job-finding prospects, round out the picture. The underlying design logic — split current conditions from future expectations, benchmark against a long-run average, and read the gap — carries over cleanly from the US indexes covered above, even though the exact numbers aren't directly comparable across countries.
+
+## Key Takeaways
+
+- The Conference Board's CCI weights its Expectations Index (three questions) about 60% and its Present Situation Index (two questions) about 40%, making it comparatively sensitive to the job market.
+- Michigan's ICS weights all five questions equally, including a distinctive big-ticket-purchase question, making it comparatively sensitive to inflation and gas prices.
+- The two indexes can diverge sharply in the same month — as they did in December 2026, when the Conference Board's index fell 10.2 points while Michigan's rose — because their underlying questions pick up different signals.
+- The Conference Board's "Expectations Index below 80" recession warning is a widely cited rule of thumb with a real history of false signals, not a hard trigger.
+- Both are subjective sentiment surveys with comparatively small samples and documented partisan response gaps, so they're best read as feelings-based leading indicators, cross-checked against hard data, rather than standalone forecasts.
+
+## FAQ
+
+### Which index should I trust more?
+Neither is simply "more accurate." The Conference Board index is built to pick up job-market shifts, and Michigan's is built to pick up price and purchasing-power shifts. Watching both and asking which underlying factor explains a given month's gap tells you more than picking a favorite.
+
+### Should I sell stocks when consumer sentiment drops?
+That's too simple a read. These are leading indicators of consumer mood, not hard spending data, and a single month's move is noisy. It's more useful to track the trend across several months and check it against employment and inflation data before drawing a conclusion.
+
+### Can I compare Korea's CCSI directly with the two US indexes?
+Not numerically — the benchmarks and question sets differ. But the design philosophy is shared: separate current conditions from future expectations, and read the result relative to a long-run baseline (100, or the long-term average) rather than as an absolute number.
+
+> ⚠️ This article is for informational and educational purposes only and does not constitute investment advice. The specific figures cited reflect data available at a particular point in time and may be revised or rebased later; check the Conference Board, the University of Michigan, and the Bank of Korea for the latest official releases.

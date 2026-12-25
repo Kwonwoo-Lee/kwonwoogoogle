@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<rect x="0" y="0" width="640" height="400" rx="12" fill="#fdfdfb" stroke="#e1e0d9"/>
+<text x="320" y="26" font-size="14.5" fill="#20201a" text-anchor="middle" font-weight="700">112(1-1-2) 전략 손익구조: 디빗 스프레드 + 무방비 숏풋 2개</text>
+
+<!-- axes -->
+<line x1="55" y1="260" x2="600" y2="260" stroke="#c7c6bb" stroke-width="1"/>
+<text x="600" y="276" font-size="9" fill="#767568" text-anchor="end">만기 시 SPX 가격 (하락 ←)</text>
+
+<!-- zero/breakeven reference line -->
+<line x1="55" y1="200" x2="600" y2="200" stroke="#9c9b90" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="60" y="194" font-size="8.5" fill="#767568">손익분기</text>
+
+<!-- payoff path: from right (high price, small flat credit) down through debit-spread profit ramp, flat max profit plateau, then steep loss below short put 2 -->
+<path d="M 580,185 L 460,185 L 400,100 L 300,100 L 230,230 L 90,370" fill="none" stroke="#1a5fb4" stroke-width="3"/>
+
+<!-- max profit plateau marker -->
+<line x1="300" y1="100" x2="400" y2="100" stroke="#1f9d55" stroke-width="2"/>
+<text x="350" y="88" font-size="9.5" fill="#177a42" text-anchor="middle" font-weight="700">최대 이익 구간</text>
+
+<!-- strike reference lines -->
+<line x1="460" y1="75" x2="460" y2="330" stroke="#c7c6bb" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="460" y="345" font-size="8.5" fill="#767568" text-anchor="middle">롱풋</text>
+<text x="460" y="358" font-size="8" fill="#9c9b90" text-anchor="middle">(5,700)</text>
+
+<line x1="300" y1="75" x2="300" y2="330" stroke="#c7c6bb" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="300" y="345" font-size="8.5" fill="#767568" text-anchor="middle">숏풋1</text>
+<text x="300" y="358" font-size="8" fill="#9c9b90" text-anchor="middle">(5,550)</text>
+
+<line x1="230" y1="75" x2="230" y2="330" stroke="#d0453b" stroke-width="1.2" stroke-dasharray="2,3"/>
+<text x="230" y="345" font-size="8.5" fill="#a5342c" text-anchor="middle" font-weight="700">숏풋2 ×2</text>
+<text x="230" y="358" font-size="8" fill="#a5342c" text-anchor="middle">(5,200, 무방비)</text>
+
+<!-- slope annotation for debit spread section -->
+<text x="365" y="150" font-size="8.5" fill="#5a5950" text-anchor="middle">기울기 1배</text>
+
+<!-- slope annotation for naked section -->
+<text x="150" y="300" font-size="9" fill="#a5342c" text-anchor="middle" font-weight="700">기울기 2배 (무방비 숏풋 2개)</text>
+
+<line x1="55" y1="90" x2="600" y2="90" stroke="#1f9d55" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="600" y="84" font-size="9" fill="#177a42" text-anchor="end">순크레딧 전액 (+2.00pt)</text>
+
+<text x="320" y="382" font-size="9.5" fill="#767568" text-anchor="middle">숏풋2 아래로 내려가면 무방비 다리 때문에 손실 기울기가 두 배로 가팔라지고, 이론상 하한이 없다</text>
+</svg>

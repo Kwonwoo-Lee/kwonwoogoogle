@@ -5,7 +5,7 @@ description: "How CNN's Fear & Greed Index combines 7 market signals into a 0-10
 order: 87
 updated: 2026-10-18
 keywords: ["fear and greed index", "fear and greed index explained", "how to use fear and greed index", "CNN fear greed index", "contrarian trading strategy", "fear and greed index components", "extreme fear buying opportunity", "market sentiment indicator"]
-seo_audited: 2026-10-18
+seo_audited: 2026-12-25
 ---
 
 ## One Number for "Is the Market Scared or Giddy Right Now?"

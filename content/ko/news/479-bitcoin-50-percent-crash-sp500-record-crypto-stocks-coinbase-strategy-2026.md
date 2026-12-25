@@ -50,6 +50,6 @@ seo_audited: 2026-12-25
 - [Bitcoin's 50% Rout Stands Out Even in a Year of Global Turmoil - Bloomberg Government](https://news.bgov.com/international-trade/bitcoins-50-rout-in-2026-deals-blow-to-its-hedging-credentials)
 - [Crypto stocks reel from hacks, AI fears - Bloomberg (via The Star)](https://www.thestar.com.my/business/business-news/2026/12/21/crypto-stocks-reel-from-hacks-ai-fears)
 
-관련기사: [다우 5만443 터치, 나스닥 0.77%↑ - 미중 무역휴전 재확인에 '산타랠리' 첫날](/news/santa-claus-rally-dow-50439-us-china-trade-truce-christmas-eve/), [엔비디아 11.75%·알파벳 5.23% 급등한 날, 비트코인은 4만4700달러로 후퇴](/news/bitcoin-ai-stock-divergence-correlation-breakdown-december-2026/)
+관련기사: [다우 5만439 터치, 나스닥 0.77%↑ - 미중 무역휴전 재확인에 '산타랠리' 첫날](/news/santa-claus-rally-dow-50439-us-china-trade-truce-christmas-eve/), [엔비디아 11.75%·알파벳 5.23% 급등한 날, 비트코인은 4만4700달러로 후퇴](/news/bitcoin-ai-stock-divergence-correlation-breakdown-december-2026/)
 
 > 이 글은 정보 제공을 목적으로 하며 투자 조언이 아닙니다. 시장 상황은 계속 변하므로 투자 결정을 내리기 전 항상 최신 데이터를 확인하시기 바랍니다.

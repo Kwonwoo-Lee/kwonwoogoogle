@@ -52,6 +52,6 @@ seo_audited: 2026-12-25
 - [The stock market is hoping for its first Santa Claus rally in 3 years. Here's what experts say - Money](https://money.com/the-stock-market-is-hoping-for-its-first-santa-claus-rally-in-3-years-heres-what-experts-say/)
 - [Investors pin hopes on the 'January barometer,' with stocks set to skip 'Santa Claus rally' for a third straight year - Yahoo Finance](https://finance.yahoo.com/news/investors-pin-hopes-january-barometer-133000797.html)
 
-관련기사: [다우 5만443 터치, 나스닥 0.77%↑ - 미중 무역휴전 재확인에 '산타랠리' 첫날](/news/santa-claus-rally-dow-50439-us-china-trade-truce-christmas-eve/)
+관련기사: [다우 5만439 터치, 나스닥 0.77%↑ - 미중 무역휴전 재확인에 '산타랠리' 첫날](/news/santa-claus-rally-dow-50439-us-china-trade-truce-christmas-eve/)
 
 > 이 글은 정보 제공을 목적으로 하며 투자 조언이 아닙니다. 시장 상황은 계속 변하므로 투자 결정을 내리기 전 항상 최신 데이터를 확인하시기 바랍니다.

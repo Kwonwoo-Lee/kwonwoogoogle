@@ -4,7 +4,7 @@ title: "Bitcoin and Ether ETFs Post a Second Straight Week of Outflows - 'Uptobe
 description: "US spot bitcoin and ether ETFs have now logged two consecutive weeks of net outflows in October, raising doubts about the crypto market's historically bullish 'Uptober' seasonality."
 published: 2026-10-18
 keywords: ["bitcoin ETF outflows", "ether ETF outflows October 2026", "Uptober bitcoin", "bitcoin price October 2026", "IBIT ETHA outflows", "crypto ETF flows this week", "bitcoin 82000", "ethereum 2400 support"]
-seo_audited: 2026-10-18
+seo_audited: 2026-12-26
 ---
 
 ## What Happened

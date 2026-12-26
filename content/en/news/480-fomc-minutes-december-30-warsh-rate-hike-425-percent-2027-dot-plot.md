@@ -4,6 +4,7 @@ title: "Fed Minutes Due December 30 - Inside Warsh's Second Unanimous Hike to 4.
 description: "The Fed's December 9 minutes drop December 30 at 2pm ET, revealing the debate behind a unanimous hike to 4.00%-4.25%. Here's why Warsh's thin guidance makes this release matter more than usual."
 published: 2026-12-25
 keywords: ["FOMC minutes December 30", "Fed rate hike 4.25 percent", "Kevin Warsh Fed chair", "2027 rate hike dot plot", "Santa Claus rally 2026", "next FOMC meeting January 26", "what are FOMC minutes", "Fed hawkish hike December 2026"]
+seo_audited: 2026-12-26
 ---
 
 ## What Happened

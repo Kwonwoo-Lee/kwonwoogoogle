@@ -4,7 +4,7 @@ title: "Tesla and Meta Report Earnings the Same Day (Oct. 21) While the Fed Goes
 description: "Tesla and Meta both report Q3 results after the close on October 21, right as the Fed enters its blackout period through October 29. Here's what matters this week after chip stocks' eight-day losing streak."
 published: 2026-10-18
 keywords: ["Tesla Meta earnings October 21", "Fed blackout period October 2026", "FOMC October 27 28 meeting", "week ahead stocks October 19", "Tesla Q3 2026 deliveries 486532", "Procter Gamble earnings date", "Netflix earnings this week", "chip stocks losing streak AI debt"]
-seo_audited: 2026-10-18
+seo_audited: 2026-12-26
 ---
 
 ## What Happened

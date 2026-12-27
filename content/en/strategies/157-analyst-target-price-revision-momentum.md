@@ -4,6 +4,7 @@ title: "Analyst Price Target Revision Momentum: Trading Target-Price Upgrades (a
 description: "How consensus analyst price-target upgrades create a tradeable momentum effect, and why target prices often lag a stock's own rally instead of leading it."
 order: 157
 updated: 2026-12-27
+seo_audited: 2026-12-27
 keywords: ["analyst price target revision", "analyst upgrade trading strategy", "price target momentum strategy", "sell-side analyst report trading", "consensus price target change", "analyst rating upgrade stock", "does analyst upgrade move stock price", "price target revision lag"]
 ---
 

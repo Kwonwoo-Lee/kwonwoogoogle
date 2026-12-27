@@ -5,7 +5,7 @@ description: "Korea values gifted or inherited listed shares using a 4-month ave
 order: 151
 updated: 2026-10-19
 keywords: ["Korea stock gift tax calculation", "Korea inheritance tax stock valuation", "gift tax exemption Korea stocks", "gifting stock to minor child Korea", "Korea gift tax brackets", "stock inheritance tax Korea", "Korea valuation date stock price"]
-seo_audited: 2026-10-19
+seo_audited: 2026-12-27
 ---
 
 Every so often a news story breaks about a founder gifting shares to a child, and the commentary that follows almost always zeroes in on timing: why that particular week. More often than not, the stock happened to be trading at a depressed level. Handing over the same number of shares at a lower reference price means a smaller tax bill — but to understand why that lever exists at all, you need to know that Korean tax law doesn't value a gift or inheritance of listed stock using the closing price on the day the transfer happened. This lesson isn't a guide to timing a gift or inheritance for tax savings; that's a question for a tax professional working with your specific numbers. The goal here is to walk through how Korean law actually prices listed stock for gift and inheritance tax purposes, and what exemptions and brackets sit on top of that valuation.

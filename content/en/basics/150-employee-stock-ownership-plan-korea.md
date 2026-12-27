@@ -5,7 +5,7 @@ description: "How Korea's woorisaju employee stock ownership plan gives staff pr
 order: 150
 updated: 2026-10-19
 keywords: ["employee stock ownership plan Korea", "woorisaju explained", "employee stock lock-up period", "IPO employee allocation 20 percent", "leveraged employee stock purchase risk", "ESOP concentration risk", "employee stock selling after resignation"]
-seo_audited: 2026-10-19
+seo_audited: 2026-12-27
 ---
 
 Maybe your company asked, right before its IPO, "how much do you want to put into the employee stock ownership plan?" Or maybe you've seen an IPO disclosure stating that 20% of the offering was set aside for the company's own employees. Most employees treat this as a perk — a bonus the company is handing out. In reality, it's a specific investment structure that ties both your monthly paycheck and your savings to the fate of a single stock: the one issued by the company that also pays your salary. This lesson doesn't cover when to sell employee stock for the best return — that kind of timing call belongs to the trading-strategies course. Here, the focus is on how Korea's employee stock ownership plan (우리사주조합, literally "our company stock association") actually works, and why a program designed with the good intention of making employees "owners of the company" can, in certain situations, do the opposite of diversifying risk.

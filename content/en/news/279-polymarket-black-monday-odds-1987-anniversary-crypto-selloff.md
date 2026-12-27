@@ -4,7 +4,7 @@ title: "Polymarket Traders Put 56% Odds on a Lower S&P 500 Open Monday - As the 
 description: "A Polymarket contract gave a 56% chance the S&P 500 opens lower on October 19 - the 39th anniversary of 1987's Black Monday crash. Weekend crypto and AI-stock futures swung sharply, but prediction markets still price AI-bubble risk low."
 published: 2026-10-18
 keywords: ["Black Monday 39th anniversary", "Polymarket S&P 500 prediction", "October 19 1987 crash anniversary", "bitcoin weekend selloff October 2026", "AI bubble burst probability", "Kobeissi Letter Black Monday", "stock market Monday outlook", "AI debt concerns Wall Street"]
-seo_audited: 2026-10-18
+seo_audited: 2026-12-27
 ---
 
 ## What Happened

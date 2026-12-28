@@ -4,7 +4,7 @@ title: "Deutsche Bank and Cantor Fitzgerald Call CoreWeave's Debt Panic Overdone
 description: "After CoreWeave's bonds yielded near 15% and the stock fell 15% in a day, Deutsche Bank and Cantor Fitzgerald reiterated Buy ratings implying over 100% upside - while Bernstein kept an Underperform rating. Here's the split."
 published: 2026-10-19
 keywords: ["CoreWeave buy the dip", "Deutsche Bank CoreWeave price target", "Cantor Fitzgerald CoreWeave upside", "CRWV stock analyst rating", "CoreWeave Bernstein underperform", "CoreWeave price target consensus", "Wall Street CoreWeave debt selloff", "CRWV stock Monday October 2026"]
-seo_audited: 2026-10-19
+seo_audited: 2026-12-28
 ---
 
 ## What Happened

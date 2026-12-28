@@ -5,6 +5,7 @@ description: "What Korea's widely-quoted retention ratio actually divides, why i
 order: 290
 updated: 2026-12-28
 keywords: ["Korea retention ratio explained", "what is yubo-yul", "Korean stock reserve ratio", "retained earnings to paid-in capital ratio", "Korean corporate cash hoarding debate", "earnings retention ratio vs retention ratio", "Korea HTS financial metrics"]
+seo_audited: 2026-12-28
 ---
 
 ## A 500% Reading That Looks Like a Pile of Cash

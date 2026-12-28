@@ -4,7 +4,7 @@ title: "'Black Monday' Crash Calls Trend Online as Nasdaq Futures Jump Instead -
 description: "'Black Monday' crash warnings trended online October 19, but Nasdaq futures rose instead on a China GDP beat and Kobeissi Letter's 'overdone' call. Here's what actually moved markets."
 published: 2026-10-19
 keywords: ["Black Monday 2026 stock market", "Nasdaq futures today", "China GDP Q3 2026 beat estimates", "Kobeissi Letter overdone", "stock market crash fears October 2026", "AI stock selloff Nasdaq rebound", "Goldman Sachs AI capex peaked", "CoreWeave stock October 2026"]
-seo_audited: 2026-10-19
+seo_audited: 2026-12-28
 ---
 
 ## What Happened

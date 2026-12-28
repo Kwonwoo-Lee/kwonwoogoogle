@@ -5,7 +5,7 @@ description: "How the AAII bull-bear spread and the NAAIM Exposure Index measure
 order: 88
 updated: 2026-10-19
 keywords: ["AAII sentiment survey", "AAII bull bear spread", "NAAIM exposure index", "investor sentiment indicator", "contrarian trading strategy", "how to read AAII sentiment", "retail vs professional sentiment", "stock market sentiment survey"]
-seo_audited: 2026-10-19
+seo_audited: 2026-12-28
 ---
 
 ## Why Not Just Ask People How They Feel?

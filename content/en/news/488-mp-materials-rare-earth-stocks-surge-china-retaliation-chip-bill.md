@@ -1,0 +1,54 @@
+---
+slug: mp-materials-rare-earth-stocks-surge-china-retaliation-chip-bill
+title: "MP Materials Jumps 14%, USA Rare Earth and Critical Metals Follow - China's 'Rare Earth Ban' Threat Lifts Rare Earth Stocks, Not Chips"
+description: "MP Materials surged 14% after reports China is weighing an outright ban on rare earth exports in retaliation for the US chip export bill. Here's why rare earth stocks and chip stocks moved in opposite directions on the same threat."
+published: 2026-12-28
+keywords: ["MP Materials stock surge", "China rare earth export ban", "rare earth stocks chip bill retaliation", "USA Rare Earth USAR stock", "Critical Metals CRML stock", "China countermeasures chip export control", "Nvidia chip bill January 1 deadline", "Dan Ives rare earth stocks"]
+seo_audited: 2026-12-28
+---
+
+## What Happened
+
+As covered here previously, the Export Controls Modernization Act of 2026 - passed by near-unanimous votes in both chambers of Congress - is set to take effect on January 1, 2027, after President Trump flip-flopped three times in a single week between signing, vetoing, and letting it become law. But the stock that moved most dramatically this week wasn't a chip name at all. It was a rare earth miner. According to Reuters-sourced reporting, Beijing is considering a major tightening of rare earth export controls in response to the bill, with some reports specifically floating the possibility of an outright ban on certain elements. China currently requires export licenses for 7 of the 17 rare earth elements; expanding that to an outright ban on any of them would represent an escalation well beyond anything seen so far in this dispute.
+
+When that story broke on Tuesday, December 22, shares of MP Materials (NYSE: MP) - the only US company with fully integrated mining-to-processing rare earth operations - jumped somewhere between 12% and 14% in a single session, depending on which outlet's closing-price math you use (figures ranged from 12.08% to 13.95%). The rally continued the next day, Wednesday, December 23, with the stock adding another 6.3% to close at $43.40. Peers USA Rare Earth (USAR) and Critical Metals Corp (CRML) rallied alongside it. Wedbush's Dan Ives summed up where the market's attention had shifted, noting in substance that the variable that actually matters is Beijing, and that's exactly where the rare earth card comes from. It's worth being precise here: Beijing has not announced a specific rare earth measure tied to this bill. As of this writing, these are reports of a policy under consideration, and the rally reflects expectations, not a confirmed decision.
+
+Around the same time, the US and China separately confirmed a six-month extension of their broader tariff truce, now running through July 10, 2027 - the same news that helped power the "Santa Claus rally" covered here earlier this week. But US officials were explicit that the truce extension does not cover the chip export controls. In other words, the larger tariff fight just went on pause, while the chip-specific fight stayed fully live - and in the process, rare earths emerged as China's most visible asymmetric lever. That dynamic carried straight into this morning, Monday, December 28: South Korea's Kospi extended its slide on renewed chip-export anxiety, and US index futures, including Dow futures, ticked lower, both consistent with a market still digesting where this fight is headed into the new year.
+
+## Why the Same Threat Sent Chip Stocks and Rare Earth Stocks in Opposite Directions
+
+Understanding this split starts with the structure of the rare earth supply chain. China's dominance isn't primarily about how much ore it digs out of the ground - it's about separation and refining, the technically difficult process of splitting 17 chemically similar elements apart into high-purity oxides and metals usable in magnets and electronics. Outside China, that refining capacity barely exists. MP Materials' scarcity value comes precisely from being the only vertically integrated US alternative, spanning mining through magnet-material processing. That scarcity is why news suggesting China might choke off supply tends to push MP's stock up rather than down: less competition from Chinese material, more strategic value for the one credible domestic substitute. The US government has already underwritten that narrative directly - the Department of Defense has taken an equity stake in MP Materials and negotiated a price floor agreement with the company - so this week's retaliation threat reinforces a "strategic national asset" repricing story that was already underway.
+
+For chip stocks, the same headline carries the opposite implication. Nvidia and AMD don't consume large volumes of rare earths directly, but the fact that China is actively weighing an asymmetric retaliation tool signals that the broader US-China tech rivalry just escalated another notch, with no clear resolution in sight. Rare earths also feed into permanent magnets used across electric vehicles, defense systems, precision machinery, and some semiconductor manufacturing equipment, so a real disruption would raise costs and uncertainty across the wider supply chain that chipmakers also depend on. The net effect: one piece of news turned bullish for companies positioned as the scarce non-China alternative, and bearish for companies whose core risk is a deteriorating US-China relationship itself. It's a dynamic this site has flagged before with Applied Materials vs. Nebius and Target vs. Lowe's - identical macro inputs landing on opposite sides of a stock-price ledger depending on each company's specific positioning.
+
+One more thing worth flagging: this rally is built on a retaliation threat, not a confirmed policy. China's Ministry of Commerce and Foreign Ministry have repeated the boilerplate warning that they'll take "resolute countermeasures" if the US proceeds, but neither has formalized an outright rare earth ban. That's the classic setup for a "buy the rumor, sell the news" pattern: if Beijing's actual response after the bill takes effect on January 1 falls short of what the market has already priced in, MP Materials and its peers could give back some of this week's gains quickly. It's also worth noting MP Materials remains down roughly 20% year-to-date and is trading below the midpoint of its 52-week range of $31.63 to $76.80 - context that suggests this week's pop is, for now, more of an event-driven bounce than confirmation of a durable trend reversal. Where it goes from here depends largely on what Beijing actually does in early January.
+
+## What to Take Away From This
+
+- **The same geopolitical risk can cut opposite ways depending on supply-chain position.** China's rare earth threat read as rising uncertainty for chip stocks but as a strategic-value catalyst for MP Materials, the scarce non-China alternative. Sort "China risk" stocks by who stands to benefit from tighter Chinese supply versus who is directly exposed to Chinese retaliation.
+- **Don't conflate a retaliation threat with an actual policy announcement.** This rally is priced off an unconfirmed possibility. A weaker-than-expected or delayed Chinese response could trigger a fast reversal in the names that rallied on anticipation alone.
+- **Government backing can extend a story's shelf life.** The Pentagon's equity stake and price-floor deal with MP Materials suggest this rally has policy support behind it, not just speculative momentum - a distinction worth weighing before assuming any rally in this space is purely sentiment-driven.
+- **Concentrated supply chains keep becoming geopolitical leverage points.** Rare earths and semiconductors both have production concentrated among a handful of countries and companies, so similar news cycles are likely to recur. Knowing which tickers sit on which side of that divide in advance speeds up your reaction time.
+
+## FAQ
+
+### Why does MP Materials' stock rise when China threatens to cut off rare earth supply?
+Because MP Materials is effectively the only US company with fully integrated mining-to-processing rare earth operations, any real disruption to Chinese supply would make its output more strategically valuable. The Department of Defense has already backed that scarcity story with an equity stake and a price-floor agreement, so fears of a Chinese supply disruption tend to show up as gains in MP's stock.
+
+### How is the chip export bill different from the US-China trade truce?
+The trade truce is a separate agreement extending the broader tariff standoff by six months, through July 10, 2027. The chip export bill is legislation passed independently by Congress, and US officials have explicitly said the truce extension doesn't cover it. So the tariff fight cooled off for now, while the chip-and-rare-earth fight is heating up heading into the bill's January 1 effective date.
+
+### Could this rare earth stock rally keep going?
+Beijing hasn't formally announced an outright rare earth ban - the market is pricing in a possibility, not a confirmed policy. If China's actual response after January 1 falls short of expectations, the rally could unwind quickly; if it exceeds expectations, there's room for further gains. MP Materials remaining down about 20% year-to-date adds to the potential volatility either way.
+
+## Sources
+
+This article is an independent synthesis and analysis based on the reporting below, not a reproduction of the original articles. For the most accurate and current details, please consult the original sources directly.
+
+- [MP Materials just jumped 13% as traders brace for China retaliation - 24/7 Wall St.](https://247wallst.com/investing/2026/12/22/the-concern-that-matters-is-beijing-and-that-is-where-rare-earths-come-in-says-dan-ives-mp-materials-just-jumped-13-as-traders-brace-for-china-retaliation/)
+- [Dan Ives Warns US Chip Curbs Could Trigger Chinese Rare-Earth Retaliation – MP, CRML, USAR Stocks Gain - Stocktwits](https://stocktwits.com/news-articles/markets/equity/dan-ives-warns-us-chip-curbs-could-trigger-chinese-rare-earth-retaliation-mp-crml-usar-stocks-gain/cNdhF3bRaI7)
+- [China confirms 6-month US trade truce extension despite tensions over chip bill - South China Morning Post](https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill)
+
+Related: [Trump Reverses Course, Says He'll Sign the Chip Export Bill](/en/news/trump-chip-export-bill-sign-reversal-january-1-deadline-nvidia/), [Trump Reverses Course a Third Time, Says He Won't Sign the Chip Export Bill](/en/news/trump-chip-export-bill-wont-sign-become-law-nvidia-amd/)
+
+> This article is for informational purposes only and is not investment advice. Market conditions change constantly, so always verify the latest data before making investment decisions.

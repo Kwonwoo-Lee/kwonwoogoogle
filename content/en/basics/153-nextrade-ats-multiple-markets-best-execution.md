@@ -5,7 +5,7 @@ description: "How Nextrade, Korea's alternative trading system launched in 2025,
 order: 153
 updated: 2026-10-20
 keywords: ["what is nextrade korea", "nextrade NXT explained", "korea alternative trading system ATS", "best execution obligation korea", "smart order routing SOR korea", "nextrade 15% rule", "korea multiple stock markets"]
-seo_audited: "2026-10-20"
+seo_audited: 2026-12-29
 ---
 
 ## Korea's Single-Exchange Era Is Over

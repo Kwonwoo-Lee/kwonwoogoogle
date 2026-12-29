@@ -4,7 +4,7 @@ title: "Chip Stocks Snap 8-Day Losing Streak as Intel Jumps 5% on a JPMorgan Upg
 description: "The Philadelphia Semiconductor Index snapped its longest losing streak since 2006 on October 19, with Intel up nearly 5% on a JPMorgan upgrade leading the Nasdaq's rebound."
 published: 2026-10-19
 keywords: ["Intel stock JPMorgan upgrade", "chip stocks rebound October 2026", "semiconductor index losing streak", "Nasdaq 100 today", "SOX index snaps losing streak", "AI stocks rebound Monday", "CoreWeave stock today", "Philadelphia Semiconductor Index"]
-seo_audited: 2026-10-19
+seo_audited: 2026-12-29
 ---
 
 ## What Happened

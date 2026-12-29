@@ -4,7 +4,7 @@ title: "RTX Revenue Up 11%, GE Aerospace Orders Up 49% - Both Beat and Raise Gui
 description: "RTX and GE Aerospace sold off in premarket trading ahead of Q3 earnings - then both posted another beat-and-raise quarter. Here's what the actual numbers showed: $25B revenue, $19B in new orders, and a fourth straight guidance hike."
 published: 2026-10-20
 keywords: ["RTX Q3 2026 earnings results", "GE Aerospace Q3 2026 earnings", "RTX revenue 25 billion", "GE Aerospace orders 19 billion", "RTX guidance raise fourth quarter", "GE Aerospace operating margin", "RTX GE Aerospace earnings beat", "defense aerospace earnings October 20"]
-seo_audited: 2026-10-20
+seo_audited: 2026-12-29
 ---
 
 ## What Happened

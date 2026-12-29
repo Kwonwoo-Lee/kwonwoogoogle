@@ -5,7 +5,7 @@ description: "Once a controlling shareholder passes 95% ownership, Korean law le
 order: 152
 updated: 2026-10-20
 keywords: ["squeeze-out shareholders meaning", "controlling shareholder sell-out right Korea", "minority shareholder squeeze out", "Korea Commercial Act Article 360-24", "95 percent squeeze out mechanism", "freeze-out merger explained", "forced buyout minority shareholders Korea"]
-seo_audited: "2026-10-20"
+seo_audited: 2026-12-29
 ---
 
 ## When 95% Ownership Lets a Controlling Shareholder Force Out the Rest

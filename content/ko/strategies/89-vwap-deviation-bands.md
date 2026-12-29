@@ -5,7 +5,7 @@ description: "VWAP 위아래에 표준편차로 그리는 1·2·3시그마 밴�
 order: 89
 updated: 2026-10-20
 keywords: ["VWAP 밴드", "VWAP 표준편차 밴드", "VWAP 2시그마", "VWAP 매매법", "평균회귀 전략", "VWAP 돌파 전략", "스캘핑 보조지표", "데이트레이딩 지표"]
-seo_audited: 2026-10-20
+seo_audited: 2026-12-29
 ---
 
 ## 고정된 %가 아니라 "오늘의 변동성"으로 밴드를 그린다

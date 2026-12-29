@@ -4,7 +4,7 @@ title: "RTX and GE Aerospace Fall in Premarket Before Q3 Earnings Even Post - Wh
 description: "RTX and GE Aerospace both slid in premarket trading Tuesday ahead of Q3 earnings, with options pricing in 5%+ moves - a sign Wall Street's bar for a beat-and-raise quarter keeps climbing."
 published: 2026-10-20
 keywords: ["RTX stock Q3 2026 earnings", "GE Aerospace stock earnings today", "RTX GE Aerospace premarket drop", "RTX earnings beat guidance raise", "GE Aerospace Q3 2026 results", "Northrop Grumman stock today", "defense aerospace stocks October 2026", "RTX GE Aerospace priced for perfection"]
-seo_audited: 2026-10-20
+seo_audited: 2026-12-29
 ---
 
 ## What Happened

@@ -5,7 +5,7 @@ description: "Learn how 1/2/3-sigma VWAP standard deviation bands are calculated
 order: 89
 updated: 2026-10-20
 keywords: ["VWAP standard deviation bands", "VWAP bands strategy", "VWAP 2 sigma", "VWAP trading strategy", "mean reversion trading", "VWAP breakout strategy", "intraday scalping indicator", "VWAP bands vs Bollinger Bands"]
-seo_audited: 2026-10-20
+seo_audited: 2026-12-29
 ---
 
 ## A Band Width That Moves With the Day's Own Volatility

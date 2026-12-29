@@ -4,7 +4,7 @@ title: "Zions (ZION) Charge-Offs Collapse From $56M to $3M, But Western Alliance
 description: "A year after a fraud loan scandal rocked regional banks, Zions' net charge-offs fell from $56M to $3M, yet Western Alliance's stock sits near a 52-week low despite an earnings beat. Here's why."
 published: 2026-10-20
 keywords: ["Zions Q3 2026 earnings", "Western Alliance stock", "ZION EPS $1.78", "WAL 52-week low", "regional bank fraud loans", "Cantor Group V loan", "regional bank credit risk 2026", "ZION vs WAL stock"]
-seo_audited: 2026-10-20
+seo_audited: 2026-12-29
 ---
 
 ## What Happened

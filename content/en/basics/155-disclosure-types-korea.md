@@ -5,7 +5,7 @@ description: "Why a Korean company's quarterly report, exchange-triggered filing
 order: 155
 updated: 2026-10-21
 keywords: ["Korea corporate disclosure system explained", "DART filing types Korea", "Korea periodic vs ad-hoc disclosure", "Korea material fact report", "KIND vs DART Korea", "Korea stock disclosure rules"]
-seo_audited: "2026-10-21"
+seo_audited: "2026-12-30"
 ---
 
 ## Same Word, "Disclosure" — Yet One Draws a Fine and Another Draws Prosecutors

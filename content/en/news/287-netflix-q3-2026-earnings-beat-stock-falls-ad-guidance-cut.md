@@ -4,7 +4,7 @@ title: "Netflix Beats on Q3 EPS ($0.87 vs. $0.82 Est.) - Stock Still Falls 5%+ a
 description: "Netflix topped Q3 EPS estimates at $0.87, but shares fell more than 5% after the company cut its 2026 ad revenue target to $2.7B from $3B and issued soft Q4 guidance."
 published: 2026-10-21
 keywords: ["Netflix Q3 2026 earnings", "NFLX stock drop reason", "Netflix EPS beat $0.87", "Netflix ad revenue target cut", "Netflix Q4 guidance", "Netflix layoffs 1000 jobs", "Netflix stock today", "NFLX earnings October 20"]
-seo_audited: 2026-10-21
+seo_audited: 2026-12-30
 ---
 
 ## What Happened

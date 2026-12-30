@@ -5,7 +5,7 @@ description: "How Korea's ISA wraps multiple holdings into one account that nets
 order: 154
 updated: 2026-10-21
 keywords: ["what is Korea ISA account", "Korea individual savings account explained", "ISA account tax benefits Korea", "ISA loss netting Korea", "ISA pension conversion Korea", "Korea ISA eligibility"]
-seo_audited: "2026-10-21"
+seo_audited: "2026-12-30"
 ---
 
 ## Holding Several Products in One Account, Taxed as One Combined Result

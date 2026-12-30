@@ -4,7 +4,7 @@ title: "3M Jumps 4% on a Guidance Raise While GM Falls 5% Despite Beating Estima
 description: "3M stock rose 4% on a second straight guidance raise, while GM fell 5% despite beating estimates and a $20B buyback, as its new outlook missed Wall Street's math."
 published: 2026-10-21
 keywords: ["3M stock jump reason", "GM stock drop earnings beat", "3M Q3 2026 earnings", "GM Q3 2026 guidance", "GM $20 billion buyback", "3M vs GM stock", "General Motors stock today", "MMM stock price today"]
-seo_audited: 2026-10-21
+seo_audited: 2026-12-30
 ---
 
 ## What Happened

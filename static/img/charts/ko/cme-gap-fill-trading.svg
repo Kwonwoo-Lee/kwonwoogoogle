@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<rect x="0" y="0" width="620" height="400" rx="12" fill="#fdfdfb" stroke="#e1e0d9"/>
+<text x="310" y="24" font-size="14" fill="#20201a" text-anchor="middle" font-weight="700">CME 비트코인 선물 주말 갭과 갭 채우기</text>
+
+<rect x="40" y="48" width="540" height="220" fill="none" stroke="#c7c6bb" stroke-width="1"/>
+<text x="46" y="42" font-size="11" fill="#767568" font-weight="700">CME 비트코인 선물가(일간)</text>
+
+<rect x="40" y="130" width="540" height="65" fill="#1a5fb4" opacity="0.12" stroke="#1a5fb4" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="586" y="137" font-size="9" fill="#1a5fb4" text-anchor="end">갭 상단</text>
+<text x="586" y="200" font-size="9" fill="#1a5fb4" text-anchor="end">갭 하단</text>
+
+<rect x="315" y="48" width="55" height="220" fill="#9a998c" opacity="0.14" stroke="#9a998c" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="342" y="258" font-size="9" fill="#5a5950" text-anchor="middle">CME 휴장</text>
+<text x="342" y="268" font-size="9" fill="#5a5950" text-anchor="middle">(금 오후~일 오후)</text>
+
+<path d="M 70,160 L 130,150 L 190,145 L 250,135 L 310,130"
+      fill="none" stroke="#1a5fb4" stroke-width="2.6"/>
+<path d="M 310,130 L 380,195" fill="none" stroke="#9a998c" stroke-width="1.6" stroke-dasharray="2,3"/>
+<path d="M 380,195 L 440,190 L 500,165 L 560,133"
+      fill="none" stroke="#1a5fb4" stroke-width="2.6"/>
+
+<circle cx="310" cy="130" r="4" fill="#20201a"/>
+<circle cx="380" cy="195" r="4" fill="#d0453b"/>
+<circle cx="560" cy="133" r="4" fill="#1f9d55"/>
+
+<text x="310" y="116" font-size="9.5" fill="#20201a" text-anchor="middle" font-weight="700">금요일 CME 종가</text>
+<text x="345" y="178" font-size="9" fill="#5a5950" text-anchor="middle">현물은 24시간 계속 거래</text>
+<text x="390" y="214" font-size="9.5" fill="#a3281f" text-anchor="middle" font-weight="700">일요일 재개장: 갭다운</text>
+<text x="560" y="118" font-size="9.5" fill="#177a42" text-anchor="middle" font-weight="700">갭 채우기 완료</text>
+
+<text x="310" y="300" font-size="10" fill="#5a5950" text-anchor="middle">금요일 종가와 일요일 재개장가 사이의 빈 구간이 갭이며, 이후 가격이 그 구간을 다시 지나가면 "갭을 채웠다"고 말한다</text>
+
+<rect x="40" y="320" width="540" height="56" rx="6" fill="#f1efe6" stroke="#dcd9cc"/>
+<text x="310" y="340" font-size="10" fill="#20201a" text-anchor="middle" font-weight="700">참고: 2026년 5월 29일 이후 CME가 암호화폐 선물을 거의 24시간 거래로 전환</text>
+<text x="310" y="357" font-size="9.5" fill="#5a5950" text-anchor="middle">매일 약 2분의 점검창 외에는 휴장이 사라져, 이런 형태의 '주말 갭'은 새로 생기기 어려워졌다</text>
+</svg>

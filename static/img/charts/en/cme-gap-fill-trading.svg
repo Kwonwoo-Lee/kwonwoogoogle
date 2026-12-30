@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<rect x="0" y="0" width="620" height="400" rx="12" fill="#fdfdfb" stroke="#e1e0d9"/>
+<text x="310" y="24" font-size="14" fill="#20201a" text-anchor="middle" font-weight="700">CME Bitcoin Futures Weekend Gap and Gap Fill</text>
+
+<rect x="40" y="48" width="540" height="220" fill="none" stroke="#c7c6bb" stroke-width="1"/>
+<text x="46" y="42" font-size="11" fill="#767568" font-weight="700">CME Bitcoin Futures Price (Daily)</text>
+
+<rect x="40" y="130" width="540" height="65" fill="#1a5fb4" opacity="0.12" stroke="#1a5fb4" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="586" y="137" font-size="9" fill="#1a5fb4" text-anchor="end">Gap top</text>
+<text x="586" y="200" font-size="9" fill="#1a5fb4" text-anchor="end">Gap bottom</text>
+
+<rect x="315" y="48" width="55" height="220" fill="#9a998c" opacity="0.14" stroke="#9a998c" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="342" y="258" font-size="9" fill="#5a5950" text-anchor="middle">CME closed</text>
+<text x="342" y="268" font-size="9" fill="#5a5950" text-anchor="middle">(Fri PM–Sun PM)</text>
+
+<path d="M 70,160 L 130,150 L 190,145 L 250,135 L 310,130"
+      fill="none" stroke="#1a5fb4" stroke-width="2.6"/>
+<path d="M 310,130 L 380,195" fill="none" stroke="#9a998c" stroke-width="1.6" stroke-dasharray="2,3"/>
+<path d="M 380,195 L 440,190 L 500,165 L 560,133"
+      fill="none" stroke="#1a5fb4" stroke-width="2.6"/>
+
+<circle cx="310" cy="130" r="4" fill="#20201a"/>
+<circle cx="380" cy="195" r="4" fill="#d0453b"/>
+<circle cx="560" cy="133" r="4" fill="#1f9d55"/>
+
+<text x="310" y="116" font-size="9.5" fill="#20201a" text-anchor="middle" font-weight="700">Friday CME close</text>
+<text x="345" y="178" font-size="9" fill="#5a5950" text-anchor="middle">Spot keeps trading 24/7</text>
+<text x="390" y="214" font-size="9.5" fill="#a3281f" text-anchor="middle" font-weight="700">Sunday reopen: gap down</text>
+<text x="560" y="118" font-size="9.5" fill="#177a42" text-anchor="middle" font-weight="700">Gap filled</text>
+
+<text x="310" y="300" font-size="10" fill="#5a5950" text-anchor="middle">The empty zone between Friday's close and Sunday's reopen is the gap; once price later retraces through it, traders say the gap has been "filled"</text>
+
+<rect x="40" y="320" width="540" height="56" rx="6" fill="#f1efe6" stroke="#dcd9cc"/>
+<text x="310" y="340" font-size="10" fill="#20201a" text-anchor="middle" font-weight="700">Note: since May 29, 2026, CME runs crypto futures on a near-24/7 schedule</text>
+<text x="310" y="357" font-size="9.5" fill="#5a5950" text-anchor="middle">Only a ~2-minute daily maintenance window remains closed, so new gaps of this kind are now rare</text>
+</svg>

@@ -5,7 +5,7 @@ description: "How pension funds and insurers earn fees by lending out shares the
 order: 157
 updated: 2026-10-22
 keywords: ["what is securities lending", "stock lending explained", "securities lending fee", "lend shares for income", "securities lending vs short selling", "stock lending program individual investor", "securities lending collateral", "recall risk securities lending"]
-seo_audited: "2026-10-22"
+seo_audited: 2026-12-31
 ---
 
 ## Every Short-Selling Story Mentions the Borrower. Almost None Mention the Lender.

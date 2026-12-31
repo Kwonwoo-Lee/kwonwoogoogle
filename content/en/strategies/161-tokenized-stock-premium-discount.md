@@ -10,7 +10,7 @@ seo_audited: 2026-12-31
 
 ## The Market Is Closed. The Token Isn't.
 
-On the morning of July 27, 2026, Samsung Electronics closed the regular session at 183,700 won. At the same moment, a tokenized product tracking Samsung Electronics was trading at 179,419 won — a gap of about 1.41%, with the token sitting below the last printed price of the actual stock. SK Hynix and Hyundai Motor tokens showed the same pattern that morning, all trading at a discount. This is **tokenized stock premium/discount**: because these blockchain-based products keep trading when the underlying exchange is closed, a gap between the two prices can open up and simply sit there until the regular market reopens. This lesson covers why that gap forms, how some traders read it as a signal, and why "there's a gap, so there's an arbitrage" turns out to be a lot less simple in practice.
+On the morning of July 27, 2026, Samsung Electronics closed the regular session at 183,700 won. At the same moment, a tokenized product tracking Samsung Electronics was trading at 179,419 won — a gap of about 2.33%, with the token sitting below the last printed price of the actual stock. SK Hynix and Hyundai Motor tokens showed the same pattern that morning, all trading at a discount, and the average gap across the three names was about 1.41%. This is **tokenized stock premium/discount**: because these blockchain-based products keep trading when the underlying exchange is closed, a gap between the two prices can open up and simply sit there until the regular market reopens. This lesson covers why that gap forms, how some traders read it as a signal, and why "there's a gap, so there's an arbitrage" turns out to be a lot less simple in practice.
 
 ## Two Very Different Products Share One Name
 

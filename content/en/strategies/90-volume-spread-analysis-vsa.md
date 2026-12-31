@@ -5,7 +5,7 @@ description: "Learn how VSA reads no demand, no supply, stopping volume, and upt
 order: 90
 updated: 2026-10-21
 keywords: ["volume spread analysis", "VSA trading strategy", "no demand bar", "no supply bar", "stopping volume", "VSA upthrust", "wyckoff VSA", "volume price analysis"]
-seo_audited: 2026-10-21
+seo_audited: 2026-12-31
 ---
 
 ## Weighing a Bar's Effort Against Its Result

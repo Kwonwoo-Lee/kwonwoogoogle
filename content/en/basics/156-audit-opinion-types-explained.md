@@ -5,7 +5,7 @@ description: "Why an 'unqualified' audit opinion doesn't guarantee a good compan
 order: 156
 updated: 2026-10-22
 keywords: ["what does unqualified audit opinion mean", "qualified vs adverse opinion", "disclaimer of opinion meaning", "key audit matters explained", "audit opinion delisting", "what is a clean audit opinion", "designated auditor system Korea"]
-seo_audited: "2026-10-22"
+seo_audited: 2026-12-31
 ---
 
 ## Why a "Clean" Audit Opinion Doesn't Always Mean a Company Is Safe

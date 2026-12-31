@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<rect x="0" y="0" width="620" height="400" rx="12" fill="#fdfdfb" stroke="#e1e0d9"/>
+<text x="310" y="24" font-size="14" fill="#20201a" text-anchor="middle" font-weight="700">토큰화 주식의 정규장 휴장 중 프리미엄·디스카운트</text>
+
+<rect x="40" y="48" width="540" height="220" fill="none" stroke="#c7c6bb" stroke-width="1"/>
+<text x="46" y="42" font-size="11" fill="#767568" font-weight="700">가격(원주식 vs 토큰)</text>
+
+<rect x="300" y="48" width="110" height="220" fill="#9a998c" opacity="0.14" stroke="#9a998c" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="355" y="252" font-size="9" fill="#5a5950" text-anchor="middle">원주식 정규장 휴장</text>
+<text x="355" y="262" font-size="9" fill="#5a5950" text-anchor="middle">(주말·야간, 발행·상환 불가)</text>
+
+<rect x="300" y="128" width="110" height="44" fill="#d0453b" opacity="0.12" stroke="#d0453b" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="586" y="134" font-size="9" fill="#a3281f" text-anchor="end">괴리 상단</text>
+<text x="586" y="176" font-size="9" fill="#a3281f" text-anchor="end">괴리 하단</text>
+
+<path d="M 70,160 L 130,150 L 190,145 L 250,135 L 300,130"
+      fill="none" stroke="#767568" stroke-width="2.6"/>
+<path d="M 300,130 L 410,130" fill="none" stroke="#767568" stroke-width="2" stroke-dasharray="2,3"/>
+<path d="M 410,130 L 470,126 L 560,121"
+      fill="none" stroke="#767568" stroke-width="2.6"/>
+
+<path d="M 300,130 L 335,150 L 360,170 L 410,166" fill="none" stroke="#1a5fb4" stroke-width="2.6"/>
+<path d="M 410,166 L 470,138 L 560,123" fill="none" stroke="#1a5fb4" stroke-width="2.6"/>
+
+<circle cx="300" cy="130" r="4" fill="#20201a"/>
+<circle cx="360" cy="170" r="4" fill="#d0453b"/>
+<circle cx="560" cy="121" r="4" fill="#1f9d55"/>
+
+<text x="300" y="116" font-size="9.5" fill="#20201a" text-anchor="middle" font-weight="700">마지막 정규장 종가</text>
+<text x="345" y="192" font-size="9.5" fill="#a3281f" text-anchor="middle" font-weight="700">토큰 디스카운트 확대</text>
+<text x="560" y="107" font-size="9.5" fill="#177a42" text-anchor="middle" font-weight="700">재개장 후 다시 수렴</text>
+
+<line x1="420" y1="300" x2="450" y2="300" stroke="#767568" stroke-width="2.6"/>
+<text x="458" y="304" font-size="10" fill="#20201a" text-anchor="start">원주식(정규장) 가격</text>
+<line x1="420" y1="318" x2="450" y2="318" stroke="#1a5fb4" stroke-width="2.6"/>
+<text x="458" y="322" font-size="10" fill="#20201a" text-anchor="start">토큰화 주식 가격</text>
+
+<text x="170" y="300" font-size="10" fill="#5a5950" text-anchor="middle">정규장이 닫혀도 토큰은</text>
+<text x="170" y="314" font-size="10" fill="#5a5950" text-anchor="middle">계속 거래되며 괴리가 벌어진다</text>
+
+<rect x="40" y="340" width="540" height="48" rx="6" fill="#f1efe6" stroke="#dcd9cc"/>
+<text x="310" y="358" font-size="10" fill="#20201a" text-anchor="middle" font-weight="700">예: 2026년 7월 삼성전자 토큰은 정규장 종가 대비 약 -1.41% 괴리로 거래</text>
+<text x="310" y="374" font-size="9.5" fill="#5a5950" text-anchor="middle">발행·상환은 원주식 시장 영업일에만 가능해, 휴장 중에는 괴리를 되돌릴 안전핀이 없다</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" font-family="'Segoe UI', Arial, sans-serif">
+<rect x="0" y="0" width="640" height="430" rx="12" fill="#fdfdfb" stroke="#e1e0d9"/>
+<text x="320" y="24" font-size="14" fill="#20201a" text-anchor="middle" font-weight="700">TRIN Washout Extreme: Index Capitulates as TRIN Spikes Above 2.0, Then Both Reverse</text>
+
+<!-- upper panel: index price -->
+<rect x="40" y="40" width="560" height="155" fill="none" stroke="#e1e0d9"/>
+<text x="50" y="55" font-size="10.5" fill="#5a5950">S&amp;P 500 Index</text>
+
+<path d="M 60,90 L 140,110 L 220,135 L 300,175 L 380,182 L 460,150 L 560,110" fill="none" stroke="#1a5fb4" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="380" cy="182" r="5" fill="#1a5fb4"/>
+<text x="380" y="170" font-size="10" fill="#1a5fb4" font-weight="700" text-anchor="middle">Capitulation low</text>
+<circle cx="560" cy="110" r="4" fill="#1a5fb4"/>
+<text x="560" y="100" font-size="9.5" fill="#1a5fb4" text-anchor="end">Reversal higher</text>
+
+<!-- lower panel: TRIN -->
+<rect x="40" y="215" width="560" height="180" fill="none" stroke="#e1e0d9"/>
+<text x="50" y="230" font-size="10.5" fill="#5a5950">TRIN (Arms Index)</text>
+<line x1="40" y1="305" x2="600" y2="305" stroke="#767568" stroke-width="1.2" stroke-dasharray="3,3"/>
+<text x="605" y="309" font-size="9.5" fill="#767568">1.0 neutral</text>
+<line x1="40" y1="250" x2="600" y2="250" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="605" y="254" font-size="9.5" fill="#c0392b">2.0 extreme</text>
+
+<path d="M 60,300 L 140,290 L 220,270 L 300,255 L 380,248 L 460,290 L 560,330" fill="none" stroke="#8a4fd1" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="380" cy="248" r="5" fill="#8a4fd1"/>
+<text x="380" y="236" font-size="9.5" fill="#8a4fd1" font-weight="700" text-anchor="middle">TRIN spikes above 2.0</text>
+<circle cx="560" cy="330" r="4" fill="#8a4fd1"/>
+
+<path d="M 380,182 L 380,248" stroke="#c0392b" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="460" y="370" font-size="10" fill="#c0392b" font-weight="700" text-anchor="middle">TRIN falls back under 1.0 as price bottoms = washout reversal signal</text>
+
+<text x="320" y="415" font-size="10" fill="#5a5950" text-anchor="middle">As the index makes a capitulation low, TRIN spikes past 2.0 at the same moment, then both price and TRIN reverse together — a classic oversold-extreme washout</text>
+</svg>

@@ -5,7 +5,7 @@ description: "How YieldMax-style single-stock covered call ETFs generate 40-80% 
 order: 91
 updated: 2026-10-22
 keywords: ["covered call ETF", "YieldMax ETF risk explained", "single stock covered call ETF", "covered call ETF NAV decay", "TSLY NVDY MSTY risk", "return of capital ETF tax", "covered call ETF yield trap", "distribution rate vs total return"]
-seo_audited: 2026-10-22
+seo_audited: 2027-01-01
 ---
 
 ## A 50% Distribution Rate — Too Good to Be True?

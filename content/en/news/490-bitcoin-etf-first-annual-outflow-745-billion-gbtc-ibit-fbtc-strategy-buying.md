@@ -50,7 +50,7 @@ Interpretations differ. An optimistic read is that this is long-horizon convicti
 This article is an independent synthesis and analysis based on the reporting below, not a reproduction of the original articles. For the most accurate and current details, please consult the original sources directly.
 
 - [US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit - Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/us-spot-bitcoin-etfs-head-162950203.html)
-- [Bitcoin's Wall Street Honeymoon Ends With $7 Billion ETF Exodus - Bloomberg Law](https://news.bloomberglaw.com/crypto/bitcoins-wall-street-honeymoon-ends-with-7-billion-etf-exodus)
+- [Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? - Benzinga](https://www.benzinga.com/crypto/cryptocurrency/26/12/64319998/bitcoin-etfs-face-first-ever-7b-annual-outflows-what-is-going-on)
 
 Related: [Bitcoin Down 50% in 2026 as S&P 500 Nears a 6.7% Gain](/en/news/bitcoin-50-percent-crash-sp500-record-crypto-stocks-coinbase-strategy-2026/), [US Strikes Cuba - Dollar Rallies, Gold Falls 1% as Chip-Stock Selloff Drags Wall Street Lower](/en/news/us-cuba-strike-chip-export-law-dollar-rally-gold-fall-stocks-slip/)
 

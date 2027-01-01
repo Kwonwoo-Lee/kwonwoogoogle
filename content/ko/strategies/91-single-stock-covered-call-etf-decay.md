@@ -5,7 +5,7 @@ description: "분배율 40~80%를 내세우는 싱글스톡 커버드콜 ETF가 
 order: 91
 updated: 2026-10-22
 keywords: ["커버드콜 ETF", "커버드콜 ETF 디케이", "싱글스톡 커버드콜 ETF란", "커버드콜 ETF 분배율의 함정", "TSLY NVDY 위험성", "커버드콜 ETF NAV 하락 이유", "분배율 vs 총수익률", "커버드콜 ETF 세금"]
-seo_audited: 2026-10-22
+seo_audited: 2027-01-01
 ---
 
 ## 분배율 50%라는 숫자, 믿어도 될까

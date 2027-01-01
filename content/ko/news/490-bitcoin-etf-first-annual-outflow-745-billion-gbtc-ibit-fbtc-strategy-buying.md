@@ -54,7 +54,7 @@ ETF에 새로 들어오는 매수 자금보다 환매(매도)되는 자금이 �
 이 글은 아래 보도 내용을 바탕으로 독자적으로 종합·분석한 것이며, 원문 기사를 그대로 재구성한 것이 아닙니다. 가장 정확하고 최신 내용은 원문 출처를 직접 확인하시기 바랍니다.
 
 - [US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit - Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/us-spot-bitcoin-etfs-head-162950203.html)
-- [Bitcoin's Wall Street Honeymoon Ends With $7 Billion ETF Exodus - Bloomberg Law](https://news.bloomberglaw.com/crypto/bitcoins-wall-street-honeymoon-ends-with-7-billion-etf-exodus)
+- [Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? - Benzinga](https://www.benzinga.com/crypto/cryptocurrency/26/12/64319998/bitcoin-etfs-face-first-ever-7b-annual-outflows-what-is-going-on)
 
 관련기사: [비트코인 올해 50% 반토막, S&P500은 6.7%↑ 마감 눈앞](/news/bitcoin-50-percent-crash-sp500-record-crypto-stocks-coinbase-strategy-2026/), [미국, 쿠바 공습 단행 - 달러 오르고 금 1%↓](/news/us-cuba-strike-chip-export-law-dollar-rally-gold-fall-stocks-slip/)
 

@@ -4,7 +4,7 @@ title: "Lam Research Stock Sinks 8-10% on Record Revenue and First-Ever 40% Marg
 description: "Lam Research posted record revenue and its first-ever 40% operating margin, yet shares fell 8-10% after guidance flagged supply constraints and a sharp China revenue swing, dragging Applied Materials and ASML lower too."
 published: 2026-10-22
 keywords: ["Lam Research stock drop", "LRCX guidance", "Lam Research China revenue", "chip equipment stocks fall", "Applied Materials stock today", "ASML stock drop", "semiconductor index SOX", "LRCX supply chain constraints"]
-seo_audited: 2026-10-22
+seo_audited: 2027-01-01
 ---
 
 ## What Happened

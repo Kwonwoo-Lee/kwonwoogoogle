@@ -5,7 +5,7 @@ description: "EBITDA가 영업이익에 감가상각비를 다시 더하는 계�
 order: 159
 updated: 2026-10-23
 keywords: ["EBITDA란", "EBITDA 뜻", "EBITDA 계산법", "EBITDA EBIT 차이", "EBITDA 마진이란", "조정 EBITDA란", "EV EBITDA 차이"]
-seo_audited: "2026-10-23"
+seo_audited: "2027-01-02"
 ---
 
 ## "영업이익은 줄었는데 EBITDA는 늘었다"는 기사, 왜 나올까

@@ -5,7 +5,7 @@ description: "Why support and resistance levels form, the rules of range-breakou
 order: 4
 updated: 2026-08-03
 keywords: ["support and resistance", "breakout trading strategy", "volatility breakout strategy", "range breakout", "false breakout"]
-seo_audited: 2026-10-23
+seo_audited: 2027-01-02
 ---
 
 ## What Are Support and Resistance

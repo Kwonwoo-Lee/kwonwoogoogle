@@ -5,7 +5,7 @@ description: "How EBITDA adds depreciation back to operating income, why it's us
 order: 159
 updated: 2026-10-23
 keywords: ["what is EBITDA", "EBITDA meaning", "how to calculate EBITDA", "EBITDA vs EBIT", "EBITDA margin explained", "adjusted EBITDA meaning", "EV EBITDA difference"]
-seo_audited: "2026-10-23"
+seo_audited: "2027-01-02"
 ---
 
 ## "Operating Income Fell, But EBITDA Rose" — How Is That Possible?

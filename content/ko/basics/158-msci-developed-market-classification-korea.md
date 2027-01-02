@@ -5,7 +5,7 @@ description: "MSCI가 국가를 선진·신흥국으로 나누는 세 가지 기
 order: 158
 updated: 2026-10-23
 keywords: ["MSCI 선진국지수 편입", "MSCI 선진국 편입 한국", "MSCI 워치리스트란", "MSCI 시장분류 기준", "코리아 디스카운트 MSCI", "MSCI 관찰대상국", "MSCI 신흥국 한국 이유"]
-seo_audited: "2026-10-23"
+seo_audited: "2027-01-02"
 ---
 
 ## 매년 6월, 왜 이 뉴스가 반복될까

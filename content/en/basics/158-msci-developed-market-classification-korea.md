@@ -5,7 +5,7 @@ description: "The three criteria MSCI uses to split countries into developed and
 order: 158
 updated: 2026-10-23
 keywords: ["MSCI developed market Korea", "MSCI market classification criteria", "MSCI watch list meaning", "Korea emerging market MSCI", "Korea MSCI reclassification", "Korea discount MSCI", "MSCI accessibility review"]
-seo_audited: "2026-10-23"
+seo_audited: "2027-01-02"
 ---
 
 ## Every June, the Same Headline
